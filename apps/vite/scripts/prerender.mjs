@@ -158,6 +158,8 @@ await page(seo.kids(), { body: `<h1>Things to do with kids</h1>${ul(listings.fil
 for (const [p, t, d] of [
   ["/submit", "Submit an event or business | BLK in AZ", "Add your Arizona event or in-person Black-owned business to BLK in AZ."],
   ["/alerts", "Event alerts by city and type | BLK in AZ", "Get alerts about Black events in your Arizona city and add BLK in AZ to your home screen."],
+  ["/privacy", "Privacy policy | BLK in AZ", "How BLK in AZ handles email signups, push alerts and visit counts, and what we never do with your information."],
+  ["/terms", "Terms of use | BLK in AZ", "The plain terms for using BLK in AZ: event listings, tickets, business listings and the printed digest."],
 ]) {
   await page({ title: t, description: d, path: p }, { priority: "0.3", body: `<h1>${esc(t)}</h1><p>${esc(d)}</p>` })
 }

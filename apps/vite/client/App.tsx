@@ -30,6 +30,8 @@ import ListingPage from "./pages/ListingPage"
 import Kids from "./pages/Kids"
 import Submit from "./pages/Submit"
 import Alerts from "./pages/Alerts"
+import Privacy from "./pages/Privacy"
+import Terms from "./pages/Terms"
 import Search from "./pages/Search"
 import Admin from "./pages/Admin"
 import NotFound from "./pages/NotFound"
@@ -82,6 +84,8 @@ function PublicSite() {
       <Route path="/kids" element={<Kids />} />
       <Route path="/submit" element={<Submit />} />
       <Route path="/alerts" element={<Alerts />} />
+      <Route path="/privacy" element={<Privacy />} />
+      <Route path="/terms" element={<Terms />} />
       <Route path="/search" element={<Search />} />
       {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
       <Route path="*" element={<NotFound />} />

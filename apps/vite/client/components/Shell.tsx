@@ -215,6 +215,11 @@ function Footer() {
             <li><Link to="/submit#fix" className="block py-ds-sm hover:text-primary-foreground hover:underline md:inline md:py-0">Fix or remove a listing</Link></li>
           </ul>
           <p className="type-caption mt-ds-lg text-primary-foreground/60">{`© ${new Date().getFullYear()} BLK in AZ · Phoenix, Arizona`}</p>
+          <p className="type-caption mt-ds-sm text-primary-foreground/60">
+            <Link to="/privacy" className="hover:text-primary-foreground hover:underline">Privacy policy</Link>
+            {" · "}
+            <Link to="/terms" className="hover:text-primary-foreground hover:underline">Terms of use</Link>
+          </p>
         </div>
       </div>
     </footer>
