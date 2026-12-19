@@ -1,0 +1,93 @@
+[
+  {
+    "id": "churches",
+    "label": "Churches",
+    "iconName": "Church",
+    "order": 0,
+    "seoPhrase": "Black churches"
+  },
+  {
+    "id": "restaurants",
+    "label": "Restaurants",
+    "iconName": "UtensilsCrossed",
+    "order": 1,
+    "seoPhrase": "Black-owned restaurants"
+  },
+  {
+    "id": "barbers",
+    "label": "Barbers",
+    "iconName": "Scissors",
+    "order": 2,
+    "seoPhrase": "Black barbershops"
+  },
+  {
+    "id": "hairstylists",
+    "label": "Hairstylists",
+    "iconName": "Sparkles",
+    "order": 3,
+    "seoPhrase": "Black hair salons & stylists"
+  },
+  {
+    "id": "health",
+    "label": "Doctors & Health",
+    "iconName": "Stethoscope",
+    "order": 4,
+    "seoPhrase": "Black doctors & health providers"
+  },
+  {
+    "id": "schools",
+    "label": "Schools",
+    "iconName": "GraduationCap",
+    "order": 5,
+    "seoPhrase": "Schools & programs for Black families"
+  },
+  {
+    "id": "nightlife",
+    "label": "Nightlife",
+    "iconName": "Wine",
+    "order": 6,
+    "seoPhrase": "Black-owned bars & nightlife"
+  },
+  {
+    "id": "services",
+    "label": "Services",
+    "iconName": "Wrench",
+    "order": 7,
+    "seoPhrase": "Black-owned services"
+  },
+  {
+    "id": "retail",
+    "label": "Retail",
+    "iconName": "ShoppingBag",
+    "order": 8,
+    "seoPhrase": "Black-owned shops"
+  },
+  {
+    "id": "trades",
+    "label": "Trades",
+    "iconName": "Hammer",
+    "order": 9,
+    "seoPhrase": "Black-owned contractors & trades"
+  },
+  {
+    "id": "greek",
+    "label": "Greek / D9",
+    "iconName": "Landmark",
+    "order": 10,
+    "seoPhrase": "Divine Nine chapters in Arizona"
+  },
+  {
+    "id": "arts",
+    "label": "Arts & Culture",
+    "iconName": "Palette",
+    "order": 11,
+    "seoPhrase": "Black arts & culture organizations"
+  },
+  {
+    "id": "family",
+    "label": "Family & Kids",
+    "iconName": "Baby",
+    "order": 12,
+    "seoPhrase": "Programs & places for Black families and kids"
+  }
+]

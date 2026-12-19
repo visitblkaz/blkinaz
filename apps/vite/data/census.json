@@ -1,0 +1,33 @@
+{
+  "verified": true,
+  "sources": {
+    "acs": "U.S. Census Bureau, American Community Survey 2020–2024 5-year estimates",
+    "abs": "U.S. Census Bureau, Annual Business Survey 2023",
+    "decennial": "U.S. Census Bureau, 2010 and 2020 Decennial Census",
+    "quickfacts": "U.S. Census Bureau, QuickFacts V2025, percent Black alone, July 1, 2025"
+  },
+  "population": { "blackAlone": 339563, "blackAloneShare": 4.6 },
+  "income": { "black": 63021, "all": 79964 },
+  "homeownership": { "black": 39.5, "all": 67.4 },
+  "business": { "year": 2023, "firms": 2458, "employees": 22590, "revenueBillions": 2.7 },
+  "growth": { "blackAlone": 30.9, "blackAloneOrCombo": 40.1, "blackAloneOrCombo2020": 446394, "totalState": 11.9 },
+  "cityShares": {
+    "asOf": "July 1, 2025",
+    "rows": [
+      { "place": "Arizona", "share": 5.9 },
+      { "place": "Phoenix", "share": 7.8 },
+      { "place": "Tucson", "share": 5.1 },
+      { "place": "Mesa", "share": 4.0 },
+      { "place": "Chandler", "share": 5.2 },
+      { "place": "Glendale", "share": 6.3 },
+      { "place": "Scottsdale", "share": 2.2 },
+      { "place": "Tempe", "share": 7.1 },
+      { "place": "Peoria", "share": 3.4 },
+      { "place": "Surprise", "share": 4.6 },
+      { "place": "Buckeye", "share": 6.4 },
+      { "place": "Gilbert", "share": 3.4 },
+      { "place": "Yuma", "share": 2.2 },
+      { "place": "Flagstaff", "share": 1.8 }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "sampleData": true,
+  "hubIntro": "Where to eat, where to go to church, where to get your hair done and which city fits you. For visitors and for people moving here.",
+  "porchIntro": "Events, the travel guide, the directory and the month ahead.",
+  "porchRoutes": [
+    {"id":"thisweek","title":"This Week in Black Arizona","blurb":"Concerts, church, step shows and day parties around Arizona, sorted by type.","show":true},
+    {"id":"hub","title":"Visit Black Arizona","blurb":"Visiting or moving here? Start with where to eat, where to go to church and where to get a cut.","show":true},
+    {"id":"directory","title":"The Directory","blurb":"Restaurants, churches, barbers, doctors and schools, sorted by city.","show":true},
+    {"id":"digest","title":"The Month Ahead","blurb":"This month's events, week by week.","show":true},
+    {"id":"submit","title":"Submit an event","blurb":"Hosting something? Send it in.","show":true}
+  ],
+  "digestMonth": "2027-01",
+  "digestOrderBy": "2026-12-28",
+  "digestBuyUrl": "",
+  "brevoFormUrl": "",
+  "announcement": "",
+  "highlightLabel": "Pick of the week",
+  "mapHeadline": "Find events near you",
+  "mapIntro": "What's on, city by city.",
+  "eventsHeadline": "Browse by category",
+  "eventsIntro": "What's on in Black Arizona this week.",
+  "footerHeadline": "See you\nout there.",
+  "footerBlurb": "Run by the BLK in AZ team.",
+  "endorsement": "",
+  "submitEmail": "listings@visitblackarizona.com",
+  "censusCaption": "Sources: U.S. Census Bureau, ACS 2020–2024 5-year estimates; Annual Business Survey 2023; 2010 & 2020 Decennial Census; QuickFacts (July 1, 2025).",
+  "census": [
+    {"value":4.6,"label":"Share of the state","detail":"Black alone","source":"U.S. Census Bureau, ACS 2020–2024 5-year estimates","format":"percent","verified":true},
+    {"value":339563,"label":"Black Arizonans","detail":"Black alone","source":"U.S. Census Bureau, ACS 2020–2024 5-year estimates","format":"number","verified":true},
+    {"value":63021,"label":"Black median household income (USD)","detail":"All Arizona households: $79,964","source":"U.S. Census Bureau, ACS 2020–2024 5-year estimates","format":"number","verified":true},
+    {"value":39.5,"label":"Black homeownership rate","detail":"All Arizona households: 67.4%","source":"U.S. Census Bureau, ACS 2020–2024 5-year estimates","format":"percent","verified":true}
+  ]
+}

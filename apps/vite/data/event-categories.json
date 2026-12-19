@@ -1,0 +1,9 @@
+[
+  {"id":"concerts","label":"Concerts","iconName":"Music","blurb":"Live music: jazz, gospel, hip-hop, R&B.","order":0},
+  {"id":"social","label":"Social","iconName":"PartyPopper","blurb":"Day parties, mixers, brunches and nights out.","order":1},
+  {"id":"church","label":"Church","iconName":"Church","blurb":"Revivals, choir nights, special services.","order":2},
+  {"id":"greek","label":"Greek / D9","iconName":"Landmark","blurb":"Step shows, socials and service days from the Divine Nine.","order":3},
+  {"id":"community","label":"Community","iconName":"HeartHandshake","blurb":"Town halls, health fairs, volunteer days.","order":4},
+  {"id":"business","label":"Business","iconName":"Briefcase","blurb":"Networking nights, pop-up markets, owner talks.","order":5},
+  {"id":"family","label":"Family","iconName":"Baby","blurb":"Story time, festivals, things to do with the kids.","order":6}
+]

@@ -1,0 +1,29 @@
+/* App-owned accessibility basics. Colors come from the design tokens. */
+
+/* A clear focus ring on everything you can tab to. */
+:where(a, button, select, input, textarea, summary, [tabindex]):focus-visible {
+  outline: 3px solid var(--ring);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+.bg-primary :where(a, button, select, input, textarea, summary):focus-visible {
+  outline-color: var(--primary-foreground);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Respect "reduce motion" in the phone or computer settings. */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

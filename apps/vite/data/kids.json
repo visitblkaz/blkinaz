@@ -1,0 +1,45 @@
+[
+  {
+    "slug": "afri-soul-education-center",
+    "name": "Afri-Soul Education Center",
+    "city": "Phoenix",
+    "kind": "Education center",
+    "address": "1021 E. Washington St., Phoenix, AZ 85034",
+    "website": "https://www.afri-soul.com/programs",
+    "description": "Education center at the historic Swindall Tourist Inn running youth empowerment and STEAM programs for ages 8–17.",
+    "ages": "8–17",
+    "lastVerified": "2026-12-19"
+  },
+  {
+    "slug": "100-black-men-of-phoenix",
+    "name": "100 Black Men of Phoenix",
+    "city": "Phoenix",
+    "kind": "Mentoring",
+    "address": "515 East Grant Street, Phoenix, AZ 85004",
+    "website": "https://www.100blackmenofphoenix.com/",
+    "description": "Mentoring organization whose Men of Tomorrow Academy is a tuition-free leadership program for male youth ages 13–18.",
+    "ages": "13–18",
+    "lastVerified": "2026-12-19"
+  },
+  {
+    "slug": "omega-youth-leadership-academy-oyla",
+    "name": "Omega Youth Leadership Academy (OYLA)",
+    "city": "Phoenix",
+    "kind": "Mentoring academy",
+    "website": "https://www.oyla.org/about",
+    "description": "Year-round in-person mentoring academy in Phoenix for males in 5th–12th grades.",
+    "ages": "Grades 5–12",
+    "lastVerified": "2026-12-19"
+  },
+  {
+    "slug": "shellie-s-early-start-learning-center",
+    "name": "Shellie's Early Start Learning Center",
+    "city": "Phoenix",
+    "kind": "Childcare & early learning",
+    "address": "3740 West Camelback Road, Phoenix, AZ 85019",
+    "website": "https://shelliesearlystart.com",
+    "description": "Childcare and early learning center, women-owned and Black-owned, serving infants to age 12.",
+    "ages": "Infants–12",
+    "lastVerified": "2026-12-19"
+  }
+]

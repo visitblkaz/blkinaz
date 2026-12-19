@@ -1,0 +1,1342 @@
+[
+  {
+    "slug": "first-institutional-baptist",
+    "name": "First Institutional Baptist Church",
+    "category": "churches",
+    "city": "Phoenix",
+    "address": "1141 E Jefferson St, Phoenix, AZ 85034",
+    "website": "https://fibcaz.org",
+    "description": "Baptist congregation in Phoenix with Sunday worship.",
+    "source": "Official website (fibcaz.org)",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working",
+    "kids": true
+  },
+  {
+    "slug": "lo-los-chicken-waffles",
+    "name": "Lo-Lo's Chicken & Waffles",
+    "category": "restaurants",
+    "city": "Phoenix",
+    "address": "1220 S Central Ave, Phoenix, AZ 85004",
+    "website": "https://loloschickenandwaffles.com",
+    "description": "Chicken and waffles and soul food in Phoenix.",
+    "source": "Official website (loloschickenandwaffles.com)",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working",
+    "kids": true
+  },
+  {
+    "slug": "real-life-ministries-surprise",
+    "name": "Real Life Ministries",
+    "category": "churches",
+    "city": "Surprise",
+    "address": "13174 W Foxfire Dr Building B, Surprise, AZ 85378",
+    "website": "https://www.rlmdestiny.com",
+    "description": "Sunday services at 9:00 AM and 11:15 AM. Founded in July 2009 by Pastors Cliff and Loree Bryant. Its own tagline: \"Real People. Real Faith. Real Change.\"",
+    "source": "Official website (rlmdestiny.com)",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "chef-brian-s-comfort-kitchen",
+    "name": "Chef Brian's Comfort Kitchen",
+    "category": "restaurants",
+    "city": "Tucson",
+    "address": "804 S 6th Avenue, Tucson, AZ 85701",
+    "website": "https://www.chefbrianscomfortkitchen.com/",
+    "description": "Artisan takes on classic comfort food — fried chicken, seafood and vegan dishes; dine-in by reservation.",
+    "source": "Its own homepage states verbatim: \"We are a black owned, family owned business.\"",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "latha-restaurant-and-bar",
+    "name": "LATHA Restaurant and Bar",
+    "category": "restaurants",
+    "city": "Phoenix",
+    "address": "628 East Adams Street, Phoenix, AZ 85004",
+    "website": "https://www.lathaphx.com/about-evelia",
+    "social": [
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/lathaphx/"
+      }
+    ],
+    "description": "Restaurant and bar celebrating the food of Africa and the African diaspora, with an on-site market.",
+    "source": "Its own About page profiles founder Evelia Davis, her African American Studies background, and a market of goods \"made and designed by Black artisans.\" (The page does not use the literal phrase \"Black-owned\"; support is the founder framing on her own About page.)",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "lush-cafe-and-lounge",
+    "name": "Lush Cafe and Lounge",
+    "category": "restaurants",
+    "city": "Tempe",
+    "address": "7470 Priest Dr, Tempe, AZ 85283 (as the Black Chamber publishes it)",
+    "website": "https://lushcafeandlounge.com/",
+    "social": [
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/lushcafeandlounge/"
+      }
+    ],
+    "description": "Upscale dining with chef-inspired cuisine, cocktails and live music.",
+    "source": "Listed in the Black Chamber of Arizona's own directory: https://blackchamberaz.org/directory/lush-cafe-and-lounge/ — fetched live Dec 19, 2026.",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "warren-s-supper-club",
+    "name": "Warren's Supper Club",
+    "category": "restaurants",
+    "city": "Chandler",
+    "address": "1040 N 54th Street, Chandler, AZ 85226",
+    "website": "https://www.warrenssupperclub.com/about/",
+    "social": [
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/warrenssupperclub/"
+      }
+    ],
+    "description": "Supper club restaurant.",
+    "source": "Its own About page names \"Larry & Rasheedah White, Proprietors\"; the Black Chamber of Arizona's own gala honoree page profiles them as the owners behind LRW Concepts, naming Warren's Supper Club among their restaurants.",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "monroe-s-hot-chicken",
+    "name": "Monroe's Hot Chicken",
+    "category": "restaurants",
+    "city": "Phoenix",
+    "address": "45 W. Jefferson St. Suite K, Downtown Phoenix, AZ 85003",
+    "website": "http://monroeshotchicken.com/",
+    "description": "Nashville-style hot chicken spot in the historic Luhrs Tower.",
+    "source": "The Black Chamber of Arizona's own gala honoree page names Monroe's Hot Chicken as one of Larry & Rasheedah White's LRW Concepts restaurant brands.",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "brunch-and-sip",
+    "name": "Brunch & Sip",
+    "category": "restaurants",
+    "city": "Phoenix",
+    "address": "3714 E. Indian School Rd, Phoenix, AZ 85018",
+    "website": "http://brunchnsip.com/",
+    "social": [
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/p/DSg29PejXtS/"
+      }
+    ],
+    "description": "All-day brunch restaurant, family-owned by a husband-and-wife duo.",
+    "source": "The Black Chamber of Arizona's own gala honoree page names Brunch & Sip among Larry & Rasheedah White's LRW Concepts brands and profiles them as its owners.",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "lasgidi-cafe",
+    "name": "Lasgidi Cafe",
+    "category": "restaurants",
+    "city": "Phoenix",
+    "address": "1153 East Jefferson Street, Phoenix, AZ 85034-2209",
+    "website": "https://www.lasgidicafe.com/",
+    "description": "Nigerian-American food truck and catering company blending Nigerian and soul food.",
+    "source": "Its own homepage names owner/head chef Chef Patty and calls Lasgidi \"the valley's first woman owned Nigerian-American food truck.\" (Support is the Nigerian-American ownership framing on its own homepage, worded as the business states it.)",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "a-t-oasis-coffee-and-tea-shop",
+    "name": "A.T. Oasis Coffee & Tea Shop",
+    "category": "restaurants",
+    "city": "Phoenix",
+    "address": "4613 E. Thomas Rd., Phoenix, AZ 85018",
+    "website": "https://atoasiscoffee.com/about",
+    "description": "Ethiopian coffee and tea shop built as a neighborhood gathering place.",
+    "source": "Its own About page states it was founded in 2013 by owner Aisha Tedros, \"originally from Eritrea,\" with her husband Abdul. (The page does not use the words \"Black-owned.\")",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "ms-martha-s-caribbean-kitchen",
+    "name": "Ms. Martha's Caribbean Kitchen",
+    "category": "restaurants",
+    "city": "Phoenix",
+    "address": "1820 W Northern Ave Suite #110, Phoenix, AZ 85021",
+    "website": "https://msmarthaskitchen.com/",
+    "social": [
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/msmarthascaribbeankitchen/"
+      }
+    ],
+    "description": "Caribbean restaurant serving jerk chicken, oxtail, curry goat and Jamaican patties, owned by Martha Laurencin.",
+    "source": "Its own Instagram captions carry \"#blackownedbusiness\" — e.g., its Dec 18, 2025 post (\"Open all weekend come see us!\") uses #blackownedbusiness among its hashtags. Own-post evidence under the owner's extended rule (Dec 19, 2026); most recent own post found Dec 18, 2026, so the active-account rule is met.",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "sugarjam-the-southern-kitchen",
+    "name": "SugarJam The Southern Kitchen",
+    "category": "restaurants",
+    "city": "Scottsdale",
+    "address": "15111 North Hayden Rd, Suite 170, Scottsdale, AZ 85260",
+    "website": "https://www.sjsouthernkitchen.com/",
+    "social": [
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/sugarjam1/"
+      }
+    ],
+    "description": "Southern brunch restaurant and bakery in the Scottsdale Airpark, owned by chef Dana Dumas.",
+    "source": "Black-owned per Scottsdale Progress feature \"That's Her Jam\" (Scottsdale.org): Dumas quoted, \"I am the only woman-owned, Black-owned entity in North Scottsdale… I own a Black-owned business.\" Corroborated by Scottsdale.com (2025), naming it one of two Black-owned restaurants chosen for Ebony magazine's Ebony 45 Eats. (Widened-rule pass, Dec 19, 2026.)",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "sweet-magnolia-smokehouse",
+    "name": "Sweet Magnolia Smokehouse",
+    "category": "restaurants",
+    "city": "Phoenix",
+    "address": "4929 E Chandler Blvd Ste 405, Phoenix, AZ 85048",
+    "website": "https://www.sweetmagnoliasmokehouse.com/about",
+    "social": [
+      {
+        "label": "Instagram",
+        "url": "https://instagram.com/magnoliasmokehouseofficial"
+      }
+    ],
+    "description": "Southern-style barbecue smokehouse in Ahwatukee, smoking meats since 2011, with food truck and catering.",
+    "source": "Its Google business profile states under \"From the business: Identifies as Black-owned\" (mirrored on its own About page); DoorDash listing also carries a \"Black Owned\" tag. (Widened-rule pass, Dec 19, 2026.)",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "janet-and-ray-s",
+    "name": "Janet & Ray's",
+    "category": "restaurants",
+    "city": "Tucson",
+    "address": "5443 E 22nd St, Tucson, AZ 85711",
+    "website": "https://janetandrays.com/",
+    "description": "Caribbean-soul fusion restaurant on East 22nd Street, with a rotating menu and no-pork soul food.",
+    "source": "Black-owned per This Is Tucson / Arizona Daily Star (tucson.com): owner Dollie Pearce quoted, \"You run into so much opposition as a Black business owner,\" describing the restaurant as \"a space for Black people in Tucson.\" Also listed in Tucson Foodie's \"15+ Black-Owned Restaurants, Bars, & Makers in Tucson\" (updated Mar 2, 2026). (Widened-rule pass, Dec 19, 2026.)",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "cafe-desta",
+    "name": "Cafe Desta",
+    "category": "restaurants",
+    "city": "Tucson",
+    "address": "758 S Stone Ave, Tucson, AZ 85701",
+    "website": "http://www.destacafe.com/",
+    "description": "Ethiopian and Eritrean restaurant south of downtown, serving traditional meat and vegan dishes with injera since 2010.",
+    "source": "Black-owned per Yelp Official Blog, Jan 2021, \"Yelp Names Black-Owned Businesses to Watch in 2021\" — a list of businesses that \"self-identified with the Black-owned attribute on Yelp,\" including \"Cafe Desta – Tucson, AZ.\" Also in Tucson Foodie's Black-owned guide (updated Mar 2, 2026). Operating status confirmed open (Yelp page updated Oct 2026 with a current review; its Instagram is dormant, which does not reflect closure). (Widened-rule pass, Dec 19, 2026.)",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "ocho-rios-jerk-spot",
+    "name": "Ocho Rios Jerk Spot",
+    "category": "restaurants",
+    "city": "Phoenix",
+    "address": "4220 W Northern Ave Suite 104, Phoenix, AZ 85051 (as its own site now publishes it)",
+    "website": "https://ochoriosjerkspot.com/ocho-rios-jerk-spot-north-phoenix",
+    "description": "Jamaican and Caribbean restaurant, bar and brunch spot serving jerk chicken, oxtail and curry dishes.",
+    "source": "Its Google business profile carries the attributes \"Identifies as Black-owned / Identifies as women-owned\"; DoorDash/Uber Eats listings carry \"Black Owned\" tags, and it appears in Black Restaurant Week's \"9 Top Notch Black-Owned Places To Eat At In Phoenix.\" (Widened-rule pass, Dec 19, 2026.)",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "honey-bear-s-bbq",
+    "name": "Honey Bear's BBQ",
+    "category": "restaurants",
+    "city": "Phoenix",
+    "address": "5012 E Van Buren St, Phoenix, AZ 85008",
+    "website": "https://honeybearsbbq.com",
+    "description": "Tennessee-style barbecue institution serving Phoenix since 1986 — ribs, pulled pork, brisket and family packs.",
+    "source": "Listed in the Arizona Cardinals' \"Community Spotlight: Black-Owned Businesses\" (azcardinals.com); Uber Eats/DoorDash listings carry the \"Black-owned\" tag. (Widened-rule pass, Dec 19, 2026.)",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "red-velvet-recipes",
+    "name": "Red Velvet Recipes",
+    "category": "restaurants",
+    "city": "Phoenix",
+    "address": "6828 S. Central Avenue, Phoenix, AZ 85042",
+    "website": "http://www.redvelvetrecipes.com/",
+    "social": [
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/redvelvetrecipes/"
+      }
+    ],
+    "description": "South Phoenix bakery built on a 75-year-old family red velvet cake recipe, now also serving brunch, lunch and catering.",
+    "source": "Black-owned per Dining Out Phoenix, \"Red Velvet Recipes Bakes Cakes With a Side of Family Love\" (~Sept 2026): owner Myesha Harris \"hopes her visibility as a Black business owner can encourage younger generations.\" (Widened-rule pass, Dec 19, 2026.)",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "urban-fresh",
+    "name": "Urban Fresh",
+    "category": "restaurants",
+    "city": "Tucson",
+    "address": "73 East Pennington Street, Tucson, AZ 85701",
+    "website": "https://urbanfreshaz.com/",
+    "description": "100% plant-based downtown restaurant serving wraps, burritos, smoothies and juices.",
+    "source": "Black-owned per VegNews, Jul 24, 2020, reporting Yelp's list of highest-rated Black-owned vegan restaurants, which includes Urban Fresh (Tucson, AZ); Visit Tucson's own listing also tags it \"Black-Owned Businesses,\" and Tucson Foodie's Black-owned guide (updated Mar 2, 2026) includes it. (Widened-rule pass, Dec 19, 2026.)",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "charlie-mae-s-southern-bistro",
+    "name": "Charlie Mae's Southern Bistro",
+    "category": "restaurants",
+    "city": "Phoenix",
+    "address": "2319 E Indian School Rd, Phoenix, AZ 85016",
+    "website": "https://charliemaessouthernbistro.com/",
+    "description": "Soul food bistro serving fried chicken, collard greens, mac and cheese and candied yams rooted in African American culinary traditions.",
+    "source": "Black-owned per Yelp, \"Top 10 Best Black Owned Restaurants in Phoenix (2026 Guide),\" which tags Charlie Mae's \"Black-owned\"; also listed in the Arizona Cardinals Black-owned spotlight. Operating status confirmed open (Google listing \"Active / Open Now\"; Restaurantji updated Nov 11, 2026). (Widened-rule pass, Dec 19, 2026.)",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "stacy-s-off-da-hook-bbq-and-soul-food",
+    "name": "Stacy's Off Da Hook BBQ and Soul Food",
+    "category": "restaurants",
+    "city": "Phoenix",
+    "address": "1804 W Glendale Ave, Phoenix, AZ 85021",
+    "description": "Barbecue and soul food spot known for crispy fried chicken, catfish, ribs and scratch-made sides.",
+    "source": "Black-owned per Phoenix New Times, \"Where to Find Outstanding Food From Black-Owned Restaurants in Greater Phoenix,\" which includes Stacy's Off Da Hook at 1804 West Glendale Avenue; also in the Arizona Cardinals Black-owned spotlight. (Widened-rule pass, Dec 19, 2026.)",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working",
+    "website": "https://www.facebook.com/StacysOffDaHook"
+  },
+  {
+    "slug": "zemam-s-ethiopian-restaurant",
+    "name": "Zemam's Ethiopian Restaurant",
+    "category": "restaurants",
+    "city": "Tucson",
+    "address": "2731 E Broadway Blvd, Tucson, AZ 85716 per its Google listing",
+    "website": "http://zemamsrestaurants.com/",
+    "description": "Tucson's first Ethiopian restaurant, family-owned since 1993, now the anchor of the Z Street market on Broadway.",
+    "source": "Black-owned per Tucson Foodie, \"15+ Black-Owned Restaurants, Bars, & Makers in Tucson\" (updated Mar 2, 2026), which includes Zemam's Ethiopian Cuisine, opened 1993 by Amanuel Gebremariam. Operating status confirmed open (Tucson Spotlight, Apr 2, 2025: reopened after a major expansion as part of Z-Street). (Widened-rule pass, Dec 19, 2026.)",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "divinity-beauty-bar",
+    "name": "Divinity Beauty Bar",
+    "category": "hairstylists",
+    "city": "Tucson",
+    "address": "5743 East Speedway Blvd., Tucson, AZ",
+    "website": "http://divinitybeautybaraz.com/",
+    "social": [
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/reel/DLDZW2BTHQH/"
+      }
+    ],
+    "description": "Full-service salon for silk presses, natural hair, braids, locs, wigs and extensions.",
+    "source": "The business's own Instagram caption: \"a premier Black-owned salon in Tucson, Arizona\"; address and GlossGenius booking links published on its own website.",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "chaundrell-denise-luxury-head-spa-and-hair-care",
+    "name": "Chaundrell Denise Luxury Head Spa & Hair Care",
+    "category": "hairstylists",
+    "city": "Chandler",
+    "address": "4940 W Ray Rd, Suite 1 Room 129, Chandler, AZ 85226",
+    "website": "https://www.stylesbychaundrell.com/",
+    "social": [
+      {
+        "label": "Booking",
+        "url": "https://www.vagaro.com/chaundrelldenisehaircare"
+      }
+    ],
+    "description": "Luxury head spa and hair care studio for silk presses, sew-ins, braids and scalp care.",
+    "source": "Its own Instagram/Facebook announce it as a \"Black owned Luxury Head Spa\" in Chandler and publish this address. (Note: its own website footer still shows an older Phoenix address; the Chandler address is what its Aug 2026 posts and current Vagaro page publish.)",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "all-mix-d-up-beauty-lounge",
+    "name": "All Mix'd Up Beauty Lounge",
+    "category": "hairstylists",
+    "city": "Chandler",
+    "address": "590 N Alma School Rd. Suite 13, Chandler, AZ 85224",
+    "website": "https://allmixdupaz.com",
+    "social": [
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/allmixdupaz"
+      }
+    ],
+    "description": "Beauty lounge known for precision silk presses and healthy hair.",
+    "source": "Listed in the Black Chamber of Arizona's own directory (https://blackchamberaz.org/directory/all-mixd-up-beauty-lounge/), which publishes this address, website and Instagram.",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "queenzofphx",
+    "name": "QueenzofPHX",
+    "category": "hairstylists",
+    "city": "Phoenix",
+    "address": "4131 N 24th St, Suite 12, Phoenix, AZ 85016",
+    "website": "https://queenzofphx.com/",
+    "social": [
+      {
+        "label": "Booking",
+        "url": "https://www.vagaro.com/SSATH9"
+      }
+    ],
+    "description": "Hair salon dedicated to African American hair — silk presses, relaxers, locs and extensions.",
+    "source": "Its own Vagaro booking page states \"QueenzofPHX is a black-owned hair salon\" and publishes this address. (Some secondary sources show \"Ste 112\"; Suite 12 is what its own Vagaro page publishes.)",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "brittany-s-creations-natural-hair-salon",
+    "name": "Brittany's Creations Natural Hair Salon",
+    "category": "hairstylists",
+    "city": "Chandler",
+    "address": "3431 W. Frye Road, Ste. 4, Rm. 221, Chandler, AZ 85226",
+    "website": "https://www.brittanyscreations.com/book-online",
+    "social": [
+      {
+        "label": "Facebook",
+        "url": "https://www.facebook.com/brittanyscreationsaz"
+      }
+    ],
+    "description": "Natural hair salon for locs, microlocs and silk presses, owned by Brittany Rayford.",
+    "source": "Its own Facebook grand-opening post (Sept 13, 2026) describes it as \"Black-owned and woman-owned.\" Own-post evidence under the owner's extended rule (Dec 19, 2026); most recent own post found Dec 3, 2026, so the active-account rule is met. (No Vagaro page for this salon could be found; booking runs through its own website.)",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "ambiance-beauty-bar",
+    "name": "Ambiance Beauty Bar",
+    "category": "hairstylists",
+    "city": "Mesa",
+    "address": "623 W Southern Ave, Suite 7, Mesa, AZ 85210",
+    "website": "https://www.ambiancebeautybar.com/",
+    "description": "Luxury beauty bar and salon suites for hair extensions, custom wigs, sew-ins and natural hair styling.",
+    "source": "Black-owned per The Knot marketplace profile for Ambiance Beauty Bar (crawled Dec 2026), which lists under Business Attributes: \"Black-owned Business.\" Its own pages do not state it (confirmed again Dec 19, 2026). (Widened-rule pass, Dec 19, 2026.)",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "free-expressions-by-dashonna",
+    "name": "Free Expressions by Dashonna",
+    "category": "hairstylists",
+    "city": "Tempe",
+    "address": "115 W 6th St, Tempe, AZ 85281 (suite number varies across sources; the Downtown Tempe directory publishes the street address without a suite)",
+    "website": "http://freeexpressionsbydashonna.strikingly.com/",
+    "description": "Natural hair care salon in Downtown Tempe, owned and operated by licensed cosmetologist Dashonna Johnson.",
+    "source": "Listed in Downtown Tempe's Black-Owned Business Directory (fetched live Dec 19, 2026): \"Free Expressions by Dashonna — 115 W 6th Street. Dashonna Johnson is the owner and operator of Free Expressions Salon in Downtown Tempe… specializing in natural hair care.\" (Widened-rule pass, Dec 19, 2026.)",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "sa-nia-salon",
+    "name": "Sa'Nia Salon",
+    "category": "hairstylists",
+    "city": "Phoenix",
+    "address": "4302 E Ray Rd, Suite 103, Phoenix, AZ 85044",
+    "website": "https://saniasalon.setmore.com/",
+    "description": "Natural hair salon in Ahwatukee for silk presses, braids, weaves and extensions, by appointment.",
+    "source": "Black-owned per UrbanMatter Phoenix, \"15 Black-Owned Hair Salons Where You Can Get a Fresh Look Near Phoenix\" (crawled Dec 2026), which includes Sa'Nia Salon at the Ray Rd address; its Google-derived profile attributes also list \"black-owned, women-owned,\" and owner Crystal Boyd's own Apr 28, 2025 post calls it a Black-owned salon. (Widened-rule pass, Dec 19, 2026.)",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "remilaku-s-all-natural-beauty-salon-and-spa",
+    "name": "Remilaku's All Natural Beauty Salon and Spa",
+    "category": "hairstylists",
+    "city": "Tucson",
+    "address": "6015 E 22nd St, Tucson, AZ 85711",
+    "website": "http://remilakus-natural-beauty-salon-and-spa.square.site",
+    "description": "All-natural, chemical-free beauty salon and spa for locs, braids, natural hair care and spa services, by appointment.",
+    "source": "Its own Facebook page uses #BlackOwnedSalon / #BlackOwnedBusiness on its own posts and publishes the address — own-post evidence; the earlier hold was only that its links could not be fetched live, and the Square booking link is now confirmed live. (Widened-rule pass, Dec 19, 2026.)",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "euphoria-reign",
+    "name": "Euphoria Reign",
+    "category": "hairstylists",
+    "city": "Youngtown",
+    "address": "11116 W. California Ave, Suite K, Youngtown, AZ 85363 (as its own website publishes it)",
+    "website": "https://euphoriareign.com/",
+    "description": "Luxury vegan salon and wig studio.",
+    "source": "Its own Facebook hashtags identify it as Black-owned (recorded in the earlier pass); the only prior failing was that no street address was published, and its own website now publishes the Youngtown address. (Widened-rule pass, Dec 19, 2026.)",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "tko-hair-studio",
+    "name": "TKO Hair Studio",
+    "category": "hairstylists",
+    "city": "Chandler",
+    "address": "393 W Warner Rd, Suite 111, Chandler, AZ 85225",
+    "website": "http://tkohairstudioaz.booksy.com/a/",
+    "social": [
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/tko_hair_studio"
+      }
+    ],
+    "description": "Natural-hair studio for locs, silk presses, braids and highlights, run by Kahndra Chauntay (\"Thehairdiva\").",
+    "source": "Its own Instagram caption (Apr 17, 2026) carries the hashtag \"#arizona black owned hair salon\" — own-post evidence under the owner's extended rule (Dec 19, 2026); most recent own post found Dec 13, 2026, so the active-account rule is met. Corroborated by the Freedmen's Directory Chandler salon list, compiled from Google profiles carrying the Black-owned ownership attribute. (New-source sweep, Dec 19, 2026.)",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "hairloks-by-arlette",
+    "name": "HAIRLOKS by ARLETTE",
+    "category": "hairstylists",
+    "city": "Chandler",
+    "address": "300 N Gila Springs Blvd, Chandler, AZ 85226",
+    "website": "https://hairloksbyarlette.com/",
+    "social": [
+      {
+        "label": "Booking",
+        "url": "https://hairloksbyarlette.glossgenius.com/"
+      }
+    ],
+    "description": "Natural hair care salon for locs, braids and twists, founded in 1996 by master stylist Arlette Pender; in Scottsdale for 18 years before moving to Chandler in 2023.",
+    "source": "Black-owned per Scottsdale Progress (scottsdale.org), \"Protests drive support for black-owned businesses,\" which lists HAIRLOKS by ARLETTE among Black-owned businesses; Black River Life's profile of founder Arlette Pender (Mar 2025) recounts her move to the Chandler space in 2023. (New-source sweep, Dec 19, 2026 — Job 3, the Chandler salon check.)",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "diamond-barber-and-salon-shop",
+    "name": "Diamond Barber and Salon Shop",
+    "category": "barbers",
+    "city": "Phoenix",
+    "address": "3575 W Dunlap Ave, Phoenix, AZ 85051",
+    "website": "https://diamondbarbershopsalon.com/services/black-barber-shop-phoenix",
+    "social": [
+      {
+        "label": "Services",
+        "url": "https://diamondbarbershopsalon.com/services"
+      }
+    ],
+    "description": "Barbershop specializing in fades and textured/coily hair.",
+    "source": "Its own website states verbatim \"Black-owned & operated\" and \"We are a Black-owned and operated barber shop in Phoenix.\"",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "cut-and-dry-cut-and-dry-tucson",
+    "name": "Cut & Dry (Cut and Dry Tucson)",
+    "category": "barbers",
+    "city": "Tucson",
+    "address": "5595 E. 5th St #111, Tucson, AZ 85711",
+    "website": "https://www.cutanddrytucson.com/",
+    "social": [
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/reel/DawO_7YDlEN/"
+      }
+    ],
+    "description": "Shop for textured hair with barbers, a braider/loctician, and a stylist under one roof.",
+    "source": "Its own website is titled \"Black Owned\" and states \"Tucson's Black-owned shop for textured hair\"; street address as published on its own Instagram.",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "mobazz-barbershop",
+    "name": "MoBazz Barbershop",
+    "category": "barbers",
+    "city": "Scottsdale",
+    "address": "4332 N Wells Fargo Ave, Suite 23, Scottsdale, AZ 85251",
+    "website": "https://www.instagram.com/mobazz.barbershop",
+    "description": "Old Town Scottsdale barbershop specializing in Black hair and textured cuts.",
+    "source": "Its own Instagram post (Nov 30, 2026) states verbatim: \"Black-owned, specializing in Black hair and textured cuts.\" Own-post evidence under the owner's extended rule (Dec 19, 2026); most recent own post found Dec 18, 2026, so the active-account rule is met.",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "ace-of-fades-executive-barbershop",
+    "name": "Ace of Fades Executive Barbershop",
+    "category": "barbers",
+    "city": "Phoenix",
+    "address": "3201 N 16th St, Phoenix, AZ 85016 (as its own site publishes it)",
+    "website": "https://www.aceoffadesaz.com/",
+    "description": "Executive barbershop in Central Phoenix for fades, flat tops, beard trims and tapers, established 2015.",
+    "source": "Listed as a Black barbershop in Cultured Grooming's \"Best Black Barbers in Phoenix (2026)\" (built from Google Maps data); corroborated by FOX 10 Phoenix, \"Juneteenth: Phoenix businesses along 'The Black Row' celebrate\" (June 2026), which names the brand's second shop, Ace of Fades 2, among \"10 black-owned businesses\" on the Black Row. (Widened-rule pass, Dec 19, 2026.)",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "rookiefresh-barbershop",
+    "name": "Rookiefresh Barbershop",
+    "category": "barbers",
+    "city": "Phoenix",
+    "address": "10540 W Indian School Rd, Suite 3, Phoenix, AZ 85037",
+    "website": "https://www.rookiefreshbarbershop.com/book-online",
+    "description": "West Phoenix barbershop founded by Clark Williams Jr., specializing in fades and cuts for all hair types.",
+    "source": "Its Google business-profile attribute, carried on its AfroAmericanBarberFinder listing: \"Identifies as Black-owned.\" Corroborated by Giftly (updated Nov 1, 2026): \"This black-owned barbershop…\" (Widened-rule pass, Dec 19, 2026.)",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "stay-blessed-barbershop-and-suites",
+    "name": "Stay Blessed Barbershop & Suites",
+    "category": "barbers",
+    "city": "Phoenix",
+    "address": "7825 N 35th Ave, Phoenix, AZ 85051",
+    "website": "https://stayblessedaz.com/",
+    "description": "Woman- and LGBTQ+-owned neighborhood barbershop and private suites on North 35th Avenue.",
+    "source": "Its Google business-profile attributes, carried on its AfroAmericanBarberFinder listing: \"Recognizes as Black-owned,\" alongside \"Recognized as a women-owned business.\" Its own posts state woman-/LGBTQ+-owned only, so the Black-owned claim rests on this legitimate third-party attribute. (Widened-rule pass, Dec 19, 2026.)",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "phx-fades",
+    "name": "PHX Fades",
+    "category": "barbers",
+    "city": "Phoenix",
+    "address": "2601 W Dunlap Ave #17, Phoenix, AZ 85017 (as its Booksy/Google listing publishes it)",
+    "website": "http://phxfades.booksy.com/",
+    "description": "Seven-day-a-week barbershop for fades, braids, locs and beard work, built by owner Kevin \"Clipper Kev\" Wakefield.",
+    "source": "Black-owned per Rob Hunter, \"My Barber Is the Smartest Person I Know\" (Substack feature on PHX Fades, 2026), quoting owner Kevin Wakefield on running \"a Black business.\" (Widened-rule pass, Dec 19, 2026.)",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "tommie-s-barber-beauty",
+    "name": "Tommie's Barber-Beauty",
+    "category": "barbers",
+    "city": "Tucson",
+    "address": "3400 E Speedway Blvd, Suite 100, Tucson, AZ 85716",
+    "website": "http://tommiesbarberbeauty.com/",
+    "description": "Family barbershop and beauty salon run by master barbers and hair designers, serving Tucson for decades.",
+    "source": "Listed on the African American Museum of Southern Arizona (AAMSAZ) \"Black Businesses\" page (fetched live Dec 19, 2026): \"Tommie's Barber-Beauty, 3400 East Speedway Suite 100, Tucson, AZ 85716.\" Corroborated by AfroAmericanBarberFinder: \"Tommie's Barber - Beauty is a black-owned barbershop located in Arizona.\" (Widened-rule pass, Dec 19, 2026.)",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "tailored-by-emmanuel",
+    "name": "Tailored by Emmanuel",
+    "category": "barbers",
+    "city": "Phoenix",
+    "address": "7430 S 48th St, Unit 102, Phoenix, AZ 85042",
+    "website": "https://square.site/book/6W2CDFFXAYN7P/tailored-by-emmanuel-phoenix-az",
+    "description": "Appointment barbershop in Ahwatukee for tailored cuts, fades and beard work.",
+    "source": "Black-owned per Black Owned Compass directory listing (crawled Dec 2026): \"Tailored by Emmanuel is a Black-owned appointment barbershop in the Ahwatukee area of Phoenix…\"; corroborated by Black Phoenix Arizona, \"Phoenix's Black-Owned Barbershops Still Holdin' It Down\" (Dec 20, 2023). (Widened-rule pass, Dec 19, 2026.)",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "kuttz-barber-shop-and-college",
+    "name": "Kuttz Barber Shop & College",
+    "category": "barbers",
+    "city": "Flagstaff",
+    "address": "2219 E 7th Ave, Flagstaff, AZ 86004",
+    "website": "https://kuttz.com/barbershop/",
+    "description": "Barbershop and barber college founded by Jabarha Nichols, offering professional and student cuts, fades and hot towel shaves.",
+    "source": "Listed in the Support Black Owned directory (supportblackowned.com, fetched live Dec 19, 2026) at this address, \"Founded by Jabarha Nichols\"; the Greater Flagstaff Chamber's \"Leadership @7000ft — Jabarah Nichols\" (Jan 2026) and Choose Flagstaff confirm him as founder/owner. (Widened-rule pass, Dec 19, 2026.)",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "trnd-setters-barbershop",
+    "name": "TRND Setters Barbershop",
+    "category": "barbers",
+    "city": "Tempe",
+    "address": "707 S Farmer Ave, Suite 122, Tempe, AZ 85281",
+    "website": "https://www.trndsettersbarbershop.com/book-now",
+    "description": "Barbershop in the heart of Tempe, open seven days, walk-ins welcome.",
+    "source": "Listed in Downtown Tempe's Black-Owned Business Directory (fetched live Dec 19, 2026): \"TRND Setters Barbershop — 707 S Farmer Ave, Suite 122.\" (Widened-rule pass, Dec 19, 2026.)",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "the-gallery-hair-experience",
+    "name": "The Gallery Hair Experience",
+    "category": "barbers",
+    "city": "Phoenix",
+    "address": "3314 N 24th St, Suite 104, Phoenix, AZ 85016",
+    "website": "http://www.gallery-hairexperience.com/",
+    "social": [
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/thegalleryhair"
+      }
+    ],
+    "description": "Full-service barbershop and salon established 2013, owned by Cerrone Burton; cuts, locs and hot-towel shaves; relocated to 24th Street in 2026 from Dunlap Avenue.",
+    "source": "Black-owned per the platform owner's direct knowledge, stated Dec 19, 2026 — the same basis as Real Life Ministries' designation. The shop's own pages and its Google/Yelp profiles do not state ownership (its own description says it specializes in \"African American, Latino, and Caucasian hair,\" a service description, not an ownership claim), so the designation rests on the owner's word and is recorded that way. (New-source sweep, Dec 19, 2026 — Job 2.)",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "greater-bethel-ame-church",
+    "name": "Greater Bethel AME Church",
+    "category": "churches",
+    "city": "Phoenix",
+    "address": "7040 S 40th St, Phoenix, AZ 85042",
+    "website": "http://www.greaterbethelaz.com/",
+    "description": "African Methodist Episcopal congregation in South Phoenix led by Rev. Juli L. Boyd.",
+    "source": "Its own site states the AME Church mission and its Free African Society roots; the AME Church is the historically Black denomination founded by Richard Allen. (Note: site's crawl copy was dated Jan 2025; the church's own Facebook shows activity Oct–Nov 2026.)",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "murph-community-ame-church",
+    "name": "Murph Community AME Church",
+    "category": "churches",
+    "city": "Phoenix",
+    "address": "6702 N 27th Ave, Phoenix, AZ 85017",
+    "website": "https://murphcommunityame.org/",
+    "description": "AME congregation in North Phoenix, founded 1987, pastored by Rev. Eric Taylor.",
+    "source": "Its own About page recounts the church's 1987 founding as an African Methodist Episcopal congregation.",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "prayer-assembly-church-of-god-in-christ",
+    "name": "Prayer Assembly Church of God in Christ",
+    "category": "churches",
+    "city": "Phoenix",
+    "address": "4520 W McDowell Rd, Phoenix, AZ 85035",
+    "website": "https://pacogic.com/",
+    "description": "COGIC congregation in West Phoenix, pastored by Elder Ellis Ogles III.",
+    "source": "Its own Our Story page: founded in Phoenix May 15, 1974 by Pastor Edward G. Carter; the Church of God in Christ is the historically Black Pentecostal denomination.",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "mount-calvary-missionary-baptist-church",
+    "name": "Mount Calvary Missionary Baptist Church",
+    "category": "churches",
+    "city": "Tucson",
+    "address": "210 E Lester Street, Tucson, AZ 85705",
+    "website": "https://mtcalvarytucson.org/Home.html",
+    "description": "Historic Missionary Baptist congregation in Tucson, pastored by Dr. Marvin L. Hugley, Sr.",
+    "source": "BlackPast.org records the church began its ministry to Tucson's Black community in 1900; address and current leadership confirmed on the church's own site.",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "prince-chapel-ame-church",
+    "name": "Prince Chapel AME Church",
+    "category": "churches",
+    "city": "Tucson",
+    "address": "602 South Stone Avenue, Tucson, AZ 85701",
+    "website": "https://princechapel.org/about-us/",
+    "description": "AME congregation in downtown Tucson, pastored by Rev. Gerald P. Richard II.",
+    "source": "Its own About page states verbatim it is \"the second oldest Black church and the only African Methodist Episcopal (A.M.E.) church in Tucson,\" founded 1905.",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "st-josephine-bakhita-mission-parish",
+    "name": "St. Josephine Bakhita Mission Parish",
+    "category": "churches",
+    "city": "Phoenix",
+    "address": "809 S. 7th Ave, Phoenix, AZ 85007",
+    "website": "https://www.stjbphx.org/",
+    "description": "Catholic mission parish serving Phoenix's Black Catholic community, pastored by Fr. Andrew McNair.",
+    "source": "Its own site: the parish was formally erected in June 2022 for the Black Catholic community of the Diocese of Phoenix; address from the parish's own bulletin.",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "south-phoenix-missionary-baptist-church",
+    "name": "South Phoenix Missionary Baptist Church",
+    "category": "churches",
+    "city": "Phoenix",
+    "address": "2006 E Broadway Rd, Phoenix, AZ 85040",
+    "website": "https://www.sphxbc.org/about-2",
+    "description": "South Phoenix congregation founded in 1958, longtime home of Rev. Dr. Bernard Black, now pastored by Rev. Shauncey D. Hatten, Sr.",
+    "source": "Black-led per South Mountain Community College's Black History Month page (southmountaincc.edu/bhm, fetched live Dec 19, 2026): \"in 1958, the Reverend Willie B. Smith organized one of the first black-led churches in South Phoenix… in 1965, became the longtime home of Reverend Bernard Black.\" Its own history page recounts the same 1958 founding. (Widened-rule pass, Dec 19, 2026.)",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "emmanuel-church-of-god-in-christ",
+    "name": "Emmanuel Church of God in Christ",
+    "category": "churches",
+    "city": "Phoenix",
+    "address": "1537 W Buckeye Rd, Phoenix, AZ 85007 (as its own Instagram service flyers publish it)",
+    "website": "https://www.instagram.com/emmanuelphx",
+    "description": "COGIC congregation in South Phoenix led by Pastor Desmond J. Sweet.",
+    "source": "The Church of God in Christ is the historically Black Pentecostal denomination — the same basis as Prayer Assembly COGIC, already listed. (Widened-rule pass, Dec 19, 2026; the listing links to the church's own Instagram because no live own website exists.)",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "alpha-phi-alpha-fraternity-inc-delta-tau-lambda-chapter",
+    "name": "Alpha Phi Alpha Fraternity, Inc. — Delta Tau Lambda Chapter",
+    "category": "greek",
+    "city": "Phoenix",
+    "website": "https://phoenixalphas.org/",
+    "description": "Graduate chapter serving the Phoenix metro, with mentorship for males of color ages 6–17.",
+    "source": "The chapter's own site names it as the Delta Tau Lambda Chapter of Alpha Phi Alpha.",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "alpha-kappa-alpha-sorority-inc-delta-beta-omega-chapter",
+    "name": "Alpha Kappa Alpha Sorority, Inc. — Delta Beta Omega Chapter",
+    "category": "greek",
+    "city": "Phoenix",
+    "website": "https://www.dbo-aka.org/history",
+    "description": "Phoenix alumnae chapter, chartered April 19, 1946.",
+    "source": "The chapter's own history page calls its 1931 predecessor \"the first Black Greek organization in the state.\"",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "kappa-alpha-psi-fraternity-inc-phoenix-az-alumni-chapter",
+    "name": "Kappa Alpha Psi Fraternity, Inc. — Phoenix (AZ) Alumni Chapter",
+    "category": "greek",
+    "city": "Phoenix",
+    "website": "https://phoenixkappas.com/chapter-awards/",
+    "description": "Phoenix alumni chapter running Guide Right / Kappa League youth mentoring.",
+    "source": "The chapter's own site names it as the Phoenix (AZ) Alumni Chapter of Kappa Alpha Psi.",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "kappa-alpha-psi-fraternity-inc-glendale-peoria-az-alumni-chapter",
+    "name": "Kappa Alpha Psi Fraternity, Inc. — Glendale-Peoria (AZ) Alumni Chapter",
+    "category": "greek",
+    "city": "Glendale",
+    "website": "https://www.gpac-nupes.com/about.html",
+    "description": "West Valley alumni chapter chartered August 5, 2023.",
+    "source": "The chapter's own About page names the chapter and recounts the fraternity's 1911 founding.",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "omega-psi-phi-fraternity-inc-xi-nu-nu-graduate-chapter",
+    "name": "Omega Psi Phi Fraternity, Inc. — Xi Nu Nu Graduate Chapter",
+    "category": "greek",
+    "city": "Phoenix",
+    "website": "https://xinunu.org/",
+    "description": "Graduate chapter chartered December 15, 2021, serving Phoenix's West Valley.",
+    "source": "The chapter's own site names it as the Xi Nu Nu Chapter of Omega Psi Phi.",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "delta-sigma-theta-sorority-inc-phoenix-metropolitan-alumnae-chapter",
+    "name": "Delta Sigma Theta Sorority, Inc. — Phoenix Metropolitan Alumnae Chapter",
+    "category": "greek",
+    "city": "Phoenix",
+    "website": "https://dstphoenixalumnae.org/",
+    "description": "Phoenix alumnae chapter led by President Raslyn T. Sleet.",
+    "source": "The chapter's own site names it as the Phoenix Metropolitan Alumnae Chapter of Delta Sigma Theta.",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "delta-sigma-theta-sorority-inc-tempe-alumnae-chapter",
+    "name": "Delta Sigma Theta Sorority, Inc. — Tempe Alumnae Chapter",
+    "category": "greek",
+    "city": "Tempe",
+    "website": "https://dsttempe.org/leadership",
+    "description": "Tempe alumnae chapter chartered 1973, with youth programs serving 60+ girls.",
+    "source": "The chapter's own leadership page names the chapter and its 1973 charter.",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "zeta-phi-beta-sorority-inc-delta-gamma-zeta-chapter",
+    "name": "Zeta Phi Beta Sorority, Inc. — Delta Gamma Zeta Chapter",
+    "category": "greek",
+    "city": "Phoenix",
+    "website": "https://deltagammazeta.org/dynamic-dgz/",
+    "description": "Phoenix graduate chapter formed in 1952.",
+    "source": "The chapter's own history page: formed in Phoenix in 1952 by five teachers.",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "sigma-gamma-rho-sorority-inc-beta-mu-sigma-alumnae-chapter",
+    "name": "Sigma Gamma Rho Sorority, Inc. — Beta Mu Sigma Alumnae Chapter",
+    "category": "greek",
+    "city": "Phoenix",
+    "website": "https://www.phoenixsgrho.com/",
+    "description": "Phoenix alumnae chapter serving since 1950, led by Basileus Dr. Carolyn Wesley.",
+    "source": "The chapter's own site names it as the Beta Mu Sigma Alumnae Chapter of Sigma Gamma Rho.",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "phi-beta-sigma-fraternity-inc-alpha-epsilon-sigma-chapter",
+    "name": "Phi Beta Sigma Fraternity, Inc. — Alpha Epsilon Sigma Chapter",
+    "category": "greek",
+    "city": "Phoenix",
+    "website": "https://www.pbswest.org/contactus.html",
+    "social": [
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/phoenixsigmas"
+      }
+    ],
+    "description": "Phoenix graduate chapter (\"Valley of the Sun Sigmas\"), established 1946.",
+    "source": "No standalone chapter website exists; the fraternity's own Western Region site lists \"Alpha Epsilon Sigma Chapter — Phoenix, Arizona,\" and the chapter's own Instagram identifies it as the Phoenix chapter, established 1946.",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "iota-phi-theta-fraternity-inc-gamma-sigma-omega-alumni-chapter",
+    "name": "Iota Phi Theta Fraternity, Inc. — Gamma Sigma Omega Alumni Chapter",
+    "category": "greek",
+    "city": "Phoenix",
+    "website": "https://www.desertcityiotas.org/about-us",
+    "description": "Phoenix alumni chapter (\"Desert City Iotas\") chartered July 15, 2015, serving Maricopa County.",
+    "source": "The chapter's own About page names the Gamma Sigma Omega Alumni Chapter of Iota Phi Theta, located in Phoenix.",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "zeta-phi-beta-sorority-inc-chi-alpha-zeta-chapter",
+    "name": "Zeta Phi Beta Sorority, Inc. — Chi Alpha Zeta Chapter",
+    "category": "greek",
+    "city": "Surprise",
+    "website": "https://www.zphibarizona.org/chapters",
+    "description": "Graduate chapter of Zeta Phi Beta Sorority, Inc. serving Surprise.",
+    "source": "Listed as \"Chi Alpha Zeta / Graduate Chapter / Surprise, AZ\" on Zeta Phi Beta's own State of Arizona chapters page. Listed on the org's page; no chapter website (a chapter site linked from the state page could not be confirmed live Dec 19, 2026). (Owner's D9 ruling, Dec 19, 2026.)",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "zeta-phi-beta-sorority-inc-omicron-zeta-zeta-chapter",
+    "name": "Zeta Phi Beta Sorority, Inc. — Omicron Zeta Zeta Chapter",
+    "category": "greek",
+    "city": "Tucson",
+    "website": "https://www.zphibarizona.org/chapters",
+    "description": "Graduate chapter of Zeta Phi Beta Sorority, Inc. serving Tucson.",
+    "source": "Listed as \"Omicron Zeta Zeta / Graduate Chapter / Tucson, AZ\" on Zeta Phi Beta's own State of Arizona chapters page. Listed on the org's page; no chapter website. (Owner's D9 ruling, Dec 19, 2026.)",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "zeta-phi-beta-sorority-inc-omega-rho-zeta-chapter",
+    "name": "Zeta Phi Beta Sorority, Inc. — Omega Rho Zeta Chapter",
+    "category": "greek",
+    "city": "Marana",
+    "website": "https://www.omegarhozeta1920.org/home",
+    "description": "Marana graduate chapter serving its community through work with local school districts and social service organizations, with programs empowering women and youth in Tucson and Marana.",
+    "source": "The chapter's own homepage states verbatim: \"Welcome to the home of Zeta Phi Beta Sorority, Incorporated, Omega Rho Zeta Chapter of Marana, Arizona.\" Also listed as \"Omega Rho Zeta / Graduate Chapter / Marana, AZ\" on Zeta Phi Beta's own State of Arizona chapters page. (Widened-rule pass, Dec 19, 2026.)",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "phi-beta-sigma-fraternity-inc-lambda-kappa-sigma-chapter",
+    "name": "Phi Beta Sigma Fraternity, Inc. — Lambda Kappa Sigma Chapter",
+    "category": "greek",
+    "city": "Tucson",
+    "website": "https://www.pbswest.org/contactus.html",
+    "description": "Graduate chapter of Phi Beta Sigma Fraternity, Inc. serving Tucson.",
+    "source": "Listed as \"Lambda Kappa Sigma Chapter — Tucson, Arizona\" on Phi Beta Sigma's own Western Region site (the chapter is also active on Facebook as \"Sigmas of Tucson LKS Chapter\"). Listed on the org's page; no chapter website. (Owner's D9 ruling, Dec 19, 2026.)",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "phi-beta-sigma-fraternity-inc-tau-theta-sigma-chapter",
+    "name": "Phi Beta Sigma Fraternity, Inc. — Tau Theta Sigma Chapter",
+    "category": "greek",
+    "city": "Scottsdale",
+    "website": "https://tauthetasigma.org/",
+    "description": "Scottsdale chapter of Phi Beta Sigma Fraternity, Inc., running the fraternity's Bigger and Better Business, Education, and Social Action programs.",
+    "source": "Phi Beta Sigma-Scottsdale, AZ\" and names President Ron Johnson; the chapter is also listed as \"Tau Theta Sigma Chapter — Scottsdale, Arizona\" on Phi Beta Sigma's own Western Region site. (Widened-rule pass, Dec 19, 2026.)",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "phi-beta-sigma-fraternity-inc-tau-omicron-sigma-chapter",
+    "name": "Phi Beta Sigma Fraternity, Inc. — Tau Omicron Sigma Chapter",
+    "category": "greek",
+    "city": "Sierra Vista",
+    "website": "https://www.pbswest.org/contactus.html",
+    "description": "Graduate chapter of Phi Beta Sigma Fraternity, Inc. serving Sierra Vista.",
+    "source": "Listed as \"Tau Omicron Sigma Chapter — Sierra Vista, Arizona\" on Phi Beta Sigma's own Western Region site. Listed on the org's page; no chapter website. (Owner's D9 ruling, Dec 19, 2026.)",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "italian-smiles-family-and-cosmetic-dentistry",
+    "name": "Italian Smiles Family and Cosmetic Dentistry",
+    "category": "health",
+    "city": "Glendale",
+    "address": "18275 N. 59th Ave, Ste. 128, Glendale, AZ 85308",
+    "website": "https://italiansmiles.com/about/dr-deshondra-leonard",
+    "social": [
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/italian_smiles"
+      }
+    ],
+    "description": "Family and cosmetic dentistry practice.",
+    "source": "Its own About page names practitioner Dr. De'Shondra Leonard, DDS (Meharry Medical College), and lists her Delta Sigma Theta Sorority, Inc. membership. (Credential support on the practice's own page; the site does not use the words \"Black-owned.\")",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "diamond-dental",
+    "name": "Diamond Dental",
+    "category": "health",
+    "city": "Phoenix",
+    "address": "6231 S. Central Ave, Phoenix, AZ 85042",
+    "website": "https://diamonddentalphx.com/about-us/",
+    "description": "South Phoenix family dental office.",
+    "source": "Its own About page names the dentist, Dr. Ahmed Collins, a Morgan State University graduate and member of the National Dental Association. (Credential support on the practice's own page; the site does not use the words \"Black-owned.\")",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "ebony-house-inc",
+    "name": "Ebony House, Inc.",
+    "category": "health",
+    "city": "Phoenix",
+    "address": "6222 S 13th Street, Phoenix, AZ 85042",
+    "website": "https://www.ebonyhouseinc.org",
+    "description": "Nonprofit outpatient behavioral health and substance use disorder services for children, adolescents, adults, and families.",
+    "source": "Listed in the Black Chamber of Arizona's own business directory. FLAG: the Chamber directory publishes \"6218 S 13th St\" while the business's own site publishes \"6222 S 13th Street\" — resolve the address before publishing.",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "living-and-balance-wellness-center-llc",
+    "name": "Living and Balance Wellness Center LLC",
+    "category": "health",
+    "city": "Phoenix",
+    "address": "10000 N 31st Ave, Suite C218, Phoenix, AZ 85051",
+    "website": "https://www.livingandbalance.com",
+    "social": [
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/livingandbalancellc/"
+      }
+    ],
+    "description": "Outpatient behavioral health center offering therapy, behavior coaching, and medication management.",
+    "source": "Listed in the Black Chamber of Arizona's own business directory; its own website confirms the same address and services.",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "dose-of-soul-therapy",
+    "name": "Dose of Soul Therapy",
+    "category": "health",
+    "city": "Chandler",
+    "address": "1820 E Ray Road, Suite A109B, Chandler, AZ 85225",
+    "website": "https://doseofsoultherapy.com/",
+    "social": [
+      {
+        "label": "Booking",
+        "url": "https://brandy-stith.clientsecure.me"
+      }
+    ],
+    "description": "Culturally responsive therapy for adults, in person in Chandler and online across Arizona.",
+    "source": "Its own Instagram (@doseofsoultherapy) describes founder Brandy Stith, MA, LPC as a Black therapist offering in-person sessions in Chandler; her own website confirms she is the founder and publishes the address.",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "stockton-dermatology",
+    "name": "Stockton Dermatology",
+    "category": "health",
+    "city": "Phoenix",
+    "address": "16611 S. 40th St, Suite 100, Phoenix, AZ 85048",
+    "website": "https://stocktondermatology.com/",
+    "description": "Dermatology practice founded and led by Dr. Toni C. Stockton, MD, FAAD.",
+    "source": "Black-owned per Find a Black Doctor (findablackdoctor.com, Dr. Toni C. Stockton listing): \"Black-Owned: Yes… As a Black female physician, Dr. Toni Stockton has dedicated her career to shedding light on why diversity, equity, and inclusion matter in medicine… Stockton Dermatology in Phoenix, Arizona.\" Its own site carries the same \"As a Black female physician\" profile. (Widened-rule pass, Dec 19, 2026.)",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "peak-dermatology",
+    "name": "Peak Dermatology",
+    "category": "health",
+    "city": "Fountain Hills",
+    "address": "16838 E Palisades Blvd, Building A Suite 105, Fountain Hills, AZ 85268",
+    "website": "https://peakdermcare.com/dr-rex-the-leading-black-dermatologist-in-arizona/",
+    "description": "Dermatology practice owned by Dr. Christopher Rex, a Black dermatologist specializing in skin of color.",
+    "source": "Black-owned per its Yellow Pages / Google business profile text: \"Peak Dermatology is a Black-owned business.\" Corroborated by Med Spas of Arizona (Dec 8, 2026): \"Peak Dermatology in Fountain Hills is a Black-owned dermatology and aesthetics practice led by Dr. Christopher Rex.\" Its own site calls Dr. Rex \"the proud owner of Peak Dermatology… As a Black dermatologist.\" (Widened-rule pass, Dec 19, 2026.)",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "sozo-healing-house",
+    "name": "Sozo Healing House",
+    "category": "health",
+    "city": "Tempe",
+    "address": "51 W Elliot Rd, Ste 105, Tempe, AZ 85284",
+    "website": "https://www.sozohealinghouse.com/",
+    "description": "Holistic wellness center founded in 2019, hosting 15+ independent practitioners (massage, yoga, energy healing, coaching, beauty services) plus a zero-waste refillery boutique.",
+    "source": "Its own Facebook post (Feb 10, 2026, brand account) describes the center as \"Black owned\" and a \"hidden gem in Arizona\" — own-post evidence under the owner's extended rule (Dec 19, 2026). Found via a TikTok video (@aieshabeasley) calling it a Black-owned holistic wellness center; address as published on its own site. (TikTok sweep, Dec 19, 2026.)",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "black-men-run-phoenix",
+    "name": "Black Men Run Phoenix",
+    "category": "health",
+    "city": "Phoenix",
+    "website": "https://blackmenrun.com/",
+    "social": [
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/blackmenrunphoenix"
+      }
+    ],
+    "description": "Social club/group: the Phoenix chapter of Black Men Run, the national organization promoting healthy lifestyles among African American men through recreational running; free Saturday group runs, all paces welcome.",
+    "source": "The chapter presents itself as a Black men's run club on its own pages; corroborated by runclubs.io's chapter page (\"the Valley chapter of Black Men Run, a national organization that promotes healthy lifestyles among African American men through recreational running\"), researched Nov 2026 with upcoming Saturday runs listed through Jan 2027. Meets in person every Saturday; free and open to join. (Social-groups sweep, Dec 19, 2026.)",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "black-girls-run-phoenix",
+    "name": "Black Girls RUN! Phoenix",
+    "category": "health",
+    "city": "Phoenix",
+    "website": "https://blackgirlsrun.com/find-a-community/",
+    "description": "Social club/group: the Phoenix chapter of Black Girls RUN!, the national organization encouraging African American women to prioritize fitness through running; free group runs and walks, including Second Saturday meetups.",
+    "source": "Listed on the org's own page; no chapter website — the same pattern as the owner's D9 chapter ruling (Dec 19, 2026). Recent in-person activity confirmed: Queen Creek Chamber's Dec 5, 2026 Pop-Up Community Walk/Run names Black Girls Run! Phoenix as featured community partner. Free and open to join per the org's own site. (Social-groups sweep, Dec 19, 2026.)",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "blk-arizona-run-club",
+    "name": "BLK Arizona Run Club",
+    "category": "health",
+    "city": "Tempe",
+    "address": "Tempe Town Lake, Tempe (weekly Sunday social runs; the club is Phoenix-based)",
+    "website": "https://sweatpals.com/host/blkazrun",
+    "social": [
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/blkazrun"
+      }
+    ],
+    "description": "Social club/group: Black run club founded by fitness trainer Emanuel Jones; free Sunday morning social runs at Tempe Town Lake, every pace welcome, with Black-owned business vendors at meetups.",
+    "source": "The club presents itself as a Black run club in its own bio and posts (\"Phoenix, AZ Social Run Club\"); corroborated by Veii Apparel's \"Best Black Run Clubs in Every Major City\" (Phoenix entry: BLK Arizona Run Club, \"create a space for people of color to pursue health and community together\") and the Running Diversity Coalition's BIPOC-led crew directory. Its Run for the Culture BHM 5K is seeded in the BHM events file. (Social-groups sweep, Dec 19, 2026.)",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "grassrootz-bookstore",
+    "name": "Grassrootz Bookstore",
+    "category": "retail",
+    "city": "Phoenix",
+    "address": "1145 E Washington St #200, Phoenix, AZ 85034",
+    "website": "https://grassrootzbookstore.com/",
+    "description": "Bookstore and community hub in Eastlake Park, open seven days a week.",
+    "source": "Its own homepage calls it \"Eastlake Park's Own Black & Activist-Owned Bookstore\" and a \"local Black-owned hub,\" and publishes the address.",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "the-diaspora-collective-soko-market-at-latha",
+    "name": "The Diaspora Collective (Soko market at Latha)",
+    "category": "retail",
+    "city": "Phoenix",
+    "address": "628 E Adams St, Phoenix, AZ 85004",
+    "website": "https://www.lathaphx.com/about-evelia",
+    "social": [
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/lathaphx"
+      }
+    ],
+    "description": "A market (Soko) of goods made and designed by Black artisans, inside the Diaspora Collective space at Heritage Square.",
+    "source": "Its own About page names founder Evelia Davis, describes her African American Studies background, and says she grew the Diaspora Collective and its Soko market; the page publishes the address.",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "straw-and-wool",
+    "name": "Straw and Wool",
+    "category": "retail",
+    "city": "Phoenix",
+    "address": "610 E Roosevelt St, Phoenix, AZ 85004",
+    "website": "http://www.strawandwool.com/",
+    "description": "Hat boutique in Roosevelt Row, co-owned by Ali Nervis and Henry Dickerson, open since 2020.",
+    "source": "Black-owned per Black Enterprise, \"Black-Owned Hat Shop In Phoenix Chosen For ESPN NBA Finals Initiative\" (2023): \"Straw and Wool, one of Phoenix's premier Black-owned businesses… Ali Nervis and Henry Dickerson have become a mainstay in the bustling Roosevelt Row Arts District.\" (Widened-rule pass, Dec 19, 2026.)",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "stardust-and-sage",
+    "name": "Stardust & Sage",
+    "category": "retail",
+    "city": "Phoenix",
+    "address": "610 E Roosevelt St, #136, Phoenix, AZ 85004",
+    "website": "https://stardustandsage.com/",
+    "description": "Crystal shop, apothecary and botanica on Roosevelt Row owned by Havana Dickerson.",
+    "source": "Black-owned per Downtown Phoenix Inc. (@downtownphoenix) Black History Month post, Feb 5, 2025, introducing \"three Black-owned downtown Phoenix businesses,\" the first being Havana Dickerson of Stardust & Sage; corroborated by Ever After in the Woods: \"Stardust & Sage is Black-owned and woman-owned.\" (Widened-rule pass, Dec 19, 2026.)",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "thrift-stories-boutique",
+    "name": "Thrift Stories Boutique",
+    "category": "retail",
+    "city": "Phoenix",
+    "address": "925 E Indian School Rd, Phoenix, AZ 85014",
+    "website": "http://www.thriftstoriesboutique.com/",
+    "social": [
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/thriftstoriesboutique"
+      }
+    ],
+    "description": "Curated thrift and consignment boutique spanning two storefronts (921 and 925 E Indian School Rd), run by owner Tina Marie Fowler.",
+    "source": "Its own TikTok posts state verbatim: \"the new black owned, woman owned thrift store in the valley... located at 925 East Indian School Road\" — own-post evidence under the owner's extended rule (Dec 19, 2026); found via TikTok. (TikTok sweep, Dec 19, 2026.)",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "gamesq-plc",
+    "name": "GAMESQ, PLC",
+    "category": "services",
+    "city": "Phoenix",
+    "address": "2330 N. 75th Ave., Suite 211, Phoenix, AZ 85035",
+    "website": "https://gamesqlaw.com/about-me-garrick-mcfadden/about-this-black-owned-law-firm/",
+    "description": "Personal injury law firm; the Phoenix office is used for client meetings and depositions.",
+    "source": "Its own website states verbatim: \"GAMESQ is a Black-owned personal injury law firm in Phoenix, founded and led by Garrick McFadden.\"",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "the-strozier-group",
+    "name": "The Strozier Group",
+    "category": "services",
+    "city": "Phoenix",
+    "website": "https://thestroziergroup.com/faq",
+    "description": "Phoenix metro real estate brokerage offering in-person as well as virtual consultations.",
+    "source": "Its own FAQ states the brokerage has \"values-driven, Black-owned and female-owned leadership\" led by Cora Strozier. (No street address is published on the page fetched.)",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "zulu-fit-club",
+    "name": "Zulu Fit Club",
+    "category": "services",
+    "city": "Phoenix",
+    "address": "4909 E Chandler Blvd, Suite 509, Phoenix, AZ",
+    "website": "https://www.instagram.com/reel/DSuwMaaDsm_/",
+    "description": "Gym offering group functional-training workouts at its Phoenix location.",
+    "source": "Its own Instagram (@zulufitclub) announces its new location with the address above, describes it as a Black-owned business, and uses #BlackOwnedGym in its own caption.",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "blaksteel-fitness",
+    "name": "BlakSteel Fitness",
+    "category": "services",
+    "city": "Phoenix",
+    "address": "3912 E Camelback Rd, Suite 3, Phoenix, AZ 85018",
+    "website": "https://blaksteelfitness.com",
+    "description": "Private gym and personal-training studio owned by Todd Shuler, aka Rayshon Blaksteel.",
+    "source": "Black-owned per its ClassPass profile highlights: \"Black-owned\"; the profile publishes \"3912 E Camelback Rd, Suite 3, Phoenix, AZ, 85018… blaksteelfitness.com.\" (Widened-rule pass, Dec 19, 2026.)",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "blok-studio-blok-photo-studio",
+    "name": "Blok Studio (Blok Photo Studio)",
+    "category": "services",
+    "city": "Phoenix",
+    "address": "1117 E Van Buren St, Phoenix, AZ 85006 (its own site: \"Blok continues from our original Van Buren studio\"; a 1002 E Pierce St Unit 102 location also appears in its own posts)",
+    "website": "https://www.blokphotostudio.com/about",
+    "description": "Photography and creative studio founded in 2015 by Matt Martian and Hassan Rasul.",
+    "source": "FLAG — weakest support of this pass: no source uses the literal sentence \"Blok Studio is Black-owned.\" Support is its inclusion in Downtown Phoenix Inc.'s Feb 26, 2025 Black History Month carousel celebrating Black-owned creative businesses in Downtown Phoenix, which spotlights Blok Photo Studio's founders; Blok's own Feb 3, 2025 post runs under the caption \"Black history is more than a month—it's the foundation.\" Included under the widened rule on that feature inclusion; strike it if the stricter literal-claim reading is preferred. (Widened-rule pass, Dec 19, 2026.)",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "blue-lotus-artists-collective-blac",
+    "name": "Blue Lotus Artists' Collective (BLAC)",
+    "category": "arts",
+    "city": "Tucson",
+    "address": "15 E Pennington, Tucson, AZ 85701",
+    "website": "https://www.bluelotusartistscollective.com/",
+    "description": "Nonprofit gallery in downtown Tucson's historic Pioneer Building dedicated to Black artists, founded 2022.",
+    "source": "Its own site: \"a non-profit gallery space dedicated to supporting and uplifting Black Artists\"; street address published on the collective's own Instagram graphics.",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "barbea-williams-performing-company",
+    "name": "Barbea Williams Performing Company",
+    "category": "arts",
+    "city": "Tucson",
+    "website": "https://www.bwpcarizona.com/",
+    "description": "African-centered performing company offering Afrikan and Afrikan-Latino dance classes for all ages.",
+    "source": "Its own site: \"Arizona's premier African Centered Performing Company,\" founded and directed by Barbea Williams. (Its own site publishes no street address.)",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working"
+  },
+  {
+    "slug": "afri-soul-education-center",
+    "name": "Afri-Soul Education Center",
+    "category": "family",
+    "city": "Phoenix",
+    "address": "1021 E. Washington St., Phoenix, AZ 85034",
+    "website": "https://www.afri-soul.com/programs",
+    "description": "Education center at the historic Swindall Tourist Inn running youth empowerment and STEAM programs for ages 8–17.",
+    "source": "Its own site: the center sits in \"a landmark piece of African American history in Phoenix\" and runs Youth Empowerment Programs for ages 8–17.",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working",
+    "kids": true
+  },
+  {
+    "slug": "100-black-men-of-phoenix",
+    "name": "100 Black Men of Phoenix",
+    "category": "family",
+    "city": "Phoenix",
+    "address": "515 East Grant Street, Phoenix, AZ 85004",
+    "website": "https://www.100blackmenofphoenix.com/",
+    "description": "Mentoring organization whose Men of Tomorrow Academy is a tuition-free leadership program for male youth ages 13–18.",
+    "source": "Its own site states it mentors and empowers African American youth; address printed on its own homepage.",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working",
+    "kids": true
+  },
+  {
+    "slug": "omega-youth-leadership-academy-oyla",
+    "name": "Omega Youth Leadership Academy (OYLA)",
+    "category": "family",
+    "city": "Phoenix",
+    "website": "https://www.oyla.org/about",
+    "description": "Year-round in-person mentoring academy in Phoenix for males in 5th–12th grades.",
+    "source": "Its own About page: headquartered in Phoenix, \"designed to empower middle and high school males of color.\" (The site publishes no street or meeting address.)",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working",
+    "kids": true
+  },
+  {
+    "slug": "shellie-s-early-start-learning-center",
+    "name": "Shellie's Early Start Learning Center",
+    "category": "family",
+    "city": "Phoenix",
+    "address": "3740 West Camelback Road, Phoenix, AZ 85019",
+    "website": "https://shelliesearlystart.com",
+    "description": "Childcare and early learning center, women-owned and Black-owned, serving infants to age 12.",
+    "source": "Its own Facebook flyer states \"Women-Owned and Black-Owned\" (recorded in the earlier pass), corroborated by Black Phoenix Arizona, \"Black-Owned Daycares in Phoenix I'd Actually Trust With My Kid\" (Dec 16, 2025). Address and active status pinned from Arizona Department of Health Services AZ Care Check (current): \"SHELLIE'S EARLY START LEARNING CENTER #5, 3740 West Camelback Road, Phoenix, AZ 85019 — Facility Status: Active, License Status: Active.\" (Widened-rule pass, Dec 19, 2026.)",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working",
+    "kids": true
+  },
+  {
+    "slug": "black-girls-love-phoenix",
+    "name": "Black Girls Love Phoenix",
+    "category": "family",
+    "city": "Phoenix",
+    "website": "https://www.meetup.com/black-girls-love-phoenix/events/bmcvbvyjcpbxb/",
+    "description": "Social club/group: Phoenix social group for Black women hosting in-person meetups, including a weekly Black Professionals Meet & Greet co-hosted with Phoenix Black Mingles Over 35+ and Young, Gifted And Black Phoenix.",
+    "source": "The group presents itself as a Black women's social group in its own name and event pages; events are in person, in Phoenix, and open to join on Meetup. Filed under Family & Kids with the file's other community organizations; the category placement is a judgment call. (Social-groups sweep, Dec 19, 2026.)",
+    "lastVerified": "2026-12-19",
+    "linksStatus": "working",
+    "kids": true
+  }
+]

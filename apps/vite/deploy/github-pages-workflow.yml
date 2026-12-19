@@ -1,0 +1,64 @@
+# MOVE THIS FILE to .github/workflows/deploy.yml at the root of the brand GitHub repository.
+#
+# Builds BLK in AZ from the data files in apps/vite/data/*.json and publishes it to GitHub Pages.
+# Runs on every push to main (including each save from the webmaster area), every morning at 6:15 AM
+# Arizona time (after events expire), and on demand from the Actions tab ("Run workflow").
+# Public values are read from repository variables (Settings → Secrets and variables → Actions → Variables):
+#   SUPABASE_URL, SUPABASE_ANON_KEY, GA_MEASUREMENT_ID, ONESIGNAL_APP_ID, BREVO_FORM_URL
+name: Build & deploy
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "15 13 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      VITE_SUPABASE_URL: ${{ vars.SUPABASE_URL }}
+      VITE_SUPABASE_ANON_KEY: ${{ vars.SUPABASE_ANON_KEY }}
+      VITE_GA_MEASUREMENT_ID: ${{ vars.GA_MEASUREMENT_ID }}
+      VITE_ONESIGNAL_APP_ID: ${{ vars.ONESIGNAL_APP_ID }}
+      VITE_BREVO_FORM_URL: ${{ vars.BREVO_FORM_URL }}
+    steps:
+      - uses: actions/checkout@v4
+      # The webmaster area saves to this same repository's data files (apps/vite/data).
+      - run: |
+          echo "VITE_GITHUB_OWNER=${GITHUB_REPOSITORY%%/*}" >> "$GITHUB_ENV"
+          echo "VITE_GITHUB_REPO=${GITHUB_REPOSITORY#*/}" >> "$GITHUB_ENV"
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 9
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm --filter @vibe/app-vite build
+      - run: node --experimental-strip-types apps/vite/scripts/prerender.mjs
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: apps/vite/dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

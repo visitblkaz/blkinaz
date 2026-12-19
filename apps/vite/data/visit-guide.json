@@ -1,0 +1,118 @@
+{
+  "cityNotes": [
+    { "city": "Phoenix", "text": "Phoenix's oldest Black institutions sit along the Jefferson Street corridor, east and south of downtown.", "source": "City of Phoenix; Arizona Memory Project, Arizona State Library (checked 2026)" },
+    { "city": "Phoenix", "text": "Eastlake Park, 1549 E. Jefferson St., \"has been the focal point of African American history in Phoenix for much of its existence.\" It is home to the Phoenix Arts Commission Civil Rights Memorial.", "source": "City of Phoenix, Eastlake Park Community Center (checked 2026)" },
+    { "city": "Phoenix", "text": "Mrs. White's Golden Rule Cafe has served soul food at 808 E. Jefferson St. since 1976. Elizabeth White opened it in 1964 at 1029 E. Jefferson St.", "source": "Visit Phoenix (checked 2026)" },
+    { "city": "Phoenix", "text": "Lo-Lo's Chicken & Waffles, founded by Elizabeth White's grandson Larry \"Lo-Lo\" White, is at 1220 S. Central Ave., with locations in Gilbert and Scottsdale and one inside Sky Harbor Terminal 4.", "source": "Visit Phoenix (checked 2026)", "listing": "lo-los-chicken-waffles" },
+    { "city": "Tucson", "text": "Tucson's Black institutions sit in a few longstanding anchors rather than one corridor, among them the Dunbar Pavilion and the African American Museum of Southern Arizona.", "source": "The Dunbar Pavilion (checked 2026); University of Arizona News, 2023" },
+    { "city": "Chandler", "text": "Largely residential: families in subdivisions rather than a historic corridor.", "source": "Visit Black Arizona source check, Dec 2026" },
+    { "city": "Chandler", "text": "Census medians: home value $507,800, gross rent $1,902 a month, mean commute 23.9 minutes.", "source": "U.S. Census Bureau, QuickFacts, ACS 2020–2024 5-year estimates" },
+    { "city": "Tempe", "text": "The second-highest Black share in the Valley.", "source": "U.S. Census Bureau, QuickFacts V2025" },
+    { "city": "Tempe", "text": "The anchor institution is Arizona State University, including its Divine Nine plots and NPHC council.", "source": "ASU Student Life, 2021" },
+    { "city": "Buckeye", "text": "The third-highest Black share in the Valley, with fast growth on the far west side.", "source": "U.S. Census Bureau, QuickFacts V2025" },
+    { "city": "Scottsdale", "text": "Lo-Lo's Chicken & Waffles has a Scottsdale location.", "source": "Visit Phoenix (checked 2026)" },
+    { "city": "Gilbert", "text": "Lo-Lo's Chicken & Waffles has a Gilbert location.", "source": "Visit Phoenix (checked 2026)" },
+    { "city": "Gilbert", "text": "Census medians: home value $575,100, gross rent $2,110 a month, mean commute 25.9 minutes.", "source": "U.S. Census Bureau, QuickFacts, ACS 2020–2024 5-year estimates" },
+    { "city": "Flagstaff", "text": "A small mountain city anchored by Northern Arizona University, with the lowest Black share of the cities we track.", "source": "U.S. Census Bureau, QuickFacts V2025" },
+    { "city": "Yuma", "text": "A border and agriculture city in the far southwest corner of the state.", "source": "U.S. Census Bureau, QuickFacts V2025" }
+  ],
+  "neighborhoods": [
+    {
+      "name": "South Phoenix / Eastlake–Jefferson corridor",
+      "area": "Phoenix",
+      "points": [
+        { "text": "Tanner Chapel, Pilgrim Rest, First Institutional, Mrs. White's, the Carver Museum, Black Theatre Troupe and Eastlake Park are all within roughly a mile of each other along Jefferson St.", "source": "City of Phoenix; institution sources under History & culture (checked 2026)" },
+        { "text": "For a visitor, this is the part of Phoenix to stay near for Black history and Sunday church. For a mover, it is the historic center of the community, with older housing close to downtown.", "source": "City of Phoenix (checked 2026)" }
+      ]
+    },
+    {
+      "name": "Laveen",
+      "area": "Southwest Phoenix",
+      "points": [
+        { "text": "Between South Mountain and the Salt River. The city's village plan describes it as valued for its agricultural heritage, rural character, community traditions and mountain access. The village core is at 59th Ave & Dobbins Rd.", "source": "City of Phoenix, Laveen Village Character Plan (checked 2026)" },
+        { "text": "Newer subdivisions mixed with farm and horse properties. You drive downtown: light rail does not reach Laveen.", "source": "City of Phoenix; Valley Metro Rail System fact sheet (checked 2026)" }
+      ]
+    },
+    {
+      "name": "South Mountain Village",
+      "area": "Phoenix",
+      "points": [
+        { "text": "The city describes its social fabric as \"a rich variety of ethnicities, languages, cultures, mixed-income communities and lifestyles,\" with farm fields, large-lot horse properties and South Mountain Park, which the city's plan calls the nation's largest municipal park.", "source": "City of Phoenix, South Mountain Village character text (checked 2026)" }
+      ]
+    },
+    {
+      "name": "Chandler / Gilbert",
+      "area": "East Valley",
+      "points": [
+        { "text": "Newer subdivisions. Census medians: Chandler home value $507,800, rent $1,902, commute 23.9 minutes; Gilbert $575,100, $2,110, 25.9 minutes. For comparison, Phoenix $420,700, $1,582, 25.6 minutes, and Mesa $408,000, $1,620.", "source": "U.S. Census Bureau, QuickFacts, ACS 2020–2024 5-year estimates" },
+        { "text": "Black share: Chandler 5.2%, Gilbert 3.4%.", "source": "U.S. Census Bureau, QuickFacts V2025" },
+        { "text": "The community is spread through subdivisions. No historic Black corridor was found in either city.", "source": "Visit Black Arizona source check, Dec 2026" }
+      ]
+    },
+    {
+      "name": "West Valley",
+      "area": "Glendale, Peoria, Surprise, Buckeye",
+      "points": [
+        { "text": "Some of the highest Black shares in the Valley: Glendale 6.3%, Buckeye 6.4%, Surprise 4.6%. Much of the metro's new housing growth is on this side.", "source": "U.S. Census Bureau, QuickFacts V2025" },
+        { "text": "Real Life Ministries in Surprise is in our directory.", "source": "Official website (rlmdestiny.com) · links checked Dec 19, 2026", "listing": "real-life-ministries-surprise" }
+      ]
+    },
+    {
+      "name": "Dunbar/Spring",
+      "area": "Tucson",
+      "points": [
+        { "text": "Tucson's historic Black anchor neighborhood, around the Dunbar Pavilion at 325 W. 2nd St., just northwest of downtown. The school was the center of Black community life.", "source": "Oro Valley Historical Society; The Dunbar Pavilion (checked 2026)" }
+      ]
+    }
+  ],
+  "goodToKnow": [
+    {
+      "topic": "The heat",
+      "points": [
+        { "text": "A normal Phoenix year has 111.3 days at or above 100°F and 173.4 days at or above 90°F.", "source": "NOAA NCEI 1991–2020 normals, Phoenix Sky Harbor" },
+        { "text": "July's normal high is 106.5°F. December's normal low is 45.3°F. A normal year brings 7.22 inches of rain.", "source": "NOAA NCEI 1991–2020 normals, Phoenix Sky Harbor" },
+        { "text": "The normal high first reaches 100°F around May 31 and stays there until about September 18.", "source": "NOAA NCEI 1991–2020 normals, Phoenix Sky Harbor" },
+        { "text": "The all-time record is 122°F, set June 26, 1990.", "source": "National Weather Service Phoenix (checked 2026)" },
+        { "text": "Best months: November through March, with normal highs of about 66–78°F. Summer visits are doable, but the heat sets the schedule: outside in the morning and evening, inside at midday.", "source": "NOAA NCEI 1991–2020 normals, Phoenix Sky Harbor" }
+      ]
+    },
+    {
+      "topic": "Flying in: Phoenix Sky Harbor",
+      "points": [
+        { "text": "52,325,266 passengers in 2024, its busiest year ever and the first over 50 million.", "source": "Phoenix Sky Harbor International Airport, 2024" },
+        { "text": "24 airlines, with nonstop flights to more than 140 destinations, 23 of them international.", "source": "Phoenix Sky Harbor, 2025 media kit" },
+        { "text": "The free PHX Sky Train links the terminals, the Rental Car Center and the 44th Street light rail station. It runs 24/7.", "source": "Phoenix Sky Harbor, 2025 media kit" }
+      ]
+    },
+    {
+      "topic": "Getting around",
+      "points": [
+        { "text": "Light rail covers downtown Phoenix, South Phoenix, Tempe and Mesa. Everywhere else in the Valley, including Laveen, Chandler, Gilbert and the whole west side, is car country, with buses as the transit option.", "source": "Valley Metro Rail System fact sheet (checked 2026)" },
+        { "text": "Valley Metro Rail runs 35 miles with 51 stations on two lines: the A Line east–west between Gilbert Rd/Main St in Mesa and the Downtown Phoenix Hub, and the B Line from Metro Parkway to Baseline/Central Ave in South Phoenix.", "source": "Valley Metro Rail System fact sheet (checked 2026)" },
+        { "text": "The first 20-mile line opened December 27, 2008. The South Central Extension into South Phoenix opened in 2025. Tempe also has a 3-mile streetcar with 14 stops, opened May 2022.", "source": "Valley Metro Rail System fact sheet (checked 2026)" }
+      ]
+    },
+    {
+      "topic": "College",
+      "points": [
+        { "text": "Arizona has no HBCU. The Black college experience here runs through the Divine Nine chapters and Black student organizations at ASU, the University of Arizona, and NAU instead.", "source": "U.S. Secretary of Education HBCU list, 34 CFR §608.2, 2024" }
+      ]
+    }
+  ],
+  "institutions": [
+    { "name": "Tanner Chapel A.M.E. Church", "city": "Phoenix", "text": "Started in 1887 as the African Methodist Episcopal Mission, it is the oldest African American church in Arizona. Renamed for Bishop Benjamin T. Tanner in 1899. The present building at 8th St & E. Jefferson was completed in 1929 and became a Phoenix Historic Landmark in 2010.", "source": "Arizona Memory Project, Arizona State Library (checked 2026)" },
+    { "name": "First Institutional Baptist Church", "city": "Phoenix", "text": "Roots trace to eight people who organized the Second Baptist Church of Phoenix in September 1905. Renamed First Colored Baptist Church in 1925, and officially First Institutional Baptist Church in 1954. 1141 E. Jefferson St.", "source": "First Institutional Baptist Church, 2022", "listing": "first-institutional-baptist" },
+    { "name": "Pilgrim Rest Baptist Church", "city": "Phoenix", "text": "Organized in 1922 in Somerton, Arizona, and moved to Phoenix about 1930 (1417 E. Madison St.). Its campus at 1401 E. Jefferson St. opened a 2,600-seat sanctuary on April 16, 2000.", "source": "Pilgrim Rest Baptist Church (checked 2026)" },
+    { "name": "George Washington Carver Museum and Cultural Center", "city": "Phoenix", "text": "Began in 1926 as the segregated Phoenix Union Colored High School, the only Arizona high school built exclusively for Black students. A museum and cultural center since May 5, 1996, at 415 E. Grant St.", "source": "George Washington Carver Museum and Cultural Center (checked 2026)" },
+    { "name": "Arizona Informant", "city": "Phoenix", "text": "Published every Wednesday since 1971, the only African-American owned weekly newspaper in Arizona. Founded by brothers Cloves C. Campbell Sr., Arizona's first Black state senator, and Dr. Charles R. Campbell.", "source": "Arizona Informant (checked 2026)" },
+    { "name": "Black Theatre Troupe", "city": "Phoenix", "text": "Founded September 14, 1970, by Helen Katherine Mason. Since February 1, 2013, its home has been the Helen K. Mason Performing Arts Center at Washington and 14th St. in downtown Phoenix, two blocks from Eastlake Park, where it began.", "source": "Black Theatre Troupe (checked 2026)" },
+    { "name": "The Dunbar Pavilion", "city": "Tucson", "text": "The present campus was built in 1918 as Tucson's only school created specifically for Black students. Tucson desegregated its schools in 1951 and the campus was renamed for John Spring. Today it is an African American arts and culture center at 325 W. 2nd St.", "source": "The Dunbar Pavilion (checked 2026)" },
+    { "name": "African American Museum of Southern Arizona", "city": "Tucson", "text": "Opened January 14, 2023, in Room 244 of the University of Arizona Student Union Memorial Center, with exhibits on influential African Americans in Southern Arizona. Admission is free.", "source": "University of Arizona News, 2023" }
+  ],
+  "faq": [
+    { "question": "Is there a Black community in Arizona, and where is it concentrated?", "answer": "Yes. Arizona's Black alone population is 339,563 people (4.6%), up 30.9% between the 2010 and 2020 censuses, much faster than the state overall (11.9%). It is concentrated in the Phoenix metro: Phoenix is 7.8% Black alone, and the highest city shares are Tempe (7.1%), Buckeye (6.4%) and Glendale (6.3%). The historic center is South Phoenix along the Jefferson Street corridor, home to Eastlake Park, Tanner Chapel (1887) and the Carver Museum. Tucson (5.1%) is the second center, anchored by the Dunbar Pavilion and the University of Arizona.", "source": "U.S. Census Bureau, ACS 2020–2024, 2010 and 2020 Census, QuickFacts V2025; City of Phoenix (checked 2026)", "href": "#numbers", "hrefLabel": "Black Arizona, by the numbers" },
+    { "question": "Where are the Divine Nine chapters?", "answer": "At Arizona State University in Tempe, nine plots honoring all nine Divine Nine organizations were installed in February 2021 at the Greek Leadership Community Center, and ASU's NPHC council is active. A 2026 ASU Greek Life spotlight listed eight ASU NPHC chapters; the plots honor all nine, which does not mean all nine have an active chapter at any given time. At the University of Arizona in Tucson, Fraternity & Sorority Programs recognizes the National Pan-Hellenic Council and its nine member organizations. Rosters change by semester.", "source": "ASU Student Life, 2021; University of Arizona Fraternity & Sorority Programs, 2025" },
+    { "question": "Is there an HBCU in Arizona?", "answer": "No. The Divine Nine and Black student life at ASU, the University of Arizona and NAU are the college anchors here.", "source": "U.S. Secretary of Education HBCU list, 34 CFR §608.2, 2024", "href": "#good-to-know", "hrefLabel": "Good to know before you come" },
+    { "question": "When is the best time to visit?", "answer": "November through March for the weather, with normal highs of roughly 66–78°F at Sky Harbor.", "source": "NOAA NCEI 1991–2020 normals, Phoenix Sky Harbor", "pointer": "thisweek" }
+  ]
+}
