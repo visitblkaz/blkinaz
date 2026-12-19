@@ -47,6 +47,8 @@ jobs:
       - run: pnpm --filter @vibe/app-vite build
       - run: node --experimental-strip-types apps/vite/scripts/prerender.mjs
       - uses: actions/configure-pages@v5
+        with:
+          enablement: true
       - uses: actions/upload-pages-artifact@v3
         with:
           path: apps/vite/dist
