@@ -59,7 +59,7 @@ export default function Digest() {
         <header className="border-b-2 border-foreground pb-ds-lg">
           <p className="type-mono text-muted-foreground">{label}</p>
           <h1 className="type-display mt-ds-sm text-[64px] uppercase md:text-[136px]">The Month Ahead</h1>
-          <p className="type-body mt-ds-xs text-[20px]">What's on in Black Arizona this month, week by week.</p>
+          <p className="type-body mt-ds-xs text-[20px]">What's on this month, week by week.</p>
         </header>
 
         {months.length > 1 ? (

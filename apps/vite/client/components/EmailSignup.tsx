@@ -69,7 +69,7 @@ export function EmailSignup({ variant = "panel" }: { variant?: Variant }) {
               Every Thursday
             </p>
             <h2 id={`${id}-t`} className="type-display mt-ds-sm text-[36px] uppercase md:text-[64px]">Get the weekly email</h2>
-            <p className="type-body mt-ds-sm hidden max-w-lg text-primary-foreground/75 md:block">The week's Black events, in your inbox every Thursday.</p>
+            <p className="type-body mt-ds-sm hidden max-w-lg text-primary-foreground/75 md:block">The week ahead, in your inbox every Thursday.</p>
           </div>
           <form onSubmit={s.submit} className="lg:col-span-6">
             <div className="flex flex-col gap-ds-sm sm:flex-row">
