@@ -25,8 +25,8 @@
   "submitEmail": "listings@visitblackarizona.com",
   "censusCaption": "Sources: U.S. Census Bureau, ACS 2020–2024 5-year estimates; Annual Business Survey 2023; 2010 & 2020 Decennial Census; QuickFacts (July 1, 2025).",
   "census": [
-    {"value":4.6,"label":"Share of the state","detail":"Black alone","source":"U.S. Census Bureau, ACS 2020–2024 5-year estimates","format":"percent","verified":true},
-    {"value":339563,"label":"Black Arizonans","detail":"Black alone","source":"U.S. Census Bureau, ACS 2020–2024 5-year estimates","format":"number","verified":true},
+    {"value":4.6,"label":"Share of the state","detail":"of Arizonans are Black","source":"U.S. Census Bureau, ACS 2020–2024 5-year estimates","format":"percent","verified":true},
+    {"value":339563,"label":"Black Arizonans","detail":"Arizona residents","source":"U.S. Census Bureau, ACS 2020–2024 5-year estimates","format":"number","verified":true},
     {"value":63021,"label":"Black median household income (USD)","detail":"All Arizona households: $79,964","source":"U.S. Census Bureau, ACS 2020–2024 5-year estimates","format":"number","verified":true},
     {"value":39.5,"label":"Black homeownership rate","detail":"All Arizona households: 67.4%","source":"U.S. Census Bureau, ACS 2020–2024 5-year estimates","format":"percent","verified":true}
   ]

@@ -4,7 +4,7 @@
     "acs": "U.S. Census Bureau, American Community Survey 2020–2024 5-year estimates",
     "abs": "U.S. Census Bureau, Annual Business Survey 2023",
     "decennial": "U.S. Census Bureau, 2010 and 2020 Decennial Census",
-    "quickfacts": "U.S. Census Bureau, QuickFacts V2025, percent Black alone, July 1, 2025"
+    "quickfacts": "U.S. Census Bureau, QuickFacts V2025, percent Black or African American, July 1, 2025"
   },
   "population": { "blackAlone": 339563, "blackAloneShare": 4.6 },
   "income": { "black": 63021, "all": 79964 },

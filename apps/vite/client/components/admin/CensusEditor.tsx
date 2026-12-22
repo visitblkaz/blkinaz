@@ -80,7 +80,7 @@ export function CensusEditor() {
       <div className="mt-ds-lg grid gap-ds-lg xl:grid-cols-3">
         <fieldset className="grid content-start gap-ds-md rounded-xl border border-border p-ds-lg">
           <legend className="type-heading px-ds-xs">People</legend>
-          <NumberField id="c-pop" label="Black Arizonans" value={d.population.blackAlone} onChange={(n) => group("population", { blackAlone: n })} step="1" help="Black alone, the whole state." />
+          <NumberField id="c-pop" label="Black Arizonans" value={d.population.blackAlone} onChange={(n) => group("population", { blackAlone: n })} step="1" help="Black Arizonans, the whole state." />
           <NumberField id="c-popshare" label="Share of the state (%)" value={d.population.blackAloneShare} onChange={(n) => group("population", { blackAloneShare: n })} />
         </fieldset>
 
@@ -107,9 +107,9 @@ export function CensusEditor() {
         <fieldset className="grid content-start gap-ds-md rounded-xl border border-border p-ds-lg">
           <legend className="type-heading px-ds-xs">Growth, 2010 to 2020</legend>
           <div className="grid gap-ds-md sm:grid-cols-2">
-            <NumberField id="c-g-b" label="Black alone (% growth)" value={d.growth.blackAlone} onChange={(n) => group("growth", { blackAlone: n })} />
-            <NumberField id="c-g-c" label="Black alone or mixed (% growth)" value={d.growth.blackAloneOrCombo} onChange={(n) => group("growth", { blackAloneOrCombo: n })} />
-            <NumberField id="c-g-n" label="Black alone or mixed, 2020 count" value={d.growth.blackAloneOrCombo2020} onChange={(n) => group("growth", { blackAloneOrCombo2020: n })} step="1" />
+            <NumberField id="c-g-b" label="Black Arizonans (% growth)" value={d.growth.blackAlone} onChange={(n) => group("growth", { blackAlone: n })} />
+            <NumberField id="c-g-c" label="Black Arizonans incl. multiracial (% growth)" value={d.growth.blackAloneOrCombo} onChange={(n) => group("growth", { blackAloneOrCombo: n })} />
+            <NumberField id="c-g-n" label="Black Arizonans incl. multiracial, 2020 count" value={d.growth.blackAloneOrCombo2020} onChange={(n) => group("growth", { blackAloneOrCombo2020: n })} step="1" />
             <NumberField id="c-g-s" label="Whole state (% growth)" value={d.growth.totalState} onChange={(n) => group("growth", { totalState: n })} help="For comparison." />
           </div>
         </fieldset>
@@ -139,7 +139,7 @@ export function CensusEditor() {
 
         <fieldset className="grid content-start gap-ds-md rounded-xl border border-border p-ds-lg xl:col-span-3">
           <legend className="type-heading px-ds-xs">City by city</legend>
-          <p className="type-caption text-muted-foreground">The share of each city that's Black (Black alone). These power the city bars, the map panels and each city page. Spell each city the same way it's spelled on the Cities screen. Keep the "Arizona" row, since every city is compared to it.</p>
+          <p className="type-caption text-muted-foreground">The share of each city that's Black. These power the city bars, the map panels and each city page. Spell each city the same way it's spelled on the Cities screen. Keep the "Arizona" row, since every city is compared to it.</p>
           <div className="ds-field max-w-sm">
             <label htmlFor="c-asof" className="ds-field-label">Date of these numbers</label>
             <input id="c-asof" value={d.cityShares.asOf} onChange={(e) => setD({ ...d, cityShares: { ...d.cityShares, asOf: e.target.value } })} placeholder="July 1, 2025" className="ds-input" />

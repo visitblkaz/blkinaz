@@ -27,7 +27,7 @@ const topics: Record<Topic, { title: string; icon: LucideIcon; rowIcon: LucideIc
     title: "Where Black Arizonans live",
     icon: Users,
     rowIcon: MapPin,
-    scale: `Percent of residents who are Black alone. The white line is Arizona, ${fmtPct(stateShare)}. Scale 0 to 10%.`,
+    scale: `Percent of residents who are Black. The line marks Arizona overall, ${fmtPct(stateShare)}. Scale 0 to 10%.`,
     rows: cityShareRows.map((r) => ({
       id: r.place,
       label: r.place,
@@ -35,7 +35,7 @@ const topics: Record<Topic, { title: string; icon: LucideIcon; rowIcon: LucideIc
       format: fmtPct,
       pct: r.share * 10,
       lead: r.share >= stateShare,
-      title: `${r.place}: share of residents who are Black alone`,
+      title: `${r.place}: share of residents who are Black`,
       note: `${(r.share / stateShare).toFixed(1)}× the Arizona share of ${fmtPct(stateShare)}.`,
       source: S.quickfacts,
     })),
@@ -46,8 +46,8 @@ const topics: Record<Topic, { title: string; icon: LucideIcon; rowIcon: LucideIc
     rowIcon: PieChart,
     scale: "Scale 0–10%",
     rows: [
-      { id: "share-acs", label: "ACS 2020–2024", value: census.population.blackAloneShare, format: fmtPct, pct: census.population.blackAloneShare * 10, lead: true, title: "Black alone, share of all Arizonans", note: `${fmtN(census.population.blackAlone)} people.`, source: S.acs },
-      { id: "share-qf", label: "QuickFacts 2025", value: stateShare, format: fmtPct, pct: stateShare * 10, title: "Black alone, share of all Arizonans (newer estimate)", note: `Single-year estimate for ${census.cityShares.asOf}. The ${fmtPct(census.population.blackAloneShare)} above is the 2020–2024 five-year average, a different Census measure.`, source: S.quickfacts },
+      { id: "share-acs", label: "ACS 2020–2024", value: census.population.blackAloneShare, format: fmtPct, pct: census.population.blackAloneShare * 10, lead: true, title: "Share of all Arizonans who are Black", note: `${fmtN(census.population.blackAlone)} people.`, source: S.acs },
+      { id: "share-qf", label: "QuickFacts 2025", value: stateShare, format: fmtPct, pct: stateShare * 10, title: "Share of all Arizonans who are Black (newer estimate)", note: `Single-year estimate for ${census.cityShares.asOf}. The ${fmtPct(census.population.blackAloneShare)} above is the 2020–2024 five-year average, a different Census measure.`, source: S.quickfacts },
     ],
   },
   income: {
@@ -87,9 +87,9 @@ const topics: Record<Topic, { title: string; icon: LucideIcon; rowIcon: LucideIc
     rowIcon: TrendingUp,
     scale: "Scale 0–45%",
     rows: [
-      { id: "gr-alone", label: "Black alone", value: census.growth.blackAlone, format: plusPct, pct: (census.growth.blackAlone / 45) * 100, lead: true, title: "Growth, Black alone population, 2010 → 2020", note: `${(census.growth.blackAlone / census.growth.totalState).toFixed(1)}× the growth rate of the state as a whole (+${fmtPct(census.growth.totalState)}).`, source: S.decennial },
-      { id: "gr-combo", label: "Alone or in combination", value: census.growth.blackAloneOrCombo, format: plusPct, pct: (census.growth.blackAloneOrCombo / 45) * 100, lead: true, title: "Growth, Black alone or in combination, 2010 → 2020", note: `Reached ${fmtN(census.growth.blackAloneOrCombo2020)} people in 2020.`, source: S.decennial },
-      { id: "gr-state", label: "All Arizonans", value: census.growth.totalState, format: plusPct, pct: (census.growth.totalState / 45) * 100, title: "Growth, total Arizona population, 2010 → 2020", note: `Black alone grew +${fmtPct(census.growth.blackAlone)}.`, source: S.decennial },
+      { id: "gr-alone", label: "Black Arizonans", value: census.growth.blackAlone, format: plusPct, pct: (census.growth.blackAlone / 45) * 100, lead: true, title: "Growth in Arizona's Black population, 2010 → 2020", note: `${(census.growth.blackAlone / census.growth.totalState).toFixed(1)}× the growth rate of the state as a whole (+${fmtPct(census.growth.totalState)}).`, source: S.decennial },
+      { id: "gr-combo", label: "Including multiracial", value: census.growth.blackAloneOrCombo, format: plusPct, pct: (census.growth.blackAloneOrCombo / 45) * 100, lead: true, title: "Growth in Arizona's Black population, including multiracial, 2010 → 2020", note: `Reached ${fmtN(census.growth.blackAloneOrCombo2020)} people in 2020.`, source: S.decennial },
+      { id: "gr-state", label: "All Arizonans", value: census.growth.totalState, format: plusPct, pct: (census.growth.totalState / 45) * 100, title: "Growth, total Arizona population, 2010 → 2020", note: `Arizona's Black population grew +${fmtPct(census.growth.blackAlone)}.`, source: S.decennial },
     ],
   },
 }
@@ -134,7 +134,7 @@ function CityLayer({ place }: { place: string }) {
             </div>
             <Bar pct={stateShare * 10} delay={0.15} trackClassName="mt-ds-xs block h-8 overflow-hidden rounded-full bg-primary-foreground/10" fillClassName="bg-primary-foreground/40" />
           </div>
-          <p className="type-mono text-[12px] text-primary-foreground/60">{`Percent Black alone, on a 0 to 10% scale. Source: ${S.quickfacts}`}</p>
+          <p className="type-mono text-[12px] text-primary-foreground/60">{`Percent of residents who are Black, on a 0 to 10% scale. Source: ${S.quickfacts}`}</p>
         </div>
         <div className="rounded-lg bg-primary-foreground p-ds-md text-primary md:w-[200px]">
           <CountNumber value={share / stateShare} format={times} className="type-display block text-[64px]" />
@@ -464,8 +464,8 @@ export function StatsInfographic({ mode = "state" }: { mode?: "state" | "cities"
               </tr>
             </thead>
             <tbody className="divide-y divide-primary-foreground/10">
-              <tr><td className="py-ds-sm pr-ds-md">Black population of Arizona (Black alone)</td><td className="py-ds-sm pr-ds-md">{fmtN(census.population.blackAlone)}</td><td className="type-caption py-ds-sm">{S.acs}</td></tr>
-              <tr><td className="py-ds-sm pr-ds-md">Share of the state, Black alone (five-year average, 2020–2024)</td><td className="py-ds-sm pr-ds-md">{fmtPct(census.population.blackAloneShare)}</td><td className="type-caption py-ds-sm">{S.acs}</td></tr>
+              <tr><td className="py-ds-sm pr-ds-md">Black Arizonans</td><td className="py-ds-sm pr-ds-md">{fmtN(census.population.blackAlone)}</td><td className="type-caption py-ds-sm">{S.acs}</td></tr>
+              <tr><td className="py-ds-sm pr-ds-md">Share of the state who are Black (five-year average, 2020–2024)</td><td className="py-ds-sm pr-ds-md">{fmtPct(census.population.blackAloneShare)}</td><td className="type-caption py-ds-sm">{S.acs}</td></tr>
               <tr><td className="py-ds-sm pr-ds-md">Median household income, Black households</td><td className="py-ds-sm pr-ds-md">{fmtUSD(census.income.black)}</td><td className="type-caption py-ds-sm">{S.acs}</td></tr>
               <tr><td className="py-ds-sm pr-ds-md">Median household income, all Arizona households</td><td className="py-ds-sm pr-ds-md">{fmtUSD(census.income.all)}</td><td className="type-caption py-ds-sm">{S.acs}</td></tr>
               <tr><td className="py-ds-sm pr-ds-md">Homeownership rate, Black households</td><td className="py-ds-sm pr-ds-md">{fmtPct(census.homeownership.black)}</td><td className="type-caption py-ds-sm">{S.acs}</td></tr>
@@ -473,11 +473,11 @@ export function StatsInfographic({ mode = "state" }: { mode?: "state" | "cities"
               <tr><td className="py-ds-sm pr-ds-md">{`Black-owned employer firms (${census.business.year})`}</td><td className="py-ds-sm pr-ds-md">{fmtN(census.business.firms)}</td><td className="type-caption py-ds-sm">{S.abs}</td></tr>
               <tr><td className="py-ds-sm pr-ds-md">Employees of Black-owned employer firms</td><td className="py-ds-sm pr-ds-md">{fmtN(census.business.employees)}</td><td className="type-caption py-ds-sm">{S.abs}</td></tr>
               <tr><td className="py-ds-sm pr-ds-md">Revenue of Black-owned employer firms</td><td className="py-ds-sm pr-ds-md">{`About $${census.business.revenueBillions} billion`}</td><td className="type-caption py-ds-sm">{S.abs}</td></tr>
-              <tr><td className="py-ds-sm pr-ds-md">Growth 2010–2020, Black alone</td><td className="py-ds-sm pr-ds-md">+{fmtPct(census.growth.blackAlone)}</td><td className="type-caption py-ds-sm">{S.decennial}</td></tr>
-              <tr><td className="py-ds-sm pr-ds-md">Growth 2010–2020, Black alone or in combination</td><td className="py-ds-sm pr-ds-md">{`+${fmtPct(census.growth.blackAloneOrCombo)} (${fmtN(census.growth.blackAloneOrCombo2020)} in 2020)`}</td><td className="type-caption py-ds-sm">{S.decennial}</td></tr>
+              <tr><td className="py-ds-sm pr-ds-md">Growth 2010–2020, Black Arizonans</td><td className="py-ds-sm pr-ds-md">+{fmtPct(census.growth.blackAlone)}</td><td className="type-caption py-ds-sm">{S.decennial}</td></tr>
+              <tr><td className="py-ds-sm pr-ds-md">Growth 2010–2020, Black Arizonans including multiracial</td><td className="py-ds-sm pr-ds-md">{`+${fmtPct(census.growth.blackAloneOrCombo)} (${fmtN(census.growth.blackAloneOrCombo2020)} in 2020)`}</td><td className="type-caption py-ds-sm">{S.decennial}</td></tr>
               <tr><td className="py-ds-sm pr-ds-md">Growth 2010–2020, total Arizona population</td><td className="py-ds-sm pr-ds-md">+{fmtPct(census.growth.totalState)}</td><td className="type-caption py-ds-sm">{S.decennial}</td></tr>
               {census.cityShares.rows.map((r, index) => (
-                <tr key={r.place} data-index={index}><td className="py-ds-sm pr-ds-md">{r.place === "Arizona" ? `Share of the state, Black alone (single-year estimate, ${census.cityShares.asOf})` : `Percent Black alone, ${r.place} (${census.cityShares.asOf})`}</td><td className="py-ds-sm pr-ds-md">{fmtPct(r.share)}</td><td className="type-caption py-ds-sm">{S.quickfacts}</td></tr>
+                <tr key={r.place} data-index={index}><td className="py-ds-sm pr-ds-md">{r.place === "Arizona" ? `Share of the state who are Black (single-year estimate, ${census.cityShares.asOf})` : `Percent who are Black, ${r.place} (${census.cityShares.asOf})`}</td><td className="py-ds-sm pr-ds-md">{fmtPct(r.share)}</td><td className="type-caption py-ds-sm">{S.quickfacts}</td></tr>
               ))}
             </tbody>
           </table>

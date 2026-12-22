@@ -18,7 +18,7 @@ export const census = files["../../data/census.json"] as CensusData
 
 export const stateShare = census.cityShares.rows.find((r) => r.place === "Arizona")?.share ?? 0
 export const cityShareRows = census.cityShares.rows.filter((r) => r.place !== "Arizona").sort((a, b) => b.share - a.share)
-/** Percent Black alone for a city (QuickFacts), or undefined when the city isn't in the dataset. */
+/** Percent of a city's residents who are Black (QuickFacts), or undefined when the city isn't in the dataset. */
 export const cityShare = (city: string) => census.cityShares.rows.find((r) => r.place === city)?.share
 
 export const fmtN = (n: number) => Math.round(n).toLocaleString("en-US")

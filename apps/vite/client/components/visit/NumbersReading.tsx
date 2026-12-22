@@ -11,7 +11,7 @@ export function NumbersReading() {
       <h3 className="type-heading text-[26px] uppercase">What this means if you're moving here</h3>
       <ul className="mt-ds-md grid gap-ds-lg md:grid-cols-2">
         <li>
-          <p className="type-body">{`${fmtN(census.population.blackAlone)} Arizonans are Black alone, ${fmtPct(census.population.blackAloneShare)} of the state.`}</p>
+          <p className="type-body">{`${fmtN(census.population.blackAlone)} Arizonans are Black, ${fmtPct(census.population.blackAloneShare)} of the state.`}</p>
           <p className="type-mono text-[12px] text-muted-foreground">{`Source: ${S.acs}`}</p>
         </li>
         <li>

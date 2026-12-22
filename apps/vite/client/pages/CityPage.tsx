@@ -40,7 +40,7 @@ export default function CityPage() {
           {city ? <p className="type-body mt-ds-sm max-w-xl text-primary-foreground/75">{`Black-owned and Black-led places in ${city}.`}</p> : null}
           {share !== undefined ? (
             <div className="mt-ds-lg">
-              <p className="type-label inline-flex rounded-full bg-accent px-ds-md py-ds-xs text-accent-foreground">{`${fmtPct(share)} Black alone · Arizona ${fmtPct(stateShare)}`}</p>
+              <p className="type-label inline-flex rounded-full bg-accent px-ds-md py-ds-xs text-accent-foreground">{`${fmtPct(share)} Black · Arizona ${fmtPct(stateShare)}`}</p>
               <p className="type-mono mt-ds-xs text-[12px] text-primary-foreground/60">{`Source: ${census.sources.quickfacts}`}</p>
             </div>
           ) : null}

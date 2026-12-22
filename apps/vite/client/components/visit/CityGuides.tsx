@@ -71,7 +71,7 @@ export function CityGuides() {
           </li>
         ))}
       </ul>
-      <p className="type-mono mt-ds-sm text-[12px] text-muted-foreground">{`Percent Black alone, bar scale 0–10%. Source: ${census.sources.quickfacts}`}</p>
+      <p className="type-mono mt-ds-sm text-[12px] text-muted-foreground">{`Percent of residents who are Black. Bar scale 0–10%. Source: ${census.sources.quickfacts}`}</p>
 
       <div ref={detailRef} id="city-guide-detail" aria-live="polite" className="mt-ds-lg scroll-mt-28">
         <FadeSwap swapKey={g.city} className="rounded-xl border-2 border-primary p-ds-lg md:p-ds-xl">
@@ -82,13 +82,13 @@ export function CityGuides() {
               {g.share !== undefined ? (
                 <div className="mt-ds-md">
                   <div className="flex items-baseline justify-between gap-ds-md">
-                    <p className="type-label">Black alone</p>
+                    <p className="type-label">Residents who are Black</p>
                     <p className="type-display text-[40px]">{fmtPct(g.share)}</p>
                   </div>
                   <Bar pct={g.share * 10} trackClassName="relative mt-ds-xs block h-4 rounded-full bg-muted" fillClassName="bg-accent">
                     <span className="pointer-events-none absolute -inset-y-1 w-0.5 bg-foreground" style={{ left: `${stateShare * 10}%` }} />
                   </Bar>
-                  <p className="type-mono mt-ds-xs text-[12px] text-muted-foreground">{`The black line is Arizona, ${fmtPct(stateShare)}. Source: ${census.sources.quickfacts}`}</p>
+                  <p className="type-mono mt-ds-xs text-[12px] text-muted-foreground">{`The line marks Arizona overall, ${fmtPct(stateShare)}. Source: ${census.sources.quickfacts}`}</p>
                 </div>
               ) : null}
               <Link to={cityPath(g.city)} className="ds-button ds-button-primary mt-ds-lg min-h-12 px-ds-lg">
