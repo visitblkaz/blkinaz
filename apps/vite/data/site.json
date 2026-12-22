@@ -9,8 +9,8 @@
     {"id":"digest","title":"The Month Ahead","blurb":"This month's events, week by week.","show":true},
     {"id":"submit","title":"Submit an event","blurb":"Hosting something? Send it in.","show":true}
   ],
-  "digestMonth": "2027-01",
-  "digestOrderBy": "2026-12-28",
+  "digestMonth": "",
+  "digestOrderBy": "",
   "digestBuyUrl": "",
   "brevoFormUrl": "",
   "announcement": "",

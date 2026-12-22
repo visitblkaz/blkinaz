@@ -5,6 +5,7 @@ import { FeaturedHero } from "@/components/home/FeaturedHero"
 import { ArizonaMap } from "@/components/home/ArizonaMap"
 import { EmailSignup } from "@/components/EmailSignup"
 import { SeasonSpotlight } from "@/components/seasons/SeasonSpotlight"
+import { SaveDatesStrip } from "@/components/SaveDatesStrip"
 import { AddToPlan } from "@/components/AddToPlan"
 import { EventActions } from "@/components/EventActions"
 import { eventItem } from "@/lib/myPlan"
@@ -47,6 +48,8 @@ export default function Events() {
           <h1 className="type-display text-[48px] uppercase md:text-[88px]">{city ? `Events in ${city}` : "This Week in Black Arizona"}</h1>
           <p className="type-body max-w-md text-[19px] text-muted-foreground">{content.eventsIntro}</p>
         </header>
+
+        {!city ? <SaveDatesStrip /> : null}
 
         {!city ? <SeasonSpotlight /> : null}
 
