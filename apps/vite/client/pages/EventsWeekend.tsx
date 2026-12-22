@@ -30,7 +30,7 @@ export default function EventsWeekend() {
         <header className="mt-ds-lg grid gap-ds-md rounded-xl bg-primary p-ds-lg text-primary-foreground md:p-ds-xl lg:grid-cols-12 lg:items-end">
           <div className="lg:col-span-8">
             <p className="type-mono text-primary-foreground/60">{weekendLabel()} · Friday to Sunday</p>
-            <h1 className="type-display mt-ds-sm text-[56px] uppercase md:text-[112px]">Black events in Arizona this weekend</h1>
+            <h1 className="type-display mt-ds-sm text-[56px] uppercase md:text-[112px]">This weekend in Arizona</h1>
           </div>
           <div className="lg:col-span-4">
             <p className="type-display text-[120px]">{thisWeekend.length}</p>

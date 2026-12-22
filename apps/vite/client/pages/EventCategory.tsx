@@ -63,7 +63,7 @@ export default function EventCategory() {
             </span>
             <div>
               <p className="type-mono text-primary-foreground/60">{`${EVENTS_NAME} · ${city ?? "Statewide"}`}</p>
-              <h1 className="type-display mt-ds-sm text-[56px] uppercase md:text-[104px]">{`Black ${cat.label} events in ${where}`}</h1>
+              <h1 className="type-display mt-ds-sm text-[56px] uppercase md:text-[104px]">{`${cat.label} events in ${where}`}</h1>
               <p className="type-body mt-ds-sm max-w-xl text-[20px] text-primary-foreground/80">{cat.blurb}</p>
             </div>
           </div>

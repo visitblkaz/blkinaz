@@ -43,7 +43,7 @@ export default function Events() {
       <main className="mx-auto max-w-[1600px] px-ds-md md:px-ds-xl">
         {/* ---------- Page header ---------- */}
         <header className="flex flex-col gap-ds-sm py-ds-xl md:py-ds-2xl lg:flex-row lg:items-end lg:justify-between lg:gap-ds-xl">
-          <h1 className="type-display text-[48px] uppercase md:text-[88px]">{city ? `Black events in ${city}` : "This Week in Black Arizona"}</h1>
+          <h1 className="type-display text-[48px] uppercase md:text-[88px]">{city ? `Events in ${city}` : "This Week in Black Arizona"}</h1>
           <p className="type-body max-w-md text-[19px] text-muted-foreground">{content.eventsIntro}</p>
         </header>
 

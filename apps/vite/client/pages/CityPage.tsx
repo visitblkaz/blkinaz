@@ -36,7 +36,7 @@ export default function CityPage() {
 
         <header className="mt-ds-md rounded-xl bg-primary p-ds-lg text-primary-foreground md:p-ds-xl">
           <p className="type-mono text-primary-foreground/60">City guide</p>
-          <h1 className="type-display mt-ds-md text-[64px] uppercase md:text-[128px]">{city ? `Black ${city}` : "Unknown city"}</h1>
+          <h1 className="type-display mt-ds-md text-[64px] uppercase md:text-[128px]">{city ? `${city}` : "Unknown city"}</h1>
           {city ? <p className="type-body mt-ds-sm max-w-xl text-primary-foreground/75">{`Black-owned and Black-led places in ${city}.`}</p> : null}
           {share !== undefined ? (
             <div className="mt-ds-lg">
@@ -48,7 +48,7 @@ export default function CityPage() {
 
         {city && (notesFor(city).length || institutionsIn(city).length) ? (
           <section aria-labelledby="city-about" className="border-t border-border mt-ds-2xl py-ds-2xl md:py-ds-3xl">
-            <h2 id="city-about" className="type-heading text-[32px] uppercase md:text-[48px]">{`About Black ${city}`}</h2>
+            <h2 id="city-about" className="type-heading text-[32px] uppercase md:text-[48px]">{`About ${city}`}</h2>
             {notesFor(city).length ? (
               <ul className="mt-ds-lg grid gap-ds-lg md:grid-cols-2">
                 {notesFor(city).map((n, i) => (
