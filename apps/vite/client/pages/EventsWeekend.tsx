@@ -44,7 +44,7 @@ export default function EventsWeekend() {
               <li key={c} data-index={index}>
                 <Link to={eventsCityPath(c)} className="type-label flex min-h-11 items-center gap-ds-sm rounded-full border border-border px-ds-md hover:border-foreground">
                   <MapPin className="h-4 w-4" />
-                  {`Black events in ${c}`}
+                  {c}
                 </Link>
               </li>
             ))}
