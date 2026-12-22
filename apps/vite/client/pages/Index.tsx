@@ -32,23 +32,6 @@ export default function Index() {
   return (
     <Shell variant="visit">
       <main>
-        {/* ---------- Black Arizona, by the numbers ---------- */}
-        <section id="numbers" aria-labelledby="numbers-title" className="mx-auto max-w-[1600px] scroll-mt-28 px-ds-md py-ds-xl md:px-ds-xl md:py-ds-2xl">
-          <SectionHead id="numbers-title" icon={ChartBar} title="By the numbers">Tap a topic, then a city.</SectionHead>
-          <div className="mt-ds-lg">
-            <StatsInfographic />
-          </div>
-          <NumbersReading />
-        </section>
-
-        {/* ---------- Where Black Arizonans live ---------- */}
-        <section id="where-they-live" aria-labelledby="where-title" className="mx-auto max-w-[1600px] scroll-mt-28 border-t border-border px-ds-md py-ds-xl md:px-ds-xl md:py-ds-2xl">
-          <SectionHead id="where-title" icon={MapPin} title="Where we live">Tap a city to see its share, then open its guide.</SectionHead>
-          <div className="mt-ds-lg">
-            <StatsInfographic mode="cities" />
-          </div>
-        </section>
-
         {/* ---------- Welcome ---------- */}
         <section aria-labelledby="visit-title" className="relative isolate flex min-h-[480px] flex-col justify-end overflow-hidden bg-primary text-primary-foreground md:min-h-[600px]">
           <img src={assetPath("mercury-stock/adobe-stock-724663960-0ffb43d28985.jpg")} alt="Saguaro cactus silhouetted against an Arizona desert sunset" className="absolute inset-0 -z-10 h-full w-full object-cover grayscale" onError={hideBroken} />
@@ -72,6 +55,25 @@ export default function Index() {
             </nav>
           </div>
         </section>
+
+        {/* ---------- Black Arizona, by the numbers ---------- */}
+        <section id="numbers" aria-labelledby="numbers-title" className="mx-auto max-w-[1600px] scroll-mt-28 px-ds-md py-ds-xl md:px-ds-xl md:py-ds-2xl">
+          <SectionHead id="numbers-title" icon={ChartBar} title="By the numbers">Tap a topic, then a city.</SectionHead>
+          <div className="mt-ds-lg">
+            <StatsInfographic />
+          </div>
+          <NumbersReading />
+        </section>
+
+        {/* ---------- Where Black Arizonans live ---------- */}
+        <section id="where-they-live" aria-labelledby="where-title" className="mx-auto max-w-[1600px] scroll-mt-28 border-t border-border px-ds-md py-ds-xl md:px-ds-xl md:py-ds-2xl">
+          <SectionHead id="where-title" icon={MapPin} title="Where we live">Tap a city to see its share, then open its guide.</SectionHead>
+          <div className="mt-ds-lg">
+            <StatsInfographic mode="cities" />
+          </div>
+        </section>
+
+
 
         <div className="mx-auto max-w-[1600px] px-ds-md md:px-ds-xl">
           <WeatherExplorer />

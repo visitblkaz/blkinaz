@@ -90,11 +90,20 @@ export function downloadCalendar(list: EventItem[], fileName: string, alarmMinut
       d.setHours(d.getHours() + 2)
       end = `${d.getFullYear()}${String(d.getMonth() + 1).padStart(2, "0")}${String(d.getDate()).padStart(2, "0")}T${String(d.getHours()).padStart(2, "0")}${String(d.getMinutes()).padStart(2, "0")}00`
     }
+    let dtStart = `DTSTART;TZID=America/Phoenix:${start}`
+    let dtEnd = `DTEND;TZID=America/Phoenix:${end}`
+    if (!e.start) {
+      const next = new Date(`${e.date}T00:00:00`)
+      next.setDate(next.getDate() + 1)
+      const stamp = (d: Date) => `${d.getFullYear()}${String(d.getMonth() + 1).padStart(2, "0")}${String(d.getDate()).padStart(2, "0")}`
+      dtStart = `DTSTART;VALUE=DATE:${e.date.replace(/-/g, "")}`
+      dtEnd = `DTEND;VALUE=DATE:${stamp(next)}`
+    }
     lines.push(
       "BEGIN:VEVENT",
       `UID:${e.slug}@blkinaz.com`,
-      `DTSTART;TZID=America/Phoenix:${start}`,
-      `DTEND;TZID=America/Phoenix:${end}`,
+      dtStart,
+      dtEnd,
       `SUMMARY:${icsText(e.title)}`,
       `LOCATION:${icsText(`${e.venue}, ${e.address}`)}`,
       `DESCRIPTION:${icsText(`${e.description}\n\nDetails: ${page}${e.link ? `\nSource: ${e.link}` : ""}`)}`,

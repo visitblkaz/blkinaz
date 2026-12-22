@@ -6,6 +6,7 @@ import { ArizonaMap } from "@/components/home/ArizonaMap"
 import { EmailSignup } from "@/components/EmailSignup"
 import { SeasonSpotlight } from "@/components/seasons/SeasonSpotlight"
 import { AddToPlan } from "@/components/AddToPlan"
+import { EventActions } from "@/components/EventActions"
 import { eventItem } from "@/lib/myPlan"
 import { categoryPath, cities, cityFromSlug, content, eventDate, eventPath, events, eventsCityPath, fmtDay, groupByCategory, thisWeek, thisWeekend, WEEKEND_PATH } from "@/lib/data"
 import { EVENTS_NAME, breadcrumbJsonLd, itemListJsonLd, seo, weekendLabel } from "@/lib/seoCore"
@@ -79,9 +80,7 @@ export default function Events() {
                     </span>
                     <ArrowUpRight className="h-5 w-5 shrink-0" aria-hidden="true" />
                   </Link>
-                  <div className="border-t border-border px-ds-sm">
-                    <AddToPlan item={eventItem(e)} className="type-label inline-flex min-h-12 items-center gap-ds-xs rounded-full px-ds-sm hover:bg-muted" />
-                  </div>
+                  <EventActions event={e} className="border-t border-border px-ds-sm py-ds-xs md:px-ds-md" />
                 </li>
               ))}
             </ul>
