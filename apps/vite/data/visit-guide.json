@@ -7,13 +7,13 @@
     { "city": "Tucson", "text": "Tucson's Black institutions sit in a few longstanding anchors rather than one corridor, among them the Dunbar Pavilion and the African American Museum of Southern Arizona.", "source": "The Dunbar Pavilion (checked 2026); University of Arizona News, 2023" },
     { "city": "Chandler", "text": "Largely residential: families in subdivisions rather than a historic corridor.", "source": "Visit Black Arizona source check, Dec 2026" },
     { "city": "Chandler", "text": "Census medians: home value $507,800, gross rent $1,902 a month, mean commute 23.9 minutes.", "source": "U.S. Census Bureau, QuickFacts, ACS 2020–2024 5-year estimates" },
-    { "city": "Tempe", "text": "The second-highest Black share in the Valley.", "source": "U.S. Census Bureau, QuickFacts V2025" },
+    { "city": "Tempe", "text": "The second-highest share in the Valley.", "source": "U.S. Census Bureau, QuickFacts V2025" },
     { "city": "Tempe", "text": "The anchor institution is Arizona State University, including its Divine Nine plots and NPHC council.", "source": "ASU Student Life, 2021" },
-    { "city": "Buckeye", "text": "The third-highest Black share in the Valley, with fast growth on the far west side.", "source": "U.S. Census Bureau, QuickFacts V2025" },
+    { "city": "Buckeye", "text": "The third-highest share in the Valley, and growing fast on the far west side.", "source": "U.S. Census Bureau, QuickFacts V2025" },
     { "city": "Scottsdale", "text": "Lo-Lo's Chicken & Waffles has a Scottsdale location.", "source": "Visit Phoenix (checked 2026)" },
     { "city": "Gilbert", "text": "Lo-Lo's Chicken & Waffles has a Gilbert location.", "source": "Visit Phoenix (checked 2026)" },
     { "city": "Gilbert", "text": "Census medians: home value $575,100, gross rent $2,110 a month, mean commute 25.9 minutes.", "source": "U.S. Census Bureau, QuickFacts, ACS 2020–2024 5-year estimates" },
-    { "city": "Flagstaff", "text": "A small mountain city anchored by Northern Arizona University, with the lowest Black share of the cities we track.", "source": "U.S. Census Bureau, QuickFacts V2025" },
+    { "city": "Flagstaff", "text": "A small mountain city anchored by Northern Arizona University, with the smallest share of the cities we track.", "source": "U.S. Census Bureau, QuickFacts V2025" },
     { "city": "Yuma", "text": "A border and agriculture city in the far southwest corner of the state.", "source": "U.S. Census Bureau, QuickFacts V2025" }
   ],
   "neighborhoods": [
@@ -45,15 +45,15 @@
       "area": "East Valley",
       "points": [
         { "text": "Newer subdivisions. Census medians: Chandler home value $507,800, rent $1,902, commute 23.9 minutes; Gilbert $575,100, $2,110, 25.9 minutes. For comparison, Phoenix $420,700, $1,582, 25.6 minutes, and Mesa $408,000, $1,620.", "source": "U.S. Census Bureau, QuickFacts, ACS 2020–2024 5-year estimates" },
-        { "text": "Black share: Chandler 5.2%, Gilbert 3.4%.", "source": "U.S. Census Bureau, QuickFacts V2025" },
-        { "text": "The community is spread through subdivisions. No historic Black corridor was found in either city.", "source": "Visit Black Arizona source check, Dec 2026" }
+        { "text": "Share: Chandler 5.2%, Gilbert 3.4%.", "source": "U.S. Census Bureau, QuickFacts V2025" },
+        { "text": "The community is spread through subdivisions; neither city has a historic corridor.", "source": "Visit Black Arizona source check, Dec 2026" }
       ]
     },
     {
       "name": "West Valley",
       "area": "Glendale, Peoria, Surprise, Buckeye",
       "points": [
-        { "text": "Some of the highest Black shares in the Valley: Glendale 6.3%, Buckeye 6.4%, Surprise 4.6%. Much of the metro's new housing growth is on this side.", "source": "U.S. Census Bureau, QuickFacts V2025" },
+        { "text": "Some of the highest shares in the Valley: Glendale 6.3%, Buckeye 6.4%, Surprise 4.6%. Much of the metro's new housing growth is on this side.", "source": "U.S. Census Bureau, QuickFacts V2025" },
         { "text": "Real Life Ministries in Surprise is in our directory.", "source": "Official website (rlmdestiny.com) · links checked Dec 19, 2026", "listing": "real-life-ministries-surprise" }
       ]
     },
@@ -61,7 +61,7 @@
       "name": "Dunbar/Spring",
       "area": "Tucson",
       "points": [
-        { "text": "Tucson's historic Black anchor neighborhood, around the Dunbar Pavilion at 325 W. 2nd St., just northwest of downtown. The school was the center of Black community life.", "source": "Oro Valley Historical Society; The Dunbar Pavilion (checked 2026)" }
+        { "text": "Tucson's historic anchor neighborhood, around the Dunbar Pavilion at 325 W. 2nd St., just northwest of downtown. The school was the center of community life.", "source": "Oro Valley Historical Society; The Dunbar Pavilion (checked 2026)" }
       ]
     }
   ],
@@ -95,7 +95,7 @@
     {
       "topic": "College",
       "points": [
-        { "text": "Arizona has no HBCU. The Black college experience here runs through the Divine Nine chapters and Black student organizations at ASU, the University of Arizona, and NAU instead.", "source": "U.S. Secretary of Education HBCU list, 34 CFR §608.2, 2024" }
+        { "text": "Arizona has no HBCU. College life here runs through the Divine Nine chapters and Black student organizations at ASU, the University of Arizona and NAU.", "source": "U.S. Secretary of Education HBCU list, 34 CFR §608.2, 2024" }
       ]
     }
   ],
@@ -110,9 +110,9 @@
     { "name": "African American Museum of Southern Arizona", "city": "Tucson", "text": "Opened January 14, 2023, in Room 244 of the University of Arizona Student Union Memorial Center, with exhibits on influential African Americans in Southern Arizona. Admission is free.", "source": "University of Arizona News, 2023" }
   ],
   "faq": [
-    { "question": "Is there a Black community in Arizona, and where is it concentrated?", "answer": "Yes. Arizona's Black population is 339,563 people (4.6%), up 30.9% between the 2010 and 2020 censuses, much faster than the state overall (11.9%). It is concentrated in the Phoenix metro: Phoenix is 7.8% Black, and the highest city shares are Tempe (7.1%), Buckeye (6.4%) and Glendale (6.3%). The historic center is South Phoenix along the Jefferson Street corridor, home to Eastlake Park, Tanner Chapel (1887) and the Carver Museum. Tucson (5.1%) is the second center, anchored by the Dunbar Pavilion and the University of Arizona.", "source": "U.S. Census Bureau, ACS 2020–2024, 2010 and 2020 Census, QuickFacts V2025; City of Phoenix (checked 2026)", "href": "#numbers", "hrefLabel": "Black Arizona, by the numbers" },
+    { "question": "Is there a Black community in Arizona, and where is it concentrated?", "answer": "Yes — 339,563 of us, 4.6% of the state, and growing fast: up 30.9% between the 2010 and 2020 censuses, against 11.9% for the state overall. Most of us are in the Phoenix metro. Phoenix is 7.8%, and the highest city shares are Tempe (7.1%), Buckeye (6.4%) and Glendale (6.3%). The historic center is South Phoenix along the Jefferson Street corridor, home to Eastlake Park, Tanner Chapel (1887) and the Carver Museum. Tucson (5.1%) is the second center, anchored by the Dunbar Pavilion and the University of Arizona.", "source": "U.S. Census Bureau, ACS 2020–2024, 2010 and 2020 Census, QuickFacts V2025; City of Phoenix (checked 2026)", "href": "#numbers", "hrefLabel": "By the numbers" },
     { "question": "Where are the Divine Nine chapters?", "answer": "At Arizona State University in Tempe, nine plots honoring all nine Divine Nine organizations were installed in February 2021 at the Greek Leadership Community Center, and ASU's NPHC council is active. A 2026 ASU Greek Life spotlight listed eight ASU NPHC chapters; the plots honor all nine, which does not mean all nine have an active chapter at any given time. At the University of Arizona in Tucson, Fraternity & Sorority Programs recognizes the National Pan-Hellenic Council and its nine member organizations. Rosters change by semester.", "source": "ASU Student Life, 2021; University of Arizona Fraternity & Sorority Programs, 2025" },
-    { "question": "Is there an HBCU in Arizona?", "answer": "No. The Divine Nine and Black student life at ASU, the University of Arizona and NAU are the college anchors here.", "source": "U.S. Secretary of Education HBCU list, 34 CFR §608.2, 2024", "href": "#good-to-know", "hrefLabel": "Good to know before you come" },
+    { "question": "Is there an HBCU in Arizona?", "answer": "No. Divine Nine chapters and Black student life at ASU, the University of Arizona and NAU are the college anchors here.", "source": "U.S. Secretary of Education HBCU list, 34 CFR §608.2, 2024", "href": "#good-to-know", "hrefLabel": "Good to know before you come" },
     { "question": "When is the best time to visit?", "answer": "November through March for the weather, with normal highs of roughly 66–78°F at Sky Harbor.", "source": "NOAA NCEI 1991–2020 normals, Phoenix Sky Harbor", "pointer": "thisweek" }
   ]
 }

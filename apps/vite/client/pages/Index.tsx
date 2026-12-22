@@ -34,7 +34,7 @@ export default function Index() {
       <main>
         {/* ---------- Black Arizona, by the numbers ---------- */}
         <section id="numbers" aria-labelledby="numbers-title" className="mx-auto max-w-[1600px] scroll-mt-28 px-ds-md py-ds-xl md:px-ds-xl md:py-ds-2xl">
-          <SectionHead id="numbers-title" icon={ChartBar} title="Black Arizona, by the numbers">Tap a topic, then a city.</SectionHead>
+          <SectionHead id="numbers-title" icon={ChartBar} title="By the numbers">Tap a topic, then a city.</SectionHead>
           <div className="mt-ds-lg">
             <StatsInfographic />
           </div>
@@ -43,7 +43,7 @@ export default function Index() {
 
         {/* ---------- Where Black Arizonans live ---------- */}
         <section id="where-they-live" aria-labelledby="where-title" className="mx-auto max-w-[1600px] scroll-mt-28 border-t border-border px-ds-md py-ds-xl md:px-ds-xl md:py-ds-2xl">
-          <SectionHead id="where-title" icon={MapPin} title="Where Black Arizonans live">Tap a city to see its share, then open its guide.</SectionHead>
+          <SectionHead id="where-title" icon={MapPin} title="Where we live">Tap a city to see its share, then open its guide.</SectionHead>
           <div className="mt-ds-lg">
             <StatsInfographic mode="cities" />
           </div>

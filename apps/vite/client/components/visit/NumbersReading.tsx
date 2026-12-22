@@ -15,7 +15,7 @@ export function NumbersReading() {
           <p className="type-mono text-[12px] text-muted-foreground">{`Source: ${S.acs}`}</p>
         </li>
         <li>
-          <p className="type-body">{`The cities we track with the highest Black shares are ${andList(top3.map((r) => `${r.place} (${fmtPct(r.share)})`))}. Arizona as a whole is ${fmtPct(stateShare)} on this same measure, a newer single-year estimate than the five-year figure above.`}</p>
+          <p className="type-body">{`The cities we track with the highest shares are ${andList(top3.map((r) => `${r.place} (${fmtPct(r.share)})`))}. Arizona as a whole is ${fmtPct(stateShare)} on this same measure, a newer single-year estimate than the five-year figure above.`}</p>
           <p className="type-mono text-[12px] text-muted-foreground">{`Source: ${S.quickfacts}`}</p>
         </li>
         <li>
