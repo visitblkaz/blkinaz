@@ -36,6 +36,7 @@ export default function Visit() {
                 <li><a href="#week-one" className="type-label flex min-h-11 items-center gap-ds-sm hover:underline"><span className="type-mono text-muted-foreground">II</span>Week one</a></li>
                 <li><a href="#month-one" className="type-label flex min-h-11 items-center gap-ds-sm hover:underline"><span className="type-mono text-muted-foreground">III</span>Month one</a></li>
                 <li><a href="#plug-in" className="type-label flex min-h-11 items-center gap-ds-sm hover:underline"><span className="type-mono text-muted-foreground">IV</span>Go out</a></li>
+                <li><a href="#bucket-list" className="type-label flex min-h-11 items-center gap-ds-sm hover:underline"><span className="type-mono text-muted-foreground">V</span>The bucket list</a></li>
                 <li><a href="#directory" className="type-label flex min-h-11 items-center gap-ds-sm rounded-full bg-primary px-ds-md text-primary-foreground hover:bg-primary/85">The full directory <ArrowRight className="h-4 w-4" /></a></li>
               </ol>
             </div>
@@ -102,6 +103,14 @@ export default function Visit() {
                 <div className="mt-ds-lg">
                   <ThisWeekPointer />
                 </div>
+              </div>
+            </section>
+            <section id="bucket-list" className="scroll-mt-28 grid gap-ds-md md:grid-cols-[120px_1fr]">
+              <p className="type-display text-[48px] leading-none text-accent md:text-[88px]">V</p>
+              <div>
+                <h2 className="type-heading">The bucket list</h2>
+                <p className="type-body mt-ds-sm max-w-2xl text-muted-foreground">25 of our places across the state, one year to check them off.</p>
+                <Link to="/visit/bucket-list" className="type-label mt-ds-md inline-flex min-h-12 items-center gap-ds-xs underline underline-offset-4">Start the list <ArrowRight className="h-4 w-4" /></Link>
               </div>
             </section>
           </div>

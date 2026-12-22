@@ -1,4 +1,6 @@
 import { type SyntheticEvent } from "react"
+import { Link } from "react-router-dom"
+import { ArrowRight } from "lucide-react"
 import { Shell } from "@/components/Shell"
 import { StatsInfographic } from "@/components/StatsInfographic"
 import { NumbersReading } from "@/components/visit/NumbersReading"
@@ -85,6 +87,12 @@ export default function Index() {
           <ExploreArizona />
           <GoodToKnow />
           <QuickStart />
+          <section aria-labelledby="bucket-title" className="my-ds-xl rounded-xl bg-primary p-ds-lg text-primary-foreground md:p-ds-xl">
+            <p className="type-mono text-primary-foreground/70">One year · 25 places</p>
+            <h2 id="bucket-title" className="type-display mt-ds-sm text-[48px] uppercase md:text-[72px]">The bucket list</h2>
+            <p className="type-body mt-ds-sm max-w-xl text-primary-foreground/85">Our places, Phoenix to Tucson to Flagstaff. Check each one off as you go.</p>
+            <Link to="/visit/bucket-list" className="type-label mt-ds-md inline-flex min-h-12 items-center gap-ds-xs rounded-full bg-accent px-ds-lg text-accent-foreground hover:bg-primary-foreground hover:text-primary">Start the list <ArrowRight className="h-4 w-4" aria-hidden="true" /></Link>
+          </section>
           <VisitFAQ />
         </div>
       </main>

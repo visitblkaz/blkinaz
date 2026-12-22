@@ -146,6 +146,11 @@ export const seo = {
     description: clip(`What's on in Black Arizona in ${month}, week by week, plus places we've added to the directory.`),
     path: "/month-ahead",
   }),
+  bucketList: (): Meta => ({
+    title: "Black Arizona bucket list: 25 places to check off | Visit Black Arizona",
+    description: "25 of our places across Arizona — Phoenix, Tucson, Tempe, Flagstaff and beyond. Check each one off as you go and save your card.",
+    path: "/visit/bucket-list",
+  }),
   visit: (): Meta => ({
     title: "Black Arizona directory & newcomer handbook | Visit Black Arizona",
     description: "A first-month guide for Black newcomers to Arizona, plus our directory of churches, restaurants, barbers, stylists, doctors and schools.",

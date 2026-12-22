@@ -32,6 +32,7 @@ import {
   seo,
   websiteJsonLd,
 } from "../client/lib/seoCore.ts"
+import { BUCKET_LIST } from "../client/lib/bucketList.ts"
 
 const root = path.dirname(path.dirname(fileURLToPath(import.meta.url)))
 const dist = path.join(root, "dist")
@@ -153,6 +154,7 @@ await page(seo.bracket(), { priority: "0.4", body: `<h1>Weekend Bracket</h1><p>E
 await page(seo.lineup(), { priority: "0.4", body: `<h1>Build your lineup</h1><p>Pick a headliner, first stop, late night and Sunday reset from this week's events and places. Save the poster and post it.</p>` })
 await page(seo.frame(), { priority: "0.4", body: `<h1>Add Yours</h1><p>Put your event photo in our frame and tag @thisweekinblkaz.</p>` })
 await page(seo.quiz(issueLabel), { priority: "0.4", body: `<h1>What's your Black AZ type?</h1><p>Five quick questions. Get your type, then post your card and tag @blkinaz.</p>` })
+await page(seo.bucketList(), { priority: "0.7", body: `<h1>The bucket list</h1><p>25 of our places, from Phoenix to Tucson to Flagstaff. Check each one off as you go.</p>${ul(BUCKET_LIST.map((b) => `<li>${a(listingPath(b), b.do)}, ${esc(b.city)}</li>`))}` })
 await page(seo.visit(), { priority: "0.9", body: `<h1>The newcomer handbook</h1>${ul(dirCats.map((c) => `<li>${a(dirPath(c.id), cap(dirPhrase(c)))}</li>`))}` })
 await page(seo.kids(), { body: `<h1>Things to do with kids</h1>${ul(listings.filter((l) => l.kids).map((l) => `<li>${a(`/listing/${l.slug}`, l.name)}</li>`))}` })
 for (const [p, t, d] of [
