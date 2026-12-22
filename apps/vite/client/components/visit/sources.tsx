@@ -13,15 +13,15 @@ export const hostOf = (url: string) => {
   }
 }
 
-/** "Source: Official website · links checked Dec 19, 2026", or the sample flag. */
-export const listingSource = (l: Pick<Listing, "source" | "lastVerified" | "placeholder">) =>
-  l.placeholder ? "Sample listing — not for launch" : `Source: ${l.source} · links checked ${checkedOn(l.lastVerified)}`
+/** Public line only: when the links were checked. The vetting notes in
+ *  l.source stay in the data for the webmaster; they never render. */
+export const listingSource = (l: Pick<Listing, "lastVerified" | "placeholder">) =>
+  l.placeholder ? "Sample listing — not for launch" : `Links checked ${checkedOn(l.lastVerified)}`
 
 /** Source label for counts taken from the directory as a whole. */
 export const directorySource = (list: Listing[] = listings) => {
   const latest = list.map((l) => l.lastVerified).filter(Boolean).sort().pop()
-  const sample = list.some((l) => l.placeholder) ? " (includes sample listings)" : ""
-  return `Source: BLK in AZ directory listings${latest ? `, last checked ${checkedOn(latest)}` : ""}${sample}`
+  return `Source: BLK in AZ directory listings${latest ? `, last checked ${checkedOn(latest)}` : ""}`
 }
 
 /** "Phoenix, Tempe and Tucson" */

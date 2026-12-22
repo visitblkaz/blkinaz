@@ -1,5 +1,5 @@
 {
-  "sampleData": true,
+  "sampleData": false,
   "hubIntro": "Where to eat, where to go to church, where to get your hair done and which city fits you. For visitors and for people moving here.",
   "porchIntro": "Events, the travel guide, the directory and the month ahead.",
   "porchRoutes": [
