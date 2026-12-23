@@ -46,6 +46,19 @@ jobs:
       - run: pnpm install --frozen-lockfile
       - run: pnpm --filter @vibe/app-vite build
       - run: node --experimental-strip-types apps/vite/scripts/prerender.mjs
+      # Preview build for the temporary github.io address, nested at dist/preview with its own
+      # base (/blkinaz/preview/) so the full design renders there too. The production build above
+      # targets the visitblkaz.com root and is untouched. Remove this block once the domain lands.
+      - run: pnpm --filter @vibe/app-vite exec vite build --base=/blkinaz/preview/ --outDir dist-preview
+      - run: |
+          cd apps/vite
+          mv dist dist-prod
+          mv dist-preview dist
+          node --experimental-strip-types scripts/prerender.mjs
+          mkdir -p dist-prod/preview
+          cp -r dist/. dist-prod/preview/
+          rm -rf dist
+          mv dist-prod dist
       - uses: actions/configure-pages@v5
         with:
           enablement: true
