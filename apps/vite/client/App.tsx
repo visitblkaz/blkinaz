@@ -73,6 +73,7 @@ function PublicSite() {
       <Route path="/events/this-weekend" element={<EventsWeekend />} />
       <Route path="/events/mlk-weekend" element={<SeasonPage id="mlk" />} />
       <Route path="/events/black-history-month" element={<SeasonPage id="bhm" />} />
+      <Route path="/events/all-star-weekend" element={<SeasonPage id="allstar" />} />
       <Route path="/events/in/:city" element={<Events />} />
       <Route path="/events/:category" element={<EventCategory />} />
       <Route path="/events/:category/in/:city" element={<EventCategory />} />

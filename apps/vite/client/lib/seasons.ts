@@ -6,7 +6,7 @@ import { doorHref } from "@/lib/doors"
  * An event belongs to a season when its `season` field says so in events.json,
  * or when its title or description names the occasion and it falls in that month.
  */
-export type SeasonId = "mlk" | "bhm"
+export type SeasonId = "mlk" | "bhm" | "allstar"
 export type Season = { id: SeasonId; title: string; short: string; path: string; month: number; match: (e: EventItem) => boolean }
 
 const monthOf = (iso: string) => Number(iso.slice(5, 7))
@@ -29,9 +29,17 @@ export const SEASONS: Record<SeasonId, Season> = {
     month: 2,
     match: (e) => e.season === "bhm" || (monthOf(e.date) === 2 && /Black History/i.test(text(e))),
   },
+  allstar: {
+    id: "allstar",
+    title: "All-Star Weekend in Black Arizona",
+    short: "All-Star Weekend",
+    path: "/events/all-star-weekend",
+    month: 2,
+    match: (e) => e.season === "allstar" || /all-star/i.test(text(e)),
+  },
 }
 
-export const SEASON_IDS: SeasonId[] = ["mlk", "bhm"]
+export const SEASON_IDS: SeasonId[] = ["mlk", "bhm", "allstar"]
 
 /** Upcoming events in a season (past events have already dropped off the site). */
 export const seasonEvents = (id: SeasonId) => events.filter(SEASONS[id].match)
