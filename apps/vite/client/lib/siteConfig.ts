@@ -26,8 +26,11 @@ export const siteConfig = {
   supabaseAnonKey: (env.VITE_SUPABASE_ANON_KEY as string | undefined) || "",
   /** Google Analytics 4 measurement ID, e.g. G-XXXXXXXXXX */
   gaMeasurementId: (env.VITE_GA_MEASUREMENT_ID as string | undefined) || "",
-  /** OneSignal Web Push app ID (public). Enables push alerts by city and category. */
-  oneSignalAppId: (env.VITE_ONESIGNAL_APP_ID as string | undefined) || "",
+  /** OneSignal Web Push app ID (public). Enables push alerts by city and category.
+   * The GitHub variable VITE_ONESIGNAL_APP_ID overrides; the fallback is the BLK in AZ app's
+   * public ID (it ships in every visitor's page source by design). */
+  oneSignalAppId:
+    (env.VITE_ONESIGNAL_APP_ID as string | undefined) || "1aa92fb1-ad32-4a9a-9e0c-fc323b4bdb3b",
   /** Optional hosted form URL (Formspree/Basin). Only used when Supabase is not connected. */
   formEndpoint: "",
   /**
