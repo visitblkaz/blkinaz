@@ -4,6 +4,7 @@ import { ArrowLeft, ArrowUpRight } from "lucide-react"
 import { Shell } from "@/components/Shell"
 import { eventDate, eventPath, fmtDay, groupByCategory } from "@/lib/data"
 import { seasonEvents, SEASONS, type SeasonId } from "@/lib/seasons"
+import { assetPath } from "@/lib/assetPath"
 import { EVENTS_NAME, breadcrumbJsonLd, itemListJsonLd } from "@/lib/seoCore"
 import { useMeta } from "@/lib/useMeta"
 
@@ -39,6 +40,10 @@ export default function SeasonPage({ id }: { id: SeasonId }) {
             {`${count(all.length)} statewide in ${cityList.length} ${cityList.length === 1 ? "city" : "cities"}`}
           </p>
         </header>
+
+        {season.heroImage ? (
+          <img src={assetPath(season.heroImage)} alt={season.heroAlt ?? ""} className="h-[240px] w-full object-cover md:h-[400px]" />
+        ) : null}
 
         {cityList.length > 1 ? (
           <section aria-labelledby="season-cities" className="border-t border-border py-ds-xl">

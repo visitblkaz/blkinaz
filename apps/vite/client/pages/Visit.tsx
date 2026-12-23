@@ -7,6 +7,7 @@ import { dirPath, kidsSpots, listings } from "@/lib/data"
 import { doorHref } from "@/lib/doors"
 import { useMeta } from "@/lib/useMeta"
 import { seo } from "@/lib/seoCore"
+import { assetPath } from "@/lib/assetPath"
 
 /** The newcomer handbook and the full directory. */
 export default function Visit() {
@@ -25,6 +26,8 @@ export default function Visit() {
           <p className="type-body text-[18px] md:text-[20px] lg:col-span-4">Your first month in Arizona.</p>
           <a href="#directory" className="ds-button ds-button-primary min-h-12 md:hidden">Jump to the directory</a>
         </header>
+
+        <img src={assetPath("mercury-stock/visit-phoenix-aerial.jpg")} alt="Downtown Phoenix from above at sunset, under an orange sky" className="mt-ds-xl h-[240px] w-full object-cover md:h-[400px]" />
 
         <div className="grid gap-ds-xl py-ds-xl lg:grid-cols-12">
           {/* Contents */}

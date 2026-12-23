@@ -8,7 +8,7 @@
 export const SITE_NAME = "Visit Black Arizona"
 export const EVENTS_NAME = "This Week in Black Arizona"
 export const SITE_URL = "https://visitblkaz.com"
-export const DEFAULT_IMAGE = "/mercury-stock/adobe-stock-724663960-0ffb43d28985.jpg"
+export const DEFAULT_IMAGE = "/mercury-stock/hero-desert-sunset.jpg"
 
 export type SeoEvent = {
   slug: string

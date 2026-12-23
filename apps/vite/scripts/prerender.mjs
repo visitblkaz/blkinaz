@@ -99,7 +99,7 @@ async function page(meta, { jsonLd = [], body = "", priority = "0.6", index = tr
     `<meta property="og:title" content="${esc(meta.title)}" />`,
     `<meta property="og:description" content="${esc(meta.description)}" />`,
     `<meta property="og:url" content="${esc(url)}" />`,
-    `<meta property="og:image" content="${SITE}/mercury-stock/adobe-stock-724663960-0ffb43d28985.jpg" />`,
+    `<meta property="og:image" content="${SITE}/mercury-stock/hero-desert-sunset.jpg" />`,
     `<meta name="twitter:card" content="summary_large_image" />`,
     ...[].concat(jsonLd).map((j) => `<script type="application/ld+json">${JSON.stringify(j).replace(/</g, "\\u003c")}</script>`),
   ].join("\n    ")

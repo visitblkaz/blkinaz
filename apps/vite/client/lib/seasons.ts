@@ -7,7 +7,7 @@ import { doorHref } from "@/lib/doors"
  * or when its title or description names the occasion and it falls in that month.
  */
 export type SeasonId = "mlk" | "bhm" | "allstar"
-export type Season = { id: SeasonId; title: string; short: string; path: string; month: number; match: (e: EventItem) => boolean }
+export type Season = { id: SeasonId; title: string; short: string; path: string; month: number; heroImage?: string; heroAlt?: string; match: (e: EventItem) => boolean }
 
 const monthOf = (iso: string) => Number(iso.slice(5, 7))
 const text = (e: EventItem) => `${e.title} ${e.description}`
@@ -35,6 +35,8 @@ export const SEASONS: Record<SeasonId, Season> = {
     short: "All-Star Weekend",
     path: "/events/all-star-weekend",
     month: 2,
+    heroImage: "mercury-stock/allstar-phoenix-skyline.jpg",
+    heroAlt: "The Phoenix skyline in golden light, mountains behind",
     match: (e) => e.season === "allstar" || /all-star/i.test(text(e)),
   },
 }
