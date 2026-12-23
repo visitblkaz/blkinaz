@@ -198,11 +198,11 @@ export default function Digest() {
         {content.digestBuyUrl && printMonth && ordersOpen ? (
           <section aria-labelledby="print-title" className="flex flex-col gap-ds-md border-t border-border py-ds-2xl md:flex-row md:items-center md:justify-between md:py-ds-3xl">
             <div>
-              <h2 id="print-title" className="type-heading text-[32px] uppercase md:text-[48px]">BLK AZ The 411</h2>
+              <h2 id="print-title" className="type-heading text-[32px] uppercase md:text-[48px]">BLK AZ Buzz</h2>
               <p className="type-body mt-ds-xs text-muted-foreground">{`Our print edition for ${monthLabel(printMonth)}, sold separately.${orderByLabel ? ` Order by ${orderByLabel}.` : ""}`}</p>
             </div>
             <a href={content.digestBuyUrl} target="_blank" rel="noopener noreferrer" className="ds-button ds-button-primary min-h-12 self-start px-ds-lg md:self-auto">
-              Buy The 411 <ArrowUpRight className="h-4 w-4" />
+              Get the Buzz <ArrowUpRight className="h-4 w-4" />
             </a>
           </section>
         ) : null}
