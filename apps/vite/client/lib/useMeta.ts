@@ -16,7 +16,7 @@ function setMeta(attr: "name" | "property", key: string, value: string) {
 
 /**
  * Sets the page title, meta description, canonical URL, Open Graph tags, robots and JSON-LD.
- * Canonical URLs always point at visitblackarizona.com so all three domains count as one site.
+ * Canonical URLs always point at visitblkaz.com so all three domains count as one site.
  */
 export function useMeta(title: string, description?: string, jsonLd?: object | object[], opts: Opts = {}) {
   const ld = jsonLd ? JSON.stringify(Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : ""

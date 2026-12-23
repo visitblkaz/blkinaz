@@ -26,7 +26,7 @@ const hideBroken = (ev: SyntheticEvent<HTMLImageElement>) => {
 
 const chip = "type-label flex min-h-12 items-center gap-ds-sm rounded-full border border-primary-foreground/40 px-ds-md hover:bg-primary-foreground hover:text-primary sm:px-ds-lg"
 
-/** Visit Black Arizona (visitblackarizona.com): tourism and places only. */
+/** Visit Black Arizona (visitblkaz.com): tourism and places only. */
 export default function Index() {
   const meta = seo.home()
   useMeta(meta.title, meta.description, websiteJsonLd(), { path: "/" })

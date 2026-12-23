@@ -1,7 +1,7 @@
 /**
  * Three doors, one site, three different jobs.
- *  - visitblackarizona.com      → Visit Black Arizona: the TOURISM site (visitors & newcomers)   path "/"
- *  - thisweekinblackarizona.com → This Week in Black Arizona: the EVENTS front door              path "/events"
+ *  - visitblkaz.com      → Visit Black Arizona: the TOURISM site (visitors & newcomers)   path "/"
+ *  - thisweekinblkaz.com → This Week in Black Arizona: the EVENTS front door              path "/events"
  *  - blkinaz.com (+ family)     → BLK in AZ: the FRONT PORCH that points people where they're going  path "/porch"
  * In production the Cloudflare Worker in deploy/cloudflare-worker.js proxies the two extra domains;
  * the app reads the host to decide what "/" shows. Add ?door=porch|thisweek|hub to preview a door anywhere.
@@ -9,8 +9,8 @@
 export type Door = "hub" | "thisweek" | "porch"
 
 export const DOMAINS = {
-  hub: "visitblackarizona.com",
-  thisweek: "thisweekinblackarizona.com",
+  hub: "visitblkaz.com",
+  thisweek: "thisweekinblkaz.com",
   porch: "blkinaz.com",
 } as const
 
@@ -23,8 +23,8 @@ const isDoor = (v: string | null): v is Door => v === "hub" || v === "thisweek" 
 function hostDoor(): Door | null {
   if (typeof window === "undefined") return null
   const host = window.location.hostname.replace(/^www\./, "")
-  if (host.includes("thisweekinblackarizona")) return "thisweek"
-  if (host.includes("visitblackarizona")) return "hub"
+  if (host.includes("thisweekinblkaz")) return "thisweek"
+  if (host.includes("visitblkaz")) return "hub"
   if (host.startsWith("blkinaz.")) return "porch"
   return null
 }

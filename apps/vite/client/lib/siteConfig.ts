@@ -9,7 +9,7 @@ const env = import.meta.env
 
 export const siteConfig = {
   /** Canonical public address. */
-  siteUrl: "https://visitblackarizona.com",
+  siteUrl: "https://visitblkaz.com",
   /**
    * GitHub repository that holds the site AND its data files (apps/vite/data/*.json).
    * The webmaster area reads and writes those files here. Public values only — the webmaster's

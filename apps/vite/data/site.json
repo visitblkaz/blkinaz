@@ -22,7 +22,7 @@
   "footerHeadline": "See you\nout there.",
   "footerBlurb": "Run by the BLK in AZ team.",
   "endorsement": "",
-  "submitEmail": "listings@visitblackarizona.com",
+  "submitEmail": "listings@visitblkaz.com",
   "censusCaption": "Sources: U.S. Census Bureau, ACS 2020–2024 5-year estimates; Annual Business Survey 2023; 2010 & 2020 Decennial Census; QuickFacts (July 1, 2025).",
   "census": [
     {"value":4.6,"label":"Share of the state","detail":"of Arizonans are Black","source":"U.S. Census Bureau, ACS 2020–2024 5-year estimates","format":"percent","verified":true},

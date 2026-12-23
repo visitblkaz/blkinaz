@@ -7,7 +7,7 @@ import { SITE_URL, azToday, eventPath, listingPath } from "@/lib/seoCore"
 
 /** Instagram handle for This Week in Black Arizona. */
 export const TW_HANDLE = "@thisweekinblkaz"
-export const TW_DOMAIN = "thisweekinblackarizona.com"
+export const TW_DOMAIN = "thisweekinblkaz.com"
 
 const addDays = (iso: string, n: number) => new Date(Date.parse(`${iso}T12:00:00Z`) + n * 86_400_000).toISOString().slice(0, 10)
 /** Monday of the week that holds `iso`. */

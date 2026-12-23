@@ -50,7 +50,7 @@ function PublicSite() {
   const { version } = useSiteData()
   return (
     <Routes key={version}>
-      {/* blkinaz.com → porch, thisweekinblackarizona.com → events, visitblackarizona.com → Visit Black Arizona */}
+      {/* blkinaz.com → porch, thisweekinblkaz.com → events, visitblkaz.com → Visit Black Arizona */}
       <Route path="/" element={door === "thisweek" ? <Events /> : door === "porch" ? <Porch /> : <Index />} />
       <Route path="/hub" element={<Index />} />
       <Route path="/porch" element={<Porch />} />

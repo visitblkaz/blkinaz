@@ -7,7 +7,7 @@
 
 export const SITE_NAME = "Visit Black Arizona"
 export const EVENTS_NAME = "This Week in Black Arizona"
-export const SITE_URL = "https://visitblackarizona.com"
+export const SITE_URL = "https://visitblkaz.com"
 export const DEFAULT_IMAGE = "/mercury-stock/adobe-stock-724663960-0ffb43d28985.jpg"
 
 export type SeoEvent = {
@@ -264,5 +264,5 @@ export const websiteJsonLd = (site = SITE_URL) => [
     url: `${site}/`,
     potentialAction: { "@type": "SearchAction", target: `${site}/search?q={search_term_string}`, "query-input": "required name=search_term_string" },
   },
-  { "@context": "https://schema.org", "@type": "Organization", name: "BLK in AZ", url: `${site}/`, sameAs: ["https://thisweekinblackarizona.com", "https://blkinaz.com"] },
+  { "@context": "https://schema.org", "@type": "Organization", name: "BLK in AZ", url: `${site}/`, sameAs: ["https://thisweekinblkaz.com", "https://blkinaz.com"] },
 ]

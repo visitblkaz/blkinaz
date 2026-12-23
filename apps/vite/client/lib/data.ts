@@ -215,7 +215,7 @@ export const defaultContent: SiteContent = {
   footerHeadline: "See you\nout there.",
   footerBlurb: "Run by the BLK in AZ team.",
   endorsement: "",
-  submitEmail: "listings@visitblackarizona.com",
+  submitEmail: "listings@visitblkaz.com",
   censusCaption: "Source: U.S. Census Bureau.",
   census: [
     { value: 0, label: "Arizona residents", detail: "", source: "U.S. Census Bureau", format: "number" },

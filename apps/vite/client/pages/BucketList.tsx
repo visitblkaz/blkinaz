@@ -41,7 +41,7 @@ function drawCard(doneCount: number, finished: string[]) {
   if (finished.length > 18) ctx.fillText(`…and ${finished.length - 18} more`, 72, y)
   ctx.fillStyle = c.gold
   ctx.font = `700 32px ${DISPLAY_FONT}`
-  ctx.fillText("visitblackarizona.com/visit/bucket-list", 72, 1290)
+  ctx.fillText("visitblkaz.com/visit/bucket-list", 72, 1290)
   return canvas
 }
 

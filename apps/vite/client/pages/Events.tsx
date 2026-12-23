@@ -13,7 +13,7 @@ import { categoryPath, cities, cityFromSlug, content, eventDate, eventPath, even
 import { EVENTS_NAME, breadcrumbJsonLd, itemListJsonLd, seo, weekendLabel } from "@/lib/seoCore"
 import { useMeta } from "@/lib/useMeta"
 
-/** This Week in Black Arizona (thisweekinblackarizona.com). */
+/** This Week in Black Arizona (thisweekinblkaz.com). */
 export default function Events() {
   const { city: citySlugParam } = useParams()
   const [params] = useSearchParams()
