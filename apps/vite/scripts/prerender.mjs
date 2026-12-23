@@ -180,6 +180,29 @@ await page(seo.weekend(weekend.length), {
   jsonLd: [itemListJsonLd("Black events in Arizona this weekend", weekend.map(eventPath), SITE)],
   body: `<h1>Black events in Arizona this weekend</h1>${ul(weekend.map(eventLi))}`,
 })
+/* ---- Season pages (matching mirrors client/lib/seasons.ts) ---- */
+const monthOf = (iso) => Number(iso.slice(5, 7))
+const seasonText = (e) => `${e.title} ${e.description}`
+const SEASON_DEFS = [
+  { id: "mlk", title: "MLK Weekend in Black Arizona", short: "MLK Weekend", path: "/events/mlk-weekend",
+    match: (e) => e.season === "mlk" || (monthOf(e.date) === 1 && /\bMLK\b|Martin Luther King/i.test(seasonText(e))) },
+  { id: "bhm", title: "Black History Month in Black Arizona", short: "Black History Month", path: "/events/black-history-month",
+    match: (e) => e.season === "bhm" || (monthOf(e.date) === 2 && /Black History/i.test(seasonText(e))) },
+  { id: "allstar", title: "All-Star Weekend in Black Arizona", short: "All-Star Weekend", path: "/events/all-star-weekend",
+    match: (e) => e.season === "allstar" || /all-star/i.test(seasonText(e)) },
+]
+for (const s of SEASON_DEFS) {
+  const list = events.filter(s.match)
+  if (!list.length) continue
+  await page(
+    { title: `${s.title} | This Week in Black Arizona`, description: `${s.short} events across Arizona, by category and city. Dates, places and links.`, path: s.path },
+    {
+      priority: "0.8",
+      jsonLd: [itemListJsonLd(s.title, list.map(eventPath), SITE), breadcrumbJsonLd([["This Week in Black Arizona", "/events"], [s.short, s.path]], SITE)],
+      body: `<h1>${esc(s.title)}</h1>${ul(list.map(eventLi))}`,
+    },
+  )
+}
 for (const city of cities) {
   const list = events.filter((e) => e.city === city)
   await page(seo.eventsCity(city, list.length), {
