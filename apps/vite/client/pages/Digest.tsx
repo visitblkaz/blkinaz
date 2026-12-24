@@ -11,6 +11,7 @@ import { Bar } from "@/components/AnimatedNumber"
 import { content, dirCat, eventCat, eventCategories, eventPath, events, listings, todayISO, type EventItem } from "@/lib/data"
 import { fmtN } from "@/lib/census"
 import { seo } from "@/lib/seoCore"
+import { assetPath } from "@/lib/assetPath"
 import { useMeta } from "@/lib/useMeta"
 
 const monthKey = (iso: string) => iso.slice(0, 7)
@@ -198,7 +199,7 @@ export default function Digest() {
         {content.digestBuyUrl && printMonth && ordersOpen ? (
           <section aria-labelledby="print-title" className="flex flex-col gap-ds-md border-t border-border py-ds-2xl md:flex-row md:items-center md:justify-between md:py-ds-3xl">
             <div>
-              <h2 id="print-title" className="type-heading text-[32px] uppercase md:text-[48px]">BLK AZ Buzz</h2>
+              <h2 id="print-title"><img src={assetPath("logos/blk-az-buzz.png")} alt="BLK AZ Buzz" className="h-16 w-auto md:h-20" /></h2>
               <p className="type-body mt-ds-xs text-muted-foreground">{`Our print edition for ${monthLabel(printMonth)}, sold separately.${orderByLabel ? ` Order by ${orderByLabel}.` : ""}`}</p>
             </div>
             <a href={content.digestBuyUrl} target="_blank" rel="noopener noreferrer" className="ds-button ds-button-primary min-h-12 self-start px-ds-lg md:self-auto">

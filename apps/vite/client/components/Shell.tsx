@@ -3,6 +3,7 @@ import { Link, NavLink, useLocation } from "react-router-dom"
 import { CalendarBlank as CalendarDays, Compass, House as Home, PlusCircle, MagnifyingGlass as Search } from "@phosphor-icons/react"
 import { categoryPath, cities, content, dataSource, dirCategories, dirPath, dirPhrase, eventCategories, eventsCityPath, WEEKEND_PATH } from "@/lib/data"
 import { door, doorHref } from "@/lib/doors"
+import { assetPath } from "@/lib/assetPath"
 import { EmailSignup } from "@/components/EmailSignup"
 import { usePlanItems } from "@/lib/myPlan"
 
@@ -121,9 +122,8 @@ function CategoryBar() {
 
 export function Logo() {
   return (
-    <Link to="/" className="flex items-center gap-ds-sm" aria-label="BLK in AZ home">
-      <span className="type-display flex h-10 items-center rounded-md bg-primary px-ds-sm text-[26px] leading-none text-primary-foreground">BLK</span>
-      <span className="type-display text-[26px] uppercase leading-none">in AZ</span>
+    <Link to="/" className="flex items-center" aria-label="BLK in AZ home">
+      <img src={assetPath("logos/blk-az-color.png")} alt="BLK in AZ" className="h-12 w-auto md:h-16" />
     </Link>
   )
 }
@@ -188,6 +188,7 @@ function Footer() {
     <footer className="mt-ds-3xl bg-primary pb-28 text-primary-foreground md:pb-0">
       <div className="mx-auto grid max-w-[1600px] gap-ds-xl px-ds-md py-ds-2xl md:grid-cols-2 md:px-ds-xl lg:grid-cols-4">
         <div className="lg:col-span-2">
+          <img src={assetPath("logos/blk-az-white.png")} alt="BLK in AZ" className="mb-ds-lg h-28 w-auto" />
           <p className="type-display whitespace-pre-line text-[40px] uppercase md:text-[64px]">{content.footerHeadline}</p>
           <p className="type-body mt-ds-md hidden max-w-xl text-primary-foreground/70 md:block">{content.footerBlurb}</p>
           <div className="mt-ds-lg max-w-xl">

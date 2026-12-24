@@ -52,7 +52,7 @@ export default function Alerts() {
       const existing = await navigator.serviceWorker.getRegistration()
       if (!existing) await navigator.serviceWorker.register(`${import.meta.env.BASE_URL}sw.js`)
       const reg = await navigator.serviceWorker.ready
-      await reg.showNotification("Your BLK in AZ alerts are on", { body: `${prefs.categories.length} categories · ${prefs.cities.length} cities`, icon: `${import.meta.env.BASE_URL}favicon.svg` })
+      await reg.showNotification("Your BLK in AZ alerts are on", { body: `${prefs.categories.length} categories · ${prefs.cities.length} cities`, icon: `${import.meta.env.BASE_URL}favicon-192.png` })
     }
   }
 
