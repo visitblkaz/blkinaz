@@ -30,7 +30,7 @@ const MONTHS: Month[] = [
 const SEASON = {
   cool: { word: "Good month", advice: "Outside any time of day. November through March is the best stretch to visit.", bar: "h-[40%] bg-success", Icon: Check, AdviceIcon: Sun },
   between: { word: "In between", advice: "Plan outdoor time for the cooler part of the day.", bar: "h-[65%] bg-primary-foreground/35", Icon: SunHorizon, AdviceIcon: SunHorizon },
-  hot: { word: "100° stretch", advice: "Outside in the morning and evening, inside at midday. The heat sets the schedule.", bar: "h-full bg-accent", Icon: Sun, AdviceIcon: House },
+  hot: { word: "100° stretch", advice: "Outside in the morning and evening, inside at midday.", bar: "h-full bg-accent", Icon: Sun, AdviceIcon: House },
 } as const
 
 export function WeatherExplorer() {
