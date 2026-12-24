@@ -27,7 +27,7 @@ const topics: Record<Topic, { title: string; icon: LucideIcon; rowIcon: LucideIc
     title: "Where Black Arizonans live",
     icon: Users,
     rowIcon: MapPin,
-    scale: `Percent of residents who are Black. The line marks Arizona overall, ${fmtPct(stateShare)}. Scale 0 to 10%.`,
+    scale: `Percent of residents who are Black. The white line is Arizona, ${fmtPct(stateShare)}. Scale 0 to 10%.`,
     rows: cityShareRows.map((r) => ({
       id: r.place,
       label: r.place,
@@ -41,17 +41,17 @@ const topics: Record<Topic, { title: string; icon: LucideIcon; rowIcon: LucideIc
     })),
   },
   share: {
-    title: "Share of the state",
+    title: "1 in 22 and counting",
     icon: PieChart,
     rowIcon: PieChart,
-    scale: "Scale 0–10%",
+    scale: "Bars run 0 to 10%. The Census counts this two ways, so there are two numbers.",
     rows: [
-      { id: "share-acs", label: "ACS 2020–2024", value: census.population.blackAloneShare, format: fmtPct, pct: census.population.blackAloneShare * 10, lead: true, title: "Share of all Arizonans who are Black", note: `${fmtN(census.population.blackAlone)} people.`, source: S.acs },
-      { id: "share-qf", label: "QuickFacts 2025", value: stateShare, format: fmtPct, pct: stateShare * 10, title: "Share of all Arizonans who are Black (newer estimate)", note: `Single-year estimate for ${census.cityShares.asOf}. The ${fmtPct(census.population.blackAloneShare)} above is the 2020–2024 five-year average, a different Census measure.`, source: S.quickfacts },
+      { id: "share-acs", label: "Five-year average, 2020–2024", value: census.population.blackAloneShare, format: fmtPct, pct: census.population.blackAloneShare * 10, lead: true, title: "Share of all Arizonans who are Black", note: `That's ${fmtN(census.population.blackAlone)} people. This is the five-year average for 2020–2024.`, source: S.acs },
+      { id: "share-qf", label: "Single-year estimate, July 1, 2025", value: stateShare, format: fmtPct, pct: stateShare * 10, title: "Share of all Arizonans who are Black (newer estimate)", note: `This is the single-year estimate for ${census.cityShares.asOf}, the same count used for each city below. The ${fmtPct(census.population.blackAloneShare)} above is the 2020–2024 five-year average, a different Census measure.`, source: S.quickfacts },
     ],
   },
   income: {
-    title: "Median household income",
+    title: "Household income",
     icon: Wallet,
     rowIcon: Wallet,
     scale: `Scale $0–${fmtUSD(maxIncome)}`,
@@ -61,7 +61,7 @@ const topics: Record<Topic, { title: string; icon: LucideIcon; rowIcon: LucideIc
     ],
   },
   home: {
-    title: "Homeownership",
+    title: "Who owns their home",
     icon: Home,
     rowIcon: Home,
     scale: "Scale 0–100%",
@@ -71,7 +71,7 @@ const topics: Record<Topic, { title: string; icon: LucideIcon; rowIcon: LucideIc
     ],
   },
   business: {
-    title: "Black-owned employer firms",
+    title: "Black-owned businesses",
     icon: Store,
     rowIcon: Store,
     scale: `Annual Business Survey ${census.business.year}`,
@@ -82,7 +82,7 @@ const topics: Record<Topic, { title: string; icon: LucideIcon; rowIcon: LucideIc
     ],
   },
   growth: {
-    title: "Growth, 2010 → 2020",
+    title: "How fast it grew, 2010 to 2020",
     icon: TrendingUp,
     rowIcon: TrendingUp,
     scale: "Scale 0–45%",
@@ -230,7 +230,8 @@ export function StatsInfographic({ mode = "state" }: { mode?: "state" | "cities"
         {/* ---------- Layer 1 · statewide figures ---------- */}
         {mode === "state" ? (
         <div className="border-b border-primary-foreground/15 p-ds-md md:p-ds-xl lg:col-span-5 lg:border-b-0 lg:border-r">
-          <p className="type-label uppercase text-primary-foreground/50">Statewide</p>
+          <p className="type-label uppercase text-primary-foreground/50">The whole state</p>
+          <p className="type-caption mt-ds-xs text-primary-foreground/60">Tap a number to see more.</p>
           <div className="mt-ds-sm grid grid-cols-2 gap-ds-sm">
             <a href="#where-they-live" className="group col-span-2 flex flex-col items-start rounded-lg border border-primary-foreground/20 p-ds-md text-left transition-colors hover:border-primary-foreground">
               <span className="mb-ds-sm flex items-center gap-ds-sm">
@@ -240,7 +241,7 @@ export function StatsInfographic({ mode = "state" }: { mode?: "state" | "cities"
               <CountNumber value={census.population.blackAlone} format={fmtN} className="type-display text-[56px] md:text-[112px]" duration={1.8} />
               <span className="type-heading text-[24px]">Black Arizonans</span>
               <span className="type-mono mt-ds-xs hidden text-[12px] text-primary-foreground/60 md:block">U.S. Census Bureau, 2020 to 2024</span>
-              <span className="type-label mt-ds-sm inline-flex items-center gap-ds-xs group-hover:underline">Where they live <ArrowRight className="h-4 w-4" /></span>
+              <span className="type-label mt-ds-sm inline-flex items-center gap-ds-xs group-hover:underline">City by city <ArrowRight className="h-4 w-4" /></span>
             </a>
             <button type="button" aria-pressed={topic === "share"} onClick={() => pickTopic("share")} className="group flex flex-col items-start rounded-lg border border-primary-foreground/20 p-ds-md text-left transition-colors hover:border-primary-foreground aria-pressed:border-primary-foreground aria-pressed:bg-primary-foreground/10">
               <span className="mb-ds-sm flex items-center gap-ds-sm">
@@ -248,7 +249,8 @@ export function StatsInfographic({ mode = "state" }: { mode?: "state" | "cities"
                 <span className="h-1 w-0 rounded-full bg-accent transition-all duration-500 group-aria-pressed:w-10" />
               </span>
               <CountNumber value={census.population.blackAloneShare} format={fmtPct} className="type-display text-[36px] md:text-[48px]" />
-              <span className="type-label">of the state</span>
+              <span className="type-label">of AZ, and growing</span>
+              <span className="type-caption mt-ds-xs">About 1 in 22 people</span>
               <span className="type-mono mt-ds-xs hidden text-[11px] text-primary-foreground/60 md:block">Census, 2020 to 2024</span>
             </button>
             <button type="button" aria-pressed={topic === "income"} onClick={() => pickTopic("income")} className="group flex flex-col items-start rounded-lg border border-primary-foreground/20 p-ds-md text-left transition-colors hover:border-primary-foreground aria-pressed:border-primary-foreground aria-pressed:bg-primary-foreground/10">
@@ -257,7 +259,7 @@ export function StatsInfographic({ mode = "state" }: { mode?: "state" | "cities"
                 <span className="h-1 w-0 rounded-full bg-accent transition-all duration-500 group-aria-pressed:w-10" />
               </span>
               <CountNumber value={census.income.black} format={fmtUSD} className="type-display text-[36px] md:text-[48px]" />
-              <span className="type-label">median household income</span>
+              <span className="type-label">typical household income, Black households</span>
               <span className="type-mono mt-ds-xs hidden text-[11px] text-primary-foreground/60 md:block">Census, 2020 to 2024</span>
             </button>
             <button type="button" aria-pressed={topic === "home"} onClick={() => pickTopic("home")} className="group flex flex-col items-start rounded-lg border border-primary-foreground/20 p-ds-md text-left transition-colors hover:border-primary-foreground aria-pressed:border-primary-foreground aria-pressed:bg-primary-foreground/10">
@@ -266,7 +268,7 @@ export function StatsInfographic({ mode = "state" }: { mode?: "state" | "cities"
                 <span className="h-1 w-0 rounded-full bg-accent transition-all duration-500 group-aria-pressed:w-10" />
               </span>
               <CountNumber value={census.homeownership.black} format={fmtPct} className="type-display text-[36px] md:text-[48px]" />
-              <span className="type-label">homeownership</span>
+              <span className="type-label">of Black households own their home</span>
               <span className="type-mono mt-ds-xs hidden text-[11px] text-primary-foreground/60 md:block">Census, 2020 to 2024</span>
             </button>
             <button type="button" aria-pressed={topic === "business"} onClick={() => pickTopic("business")} className="group flex flex-col items-start rounded-lg border border-primary-foreground/20 p-ds-md text-left transition-colors hover:border-primary-foreground aria-pressed:border-primary-foreground aria-pressed:bg-primary-foreground/10">
@@ -275,7 +277,7 @@ export function StatsInfographic({ mode = "state" }: { mode?: "state" | "cities"
                 <span className="h-1 w-0 rounded-full bg-accent transition-all duration-500 group-aria-pressed:w-10" />
               </span>
               <CountNumber value={census.business.firms} format={fmtN} className="type-display text-[36px] md:text-[48px]" />
-              <span className="type-label">Black-owned employer firms</span>
+              <span className="type-label">Black-owned businesses with employees</span>
               <span className="type-mono mt-ds-xs hidden text-[11px] text-primary-foreground/60 md:block">Census, 2023</span>
             </button>
             <button type="button" aria-pressed={topic === "growth"} onClick={() => pickTopic("growth")} className="group col-span-2 flex flex-col items-start rounded-lg border border-primary-foreground/20 p-ds-md text-left transition-colors hover:border-primary-foreground aria-pressed:border-primary-foreground aria-pressed:bg-primary-foreground/10 sm:col-span-1 lg:col-span-2">
@@ -284,7 +286,7 @@ export function StatsInfographic({ mode = "state" }: { mode?: "state" | "cities"
                 <span className="h-1 w-0 rounded-full bg-accent transition-all duration-500 group-aria-pressed:w-10" />
               </span>
               <CountNumber value={census.growth.blackAlone} format={plusPct} className="type-display text-[36px] md:text-[48px]" />
-              <span className="type-label">Black population growth, 2010 → 2020</span>
+              <span className="type-label">more Black Arizonans in 2020 than in 2010</span>
               <span className="type-mono mt-ds-xs hidden text-[11px] text-primary-foreground/60 md:block">Census, 2010 and 2020</span>
             </button>
           </div>
@@ -420,7 +422,7 @@ export function StatsInfographic({ mode = "state" }: { mode?: "state" | "cities"
                                     </div>
                                     {topic === "population" ? (
                                       <button type="button" onClick={() => goCity(r.id)} className="ds-button min-h-12 bg-accent px-ds-lg text-accent-foreground hover:bg-primary-foreground hover:text-primary">
-                                        {`More on ${r.id}`}
+                                        {`Open ${r.id}`}
                                         <ArrowRight className="h-4 w-4" />
                                       </button>
                                     ) : null}
@@ -481,7 +483,7 @@ export function StatsInfographic({ mode = "state" }: { mode?: "state" | "cities"
               ))}
             </tbody>
           </table>
-          <p className="type-body mt-ds-md text-primary-foreground/80">{`Arizona's share shows twice because the Census measures it two ways: ${fmtPct(census.population.blackAloneShare)} is the five-year average for 2020–2024 (American Community Survey), and ${fmtPct(stateShare)} is the single-year estimate for ${census.cityShares.asOf} (QuickFacts). The city figures use the single-year estimate.`}</p>
+          <p className="type-body mt-ds-md text-primary-foreground/80">{`Arizona shows up twice because the Census measures it two ways: ${fmtPct(census.population.blackAloneShare)} is the five-year average for 2020–2024 (American Community Survey), and ${fmtPct(stateShare)} is the single-year estimate for ${census.cityShares.asOf} (QuickFacts). The city figures use the single-year estimate.`}</p>
         </div>
       </details>
       ) : null}
