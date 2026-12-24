@@ -178,7 +178,7 @@ export default function Digest() {
         <section className="border-t-[6px] border-double border-foreground py-ds-2xl md:py-ds-3xl" aria-labelledby="desk">
           <div className="flex flex-wrap items-end justify-between gap-ds-md">
             <h2 id="desk" className="type-heading text-[32px] uppercase md:text-[48px]">New in the directory</h2>
-            <Link to="/visit" className="type-label inline-flex min-h-11 items-center gap-ds-xs underline underline-offset-4">See the whole directory <ArrowRight className="h-4 w-4" /></Link>
+            <Link to="/directory" className="type-label inline-flex min-h-11 items-center gap-ds-xs underline underline-offset-4">See the whole directory <ArrowRight className="h-4 w-4" /></Link>
           </div>
           <ul className="mt-ds-lg grid gap-px border border-foreground bg-foreground sm:grid-cols-2 lg:grid-cols-3">
             {fresh.map((l, index) => (

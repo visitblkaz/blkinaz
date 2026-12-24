@@ -25,7 +25,7 @@ export default function DirectoryCategory() {
     cat && meta
       ? [
           itemListJsonLd(`${phrase} in ${where}`, list.map(listingPath)),
-          breadcrumbJsonLd([[SITE_NAME, "/"], ["Directory", "/visit"], [cat.label, dirPath(cat.id)], ...(city ? [[city, meta.path] as [string, string]] : [])]),
+          breadcrumbJsonLd([[SITE_NAME, "/"], ["Directory", "/directory"], [cat.label, dirPath(cat.id)], ...(city ? [[city, meta.path] as [string, string]] : [])]),
         ]
       : undefined,
     { path: meta?.path, noindex: !cat || (!!city && list.length === 0) },
@@ -37,7 +37,7 @@ export default function DirectoryCategory() {
     <Shell>
       <main className="mx-auto max-w-[1600px] px-ds-md pt-ds-md md:px-ds-xl md:pt-ds-lg">
         <nav aria-label="Breadcrumb" className="type-label flex flex-wrap items-center gap-ds-sm text-muted-foreground">
-          <Link to="/visit#directory" className="inline-flex items-center gap-ds-sm hover:text-foreground">
+          <Link to="/directory" className="inline-flex items-center gap-ds-sm hover:text-foreground">
             <ArrowLeft className="h-4 w-4" /> Full directory
           </Link>
           {cat && city ? <span>/</span> : null}

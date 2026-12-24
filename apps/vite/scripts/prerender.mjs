@@ -122,7 +122,7 @@ await page(seo.home(), {
     <h2>This Week in Black Arizona</h2>${ul(eventCats.map((c) => `<li>${a(categoryPath(c.id), `Black ${c.label.toLowerCase()} events`)}</li>`))}`,
 })
 /* Porch routes: order, wording and on/off come from site.json (edited in /admin). */
-const routeHref = { thisweek: "/events", hub: "/", directory: "/visit", digest: "/month-ahead", submit: "/submit" }
+const routeHref = { thisweek: "/events", hub: "/", directory: "/directory", digest: "/month-ahead", submit: "/submit" }
 const routeFallback = [
   { id: "thisweek", title: "This Week in Black Arizona", show: true },
   { id: "hub", title: "Visit Black Arizona", show: true },
@@ -156,6 +156,7 @@ await page(seo.frame(), { priority: "0.4", body: `<h1>Add Yours</h1><p>Put your 
 await page(seo.quiz(issueLabel), { priority: "0.4", body: `<h1>What's your Black AZ type?</h1><p>Five quick questions. Get your type, then post your card and tag @blkinaz.</p>` })
 await page(seo.bucketList(), { priority: "0.7", body: `<h1>The bucket list</h1><p>25 of our places, from Phoenix to Tucson to Flagstaff. Check each one off as you go.</p>${ul(BUCKET_LIST.map((b) => `<li>${a(listingPath(b), b.do)}, ${esc(b.city)}</li>`))}` })
 await page(seo.visit(), { priority: "0.9", body: `<h1>The newcomer handbook</h1>${ul(dirCats.map((c) => `<li>${a(dirPath(c.id), cap(dirPhrase(c)))}</li>`))}` })
+await page(seo.directory(), { priority: "0.9", body: `<h1>The directory</h1><p>Every place we list across Arizona, open to anyone.</p>${ul(dirCats.map((c) => `<li>${a(dirPath(c.id), cap(dirPhrase(c)))}</li>`))}` })
 await page(seo.kids(), { body: `<h1>Things to do with kids</h1>${ul(listings.filter((l) => l.kids).map((l) => `<li>${a(`/listing/${l.slug}`, l.name)}</li>`))}` })
 for (const [p, t, d] of [
   ["/submit", "Submit an event or business | BLK in AZ", "Add your Arizona event or in-person Black-owned business to BLK in AZ."],

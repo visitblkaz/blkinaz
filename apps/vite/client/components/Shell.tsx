@@ -135,7 +135,7 @@ function TopNav({ events = true }: { events?: boolean }) {
         <Logo />
         <nav className="hidden items-center gap-ds-xs md:flex" aria-label="Main">
           <NavLink to="/events" className="type-label rounded-full px-ds-md py-ds-sm text-muted-foreground hover:text-foreground aria-[current=page]:bg-primary aria-[current=page]:text-primary-foreground">Events</NavLink>
-          <NavLink to="/visit" className="type-label rounded-full px-ds-md py-ds-sm text-muted-foreground hover:text-foreground aria-[current=page]:bg-primary aria-[current=page]:text-primary-foreground">Directory</NavLink>
+          <NavLink to="/directory" className="type-label rounded-full px-ds-md py-ds-sm text-muted-foreground hover:text-foreground aria-[current=page]:bg-primary aria-[current=page]:text-primary-foreground">Directory</NavLink>
           <NavLink to="/month-ahead" className="type-label rounded-full px-ds-md py-ds-sm text-muted-foreground hover:text-foreground aria-[current=page]:bg-primary aria-[current=page]:text-primary-foreground">The Month Ahead</NavLink>
           <NavLink to="/kids" className="type-label rounded-full px-ds-md py-ds-sm text-muted-foreground hover:text-foreground aria-[current=page]:bg-primary aria-[current=page]:text-primary-foreground">Kids</NavLink>
           <NavLink to="/alerts" className="type-label rounded-full px-ds-md py-ds-sm text-muted-foreground hover:text-foreground aria-[current=page]:bg-primary aria-[current=page]:text-primary-foreground">Alerts</NavLink>
@@ -166,7 +166,7 @@ function MobileTabs() {
           <CalendarDays className="h-6 w-6" />
           <span className="type-caption text-[13px]">Events</span>
         </NavLink>
-        <NavLink to="/visit" className="flex min-h-16 flex-col items-center justify-center gap-ds-xs text-muted-foreground aria-[current=page]:text-foreground">
+        <NavLink to="/directory" className="flex min-h-16 flex-col items-center justify-center gap-ds-xs text-muted-foreground aria-[current=page]:text-foreground">
           <Compass className="h-6 w-6" />
           <span className="type-caption text-[13px]">Directory</span>
         </NavLink>
@@ -201,7 +201,7 @@ function Footer() {
             <li><Link to="/events" className="block py-ds-sm hover:text-primary-foreground hover:underline md:inline md:py-0">This Week in Black Arizona</Link></li>
             <li><Link to="/porch" className="block py-ds-sm hover:text-primary-foreground hover:underline md:inline md:py-0">BLK in AZ home</Link></li>
             <li><Link to={door === "hub" ? "/" : "/hub"} className="block py-ds-sm hover:text-primary-foreground hover:underline md:inline md:py-0">Visit Black Arizona</Link></li>
-            <li><Link to="/visit" className="block py-ds-sm hover:text-primary-foreground hover:underline md:inline md:py-0">The directory</Link></li>
+            <li><Link to="/directory" className="block py-ds-sm hover:text-primary-foreground hover:underline md:inline md:py-0">The directory</Link></li>
             <li><Link to="/month-ahead" className="block py-ds-sm hover:text-primary-foreground hover:underline md:inline md:py-0">The Month Ahead</Link></li>
             <li><Link to="/kids" className="block py-ds-sm hover:text-primary-foreground hover:underline md:inline md:py-0">Things to do with kids</Link></li>
             <li><Link to="/search" className="block py-ds-sm hover:text-primary-foreground hover:underline md:inline md:py-0">Search</Link></li>

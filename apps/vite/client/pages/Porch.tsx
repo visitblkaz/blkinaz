@@ -28,7 +28,7 @@ const rowClass =
 function RouteLink({ id, children }: { id: PorchRouteId; children: ReactNode }) {
   if (id === "thisweek") return <DoorLink door="thisweek" className={rowClass}>{children}</DoorLink>
   if (id === "hub") return <DoorLink door="hub" className={rowClass}>{children}</DoorLink>
-  const to = id === "directory" ? "/visit" : id === "digest" ? "/month-ahead" : "/submit"
+  const to = id === "directory" ? "/directory" : id === "digest" ? "/month-ahead" : "/submit"
   return <Link to={to} className={rowClass}>{children}</Link>
 }
 

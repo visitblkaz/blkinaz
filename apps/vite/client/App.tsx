@@ -25,6 +25,7 @@ import EventsWeekend from "./pages/EventsWeekend"
 import { door } from "./lib/doors"
 import Visit from "./pages/Visit"
 import BucketList from "./pages/BucketList"
+import Directory from "./pages/Directory"
 import DirectoryCategory from "./pages/DirectoryCategory"
 import CityPage from "./pages/CityPage"
 import ListingPage from "./pages/ListingPage"
@@ -78,6 +79,7 @@ function PublicSite() {
       <Route path="/events/:category" element={<EventCategory />} />
       <Route path="/events/:category/in/:city" element={<EventCategory />} />
       <Route path="/events/:category/:slug" element={<EventDetail />} />
+      <Route path="/directory" element={<Directory />} />
       <Route path="/visit" element={<Visit />} />
       <Route path="/visit/bucket-list" element={<BucketList />} />
       <Route path="/directory/:category" element={<DirectoryCategory />} />

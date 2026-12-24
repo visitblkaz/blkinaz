@@ -55,7 +55,7 @@ export function VisitFAQ() {
             </summary>
             <div className="max-w-3xl space-y-ds-xs pb-ds-lg md:pl-[60px]">
               <p className="type-body">{`The directory lists ${plural(barbers.length, "barber", "barbers")}, ${plural(stylists.length, "stylist", "stylists")} and ${plural(churches.length, "church", "churches")}, sorted by city. The Faith and Hair tabs above show the latest ones.`}</p>
-              <Link to="/visit#directory" className="type-label inline-flex min-h-12 items-center underline underline-offset-4">The directory</Link>
+              <Link to="/directory" className="type-label inline-flex min-h-12 items-center underline underline-offset-4">The directory</Link>
               <p className="type-mono text-[12px] text-muted-foreground">{directorySource(counted)}</p>
             </div>
           </details>

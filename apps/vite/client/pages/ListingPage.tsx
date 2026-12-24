@@ -28,7 +28,7 @@ export default function ListingPage() {
       <Shell>
         <main className="mx-auto max-w-3xl px-ds-md py-ds-3xl text-center">
           <h1 className="type-display text-[64px] uppercase">We can't find that listing</h1>
-          <Link to="/visit#directory" className="ds-button ds-button-primary min-h-12 px-ds-lg mt-ds-lg">Go to the directory</Link>
+          <Link to="/directory" className="ds-button ds-button-primary min-h-12 px-ds-lg mt-ds-lg">Go to the directory</Link>
         </main>
       </Shell>
     )

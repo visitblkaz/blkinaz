@@ -66,7 +66,7 @@ export default function MyPlan() {
                 <p className="type-body mt-ds-sm text-muted-foreground">Tap "Add to my plan" on any event or place and it shows up here.</p>
                 <ul className="mt-ds-lg flex flex-col gap-ds-sm sm:flex-row sm:flex-wrap">
                   <li><Link to="/events" className="ds-button ds-button-primary min-h-12 px-ds-lg">This week's events</Link></li>
-                  <li><Link to="/visit" className="ds-button ds-button-secondary min-h-12 px-ds-lg hover:bg-primary hover:text-primary-foreground">The directory</Link></li>
+                  <li><Link to="/directory" className="ds-button ds-button-secondary min-h-12 px-ds-lg hover:bg-primary hover:text-primary-foreground">The directory</Link></li>
                   <li><Link to="/hub" className="ds-button ds-button-secondary min-h-12 px-ds-lg hover:bg-primary hover:text-primary-foreground">Visit Black Arizona</Link></li>
                 </ul>
               </div>
@@ -159,7 +159,7 @@ export default function MyPlan() {
               <ul className="mt-ds-sm flex flex-col">
                 <li><Link to="/events" className="type-label flex min-h-12 items-center gap-ds-sm hover:underline"><Plus className="h-4 w-4" /> This week's events</Link></li>
                 <li><Link to="/month-ahead/plan" className="type-label flex min-h-12 items-center gap-ds-sm hover:underline"><Plus className="h-4 w-4" /> The month on a calendar</Link></li>
-                <li><Link to="/visit" className="type-label flex min-h-12 items-center gap-ds-sm hover:underline"><Plus className="h-4 w-4" /> The directory</Link></li>
+                <li><Link to="/directory" className="type-label flex min-h-12 items-center gap-ds-sm hover:underline"><Plus className="h-4 w-4" /> The directory</Link></li>
                 <li><Link to="/hub" className="type-label flex min-h-12 items-center gap-ds-sm hover:underline"><Plus className="h-4 w-4" /> Visit Black Arizona</Link></li>
               </ul>
             </nav>

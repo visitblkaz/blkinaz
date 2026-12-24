@@ -181,6 +181,11 @@ export const seo = {
     description: clip(`${shortDate(e.date)} at ${e.start}, ${e.venue}, ${e.city}. ${catLabel}. ${e.description}`),
     path: eventPath(e),
   }),
+  directory: (): Meta => ({
+    title: `The directory | ${SITE_NAME}`,
+    description: clip("Our full Arizona directory of Black-owned businesses, churches and services, with addresses, websites and social links. Open to anyone."),
+    path: "/directory",
+  }),
   dirCategory: (c: SeoDirCat, city?: string, count = 0): Meta => ({
     title: `${cap(dirPhrase(c))} in ${city ? `${city}, AZ` : "Arizona"} | ${SITE_NAME}`,
     description: clip(`${count ? `${count} ` : ""}${dirPhrase(c)} in ${city ? `${city}, Arizona` : "Arizona"}, with addresses, websites and social links.`),
