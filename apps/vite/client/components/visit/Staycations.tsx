@@ -5,12 +5,12 @@ import { IconTabs, SectionHead, TabPanel } from "@/components/visit/ui"
 import { AddToPlan } from "@/components/AddToPlan"
 import { spotItem } from "@/lib/myPlan"
 
-/* General visitor picks, each checked on its own official website, Dec 19, 2026. Not the Black-owned directory. */
+/* General visitor picks, each checked on its own official website. Black-owned stays are included and marked (owner's decision, Dec 23, 2026). */
 
-type Kind = "resort" | "historic" | "wellness" | "springs" | "canyon" | "dayspa"
-type Stay = { id: string; name: string; city: string; about: string; spa?: string; href: string; site: string; kind: Kind }
+type Kind = "resort" | "historic" | "wellness" | "springs" | "canyon" | "dayspa" | "hotel"
+type Stay = { id: string; name: string; city: string; about: string; spa?: string; href: string; site: string; kind: Kind; blackOwned?: boolean; checked?: string }
 
-const KIND_ICON: Record<Kind, AppIcon> = { resort: Buildings, historic: Bank, wellness: Leaf, springs: Drop, canyon: Mountains, dayspa: Flower }
+const KIND_ICON: Record<Kind, AppIcon> = { resort: Buildings, historic: Bank, wellness: Leaf, springs: Drop, canyon: Mountains, dayspa: Flower, hotel: Buildings }
 
 const METRO: Stay[] = [
   { id: "biltmore", name: "Arizona Biltmore", city: "Phoenix", about: "Historic luxury, pools, golf.", spa: "Tierra Luna Spa", href: "https://www.arizonabiltmore.com/wellness/", site: "arizonabiltmore.com", kind: "historic" },
@@ -26,6 +26,7 @@ const METRO: Stay[] = [
   { id: "wigwam", name: "The Wigwam", city: "Litchfield Park", about: "Historic since 1929, 54 holes of golf, waterslide tower pool.", spa: "LeMond's Aveda Salon - Spa", href: "https://www.wigwamarizona.com", site: "wigwamarizona.com", kind: "historic" },
   { id: "civana", name: "CIVANA", city: "Carefree", about: "Destination wellness resort, daily classes.", href: "https://www.civanacarefree.com", site: "civanacarefree.com", kind: "wellness" },
   { id: "castle", name: "Castle Hot Springs", city: "Morristown", about: "Remote mineral hot springs resort, overnight guests only.", href: "https://www.castlehotsprings.com", site: "castlehotsprings.com", kind: "springs" },
+  { id: "comfort-suites", name: "Comfort Suites Glendale", city: "Glendale", about: "All-suite hotel across from State Farm Stadium — outdoor pool, hot tub, breakfast included.", href: "https://www.choicehotels.com/en-ca/arizona/glendale/comfort-suites-hotels/az296?checkInDate=2025-01-22&checkOutDate=2025-01-23", site: "choicehotels.com (Comfort Suites Glendale page)", kind: "hotel", blackOwned: true, checked: "Dec 23, 2026" },
 ]
 
 const TUCSON: Stay[] = [
@@ -44,6 +45,7 @@ const BEYOND: Stay[] = [
   { id: "little-america", name: "Little America Hotel", city: "Flagstaff", about: "500 acres of Ponderosa pine, family road-trip base.", href: "https://flagstaff.littleamerica.com/", site: "flagstaff.littleamerica.com", kind: "resort" },
   { id: "el-tovar", name: "El Tovar Hotel", city: "Grand Canyon South Rim", about: "1905 National Historic Landmark on the rim. Link is the official concessioner site.", href: "https://www.grandcanyonlodges.com/lodging/el-tovar-hotel/", site: "grandcanyonlodges.com", kind: "canyon" },
   { id: "new-day", name: "Sedona's New Day Spa", city: "West Sedona", about: "Standalone day spa. Named a USA TODAY 10Best top-10 day spa, per its site.", href: "https://www.sedonanewdayspa.com", site: "sedonanewdayspa.com", kind: "dayspa" },
+  { id: "jenesis-house", name: "The Jenesis House", city: "Sedona", about: "Adults-only wellness estate on four acres under the red rocks — ten suites, a tea house, a bath house, and a pool. The first Black woman-owned resort in Arizona.", spa: "Spa, bath house & tea house", href: "https://www.thejenesishouse.com", site: "thejenesishouse.com", kind: "wellness", blackOwned: true, checked: "Dec 23, 2026" },
 ]
 
 const AREAS = [
@@ -60,8 +62,8 @@ export function Staycations() {
   return (
     <section id="stays" aria-labelledby="stays-title" className="scroll-mt-28 border-t border-border py-ds-2xl md:py-ds-3xl">
       <SectionHead id="stays-title" icon={Bed} title="Staycations, spas & stays" />
-      <p className="type-body mt-ds-lg max-w-3xl">These are general visitor picks: mainstream resorts, spas and hotels anyone can use. They are not Black-owned picks. The Black-owned directory is its own section.</p>
-      <p className="type-caption mt-ds-xs text-muted-foreground">Each property checked on its own official website, Dec 19, 2026.</p>
+      <p className="type-body mt-ds-lg max-w-3xl">These are general visitor picks: resorts, spas and hotels anyone can use. The Black-owned stays are marked, and the Black-owned directory is its own section.</p>
+      <p className="type-caption mt-ds-xs text-muted-foreground">Each property checked on its own official website.</p>
 
       <IconTabs
         idBase="stays"
@@ -90,6 +92,9 @@ export function Staycations() {
                   <span className="min-w-0 flex-1">
                     <span className="type-heading block text-[22px]">{s.name}</span>
                     <span className="type-label block text-muted-foreground">{s.city}</span>
+                    {s.blackOwned ? (
+                      <span className="type-label mt-ds-xs inline-block rounded-full bg-accent px-ds-sm py-ds-xs text-accent-foreground">Black-owned</span>
+                    ) : null}
                     {s.spa ? (
                       <span className="type-caption mt-ds-xs flex items-center gap-ds-xs">
                         <Sparkle className="h-4 w-4 shrink-0 text-foreground" aria-hidden="true" />
@@ -108,7 +113,7 @@ export function Staycations() {
                       <ArrowSquareOut className="h-5 w-5" aria-hidden="true" />
                     </a>
                   </div>
-                  <p className="type-mono mt-ds-sm break-words text-[12px] text-muted-foreground">{`Source: ${s.site}, official website, checked Dec 19, 2026`}</p>
+                  <p className="type-mono mt-ds-sm break-words text-[12px] text-muted-foreground">{`Source: ${s.site}, official website, checked ${s.checked ?? "Dec 19, 2026"}`}</p>
                 </div>
               </li>
             )
