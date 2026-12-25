@@ -7,6 +7,7 @@ import { siteConfig } from "@/lib/siteConfig"
 type OneSignalApi = {
   init: (opts: Record<string, unknown>) => Promise<void>
   Notifications: { requestPermission: () => Promise<void>; permission: boolean }
+  Slidedown: { promptPush: () => Promise<void> }
   User: { addTags: (t: Record<string, string>) => Promise<void>; removeTags: (k: string[]) => Promise<void> }
 }
 declare global {
@@ -63,7 +64,17 @@ export function subscribePush(prefs: { cities: string[]; categories: string[] })
   return new Promise((resolve) => {
     window.OneSignalDeferred!.push(async (OneSignal) => {
       try {
-        await OneSignal.Notifications.requestPermission()
+        // A slide-down prompt is configured for this app, so the native
+        // permission prompt only follows the slide-down's Subscribe click.
+        // Show the slide-down, then wait for the opt-in to land.
+        try {
+          await OneSignal.Slidedown.promptPush()
+        } catch {
+          await OneSignal.Notifications.requestPermission()
+        }
+        for (let i = 0; i < 45 && !OneSignal.Notifications.permission; i++) {
+          await new Promise((r) => window.setTimeout(r, 1000))
+        }
         const on: Record<string, string> = {}
         prefs.cities.forEach((c) => (on[`city_${citySlug(c)}`] = "1"))
         prefs.categories.forEach((c) => (on[`cat_${c}`] = "1"))
@@ -75,6 +86,6 @@ export function subscribePush(prefs: { cities: string[]; categories: string[] })
         resolve(false)
       }
     })
-    window.setTimeout(() => resolve(false), 20000)
+    window.setTimeout(() => resolve(false), 60000)
   })
 }
